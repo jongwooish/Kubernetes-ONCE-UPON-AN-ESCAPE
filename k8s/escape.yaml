@@ -1,7 +1,7 @@
 # ONCE UPON AN ESCAPE v0.1.0
-#  - escape-system : 로비(웹 화면 + 상점 + 예약) Deployment
-#  - escape-rooms  : 테마를 예약할 때마다 로비가 만드는 1인 전용 방 Pod
-# ⚠ 호스트마다 다른 값: Service 의 loadBalancerIPs(192.168.126.100), nodeSelector(kube-cp)
+#  - escape-system : the lobby Deployment (web client + shop + booking)
+#  - escape-rooms  : private room Pods the lobby creates for every booking
+# ⚠ host-dependent values: the Service's loadBalancerIPs (192.168.126.100) and the nodeSelector (kube-cp)
 apiVersion: v1
 kind: Namespace
 metadata:
@@ -18,7 +18,7 @@ metadata:
   name: escape-game
   namespace: escape-system
 ---
-# 로비는 escape-rooms 네임스페이스의 Pod 만 만들고/보고/지울 수 있습니다
+# The lobby may only create / read / delete Pods in the escape-rooms namespace
 apiVersion: rbac.authorization.k8s.io/v1
 kind: Role
 metadata:
@@ -50,7 +50,7 @@ metadata:
   namespace: escape-system
   labels: { app: escape-lobby }
 spec:
-  replicas: 1                     # 플레이어 세션을 메모리에서 관리하므로 1개 (방 Pod 는 플레이어마다 여러 개)
+  replicas: 1                     # one lobby, because sessions are kept in memory (room Pods: one per booking)
   strategy: { type: Recreate }
   selector:
     matchLabels: { app: escape-lobby }
@@ -59,7 +59,7 @@ spec:
       labels: { app: escape-lobby }
     spec:
       serviceAccountName: escape-game
-      enableServiceLinks: false   # ESCAPE_* 같은 이름의 서비스 환경변수가 주입되지 않게
+      enableServiceLinks: false   # stop Kubernetes from injecting ESCAPE_* service variables
       nodeSelector:
         kubernetes.io/hostname: kube-cp
       tolerations:
@@ -69,7 +69,7 @@ spec:
       containers:
         - name: lobby
           image: localhost/escape:0.1.0
-          imagePullPolicy: Never   # ctr 로 직접 넣은 이미지
+          imagePullPolicy: Never   # the image was imported with ctr, there is no registry
           ports:
             - containerPort: 8080
           env:
@@ -77,9 +77,9 @@ spec:
             - { name: ESCAPE_LISTEN_PORT, value: "8080" }
             - { name: ESCAPE_IMAGE, value: localhost/escape:0.1.0 }
             - { name: ESCAPE_ROOM_NS, value: escape-rooms }
-            - { name: ESCAPE_NODE_LABEL, value: escape.io/image }   # 이 라벨(=ready)이 붙은 노드에만 방 Pod 를 띄움
-            - { name: ESCAPE_MAX_ROOMS, value: "12" }               # 동시에 띄울 방 Pod 최대 개수
-            - { name: ESCAPE_SESSION_PODS, value: "1" }   # "0" 이면 방 Pod 없이 로비 안에서 실행
+            - { name: ESCAPE_NODE_LABEL, value: escape.io/image }   # room Pods only run on nodes with this label = ready
+            - { name: ESCAPE_MAX_ROOMS, value: "12" }               # max room Pods at the same time
+            - { name: ESCAPE_SESSION_PODS, value: "1" }   # "0" = run rooms inside the lobby, no room Pods
           readinessProbe:
             httpGet: { path: /api/health, port: 8080 }
             periodSeconds: 3
@@ -94,11 +94,11 @@ spec:
             - { name: save, mountPath: /save }
             - { name: custom-themes, mountPath: /extra-themes, readOnly: true }
       volumes:
-        - name: custom-themes      # 사용자 테마 (없어도 됨): kubectl -n escape-system create configmap escape-custom-themes --from-file=my_theme.json
+        - name: custom-themes      # custom themes (optional): kubectl -n escape-system create configmap escape-custom-themes --from-file=my_theme.json
           configMap:
             name: escape-custom-themes
             optional: true
-        - name: save               # 플레이어별 프로필 (kube-cp 의 /var/lib/escape/players/*.json)
+        - name: save               # player profiles (/var/lib/escape/players/*.json on kube-cp)
           hostPath:
             path: /var/lib/escape
             type: DirectoryOrCreate
