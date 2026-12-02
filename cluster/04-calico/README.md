@@ -1,24 +1,27 @@
-# Part 4. Calico (CNI)
+# Part 4 · Calico (CNI)
 
-**실행 위치:** kube-cp · **필요:** Part 3 완료 (노드 3대 join), 인터넷 연결
+**Run on:** kube-cp · **Needs:** Part 3 (all three nodes joined), internet · Full guide: [01-Cluster-Setup](../../docs/06-Configuration/01-Cluster-Setup/README.md#part-4--calico)
 
-Calico 기본 Pod 대역 `192.168.0.0/16` 은 노드 대역 `192.168.126.0/24` 를 포함해서 충돌합니다.
-그래서 kubeadm 의 podSubnet 과 같은 `10.244.0.0/16` 으로 바꾼 사본을 만들어 씁니다.
-Calico 이미지는 각 노드가 인터넷에서 자동으로 받습니다.
+Calico's default Pod CIDR `192.168.0.0/16` **contains** the node subnet `192.168.126.0/24` and would break routing.
+`prepare-calico.sh` downloads Calico v3.31.5 and writes a copy that uses `10.244.0.0/16` (the kubeadm `podSubnet`).
 
-## 실행 (kube-cp)
+## Run (kube-cp)
+
 ```bash
 bash prepare-calico.sh
 kubectl apply -f /root/calico-escape.yaml
-kubectl get pods -n kube-system -w     # calico-node 3개 Running 까지 대기 (Ctrl+C)
+kubectl get pods -n kube-system -w     # wait for 3 calico-node Running (Ctrl+C)
 ```
 
-## 확인
+## Check
+
 ```bash
-kubectl get nodes      # 모두 Ready
+kubectl get nodes      # all Ready
 ```
 
-## 문제 해결
-| 증상 | 해결 |
+## Problems
+
+| Symptom | Fix |
 |---|---|
-| calico Pod 가 `ImagePullBackOff` + `toomanyrequests` | Docker Hub 익명 pull 횟수 제한. 잠시 기다렸다가 `kubectl -n kube-system delete pod -l k8s-app=calico-node` |
+| `ImagePullBackOff` + `toomanyrequests` | Docker Hub's anonymous pull limit. Wait, then `kubectl -n kube-system delete pod -l k8s-app=calico-node` |
+| `failed to find plugin "calico" in path [/usr/lib/cni]` | Part 2's `bin_dir` fix is missing — run `setup-containerd.sh` again on that node |
