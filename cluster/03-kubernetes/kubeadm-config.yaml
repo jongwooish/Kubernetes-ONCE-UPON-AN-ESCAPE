@@ -1,0 +1,24 @@
+# Kubernetes: ONCE UPON AN ESCAPE — kubeadm 클러스터 설정
+# install-node.sh 가 __K8S_VERSION__ 과 API 버전을 배포자료 kubeadm 에 맞춰 채워 넣는다.
+apiVersion: kubeadm.k8s.io/v1beta4
+kind: InitConfiguration
+localAPIEndpoint:
+  advertiseAddress: 192.168.126.10
+  bindPort: 6443
+nodeRegistration:
+  name: kube-cp
+  criSocket: unix:///run/containerd/containerd.sock
+---
+apiVersion: kubeadm.k8s.io/v1beta4
+kind: ClusterConfiguration
+clusterName: escape
+kubernetesVersion: __K8S_VERSION__
+controlPlaneEndpoint: kube-cp:6443
+imageRepository: registry.k8s.io
+networking:
+  podSubnet: 10.244.0.0/16      # 노드 대역(192.168.126.0/24)과 겹치지 않게 Calico 기본값 대신 사용
+  serviceSubnet: 10.96.0.0/12
+---
+apiVersion: kubelet.config.k8s.io/v1beta1
+kind: KubeletConfiguration
+cgroupDriver: systemd
