@@ -1,5 +1,5 @@
 # /etc/network/interfaces — kube-w2
-# 인터페이스 이름(ens33)은 ip -br a 로 확인 후 맞게 바꾸세요.
+# Check the interface name (ens33) with `ip -br a` and change it if yours differs.
 source /etc/network/interfaces.d/*
 
 auto lo
