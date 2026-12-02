@@ -1,4 +1,4 @@
-# 웹판: main 에 올릴 때마다 GitHub Pages 로 배포 (Settings → Pages → Source: GitHub Actions)
+# Web edition: deploy to GitHub Pages on every push to main (Settings → Pages → Source: GitHub Actions)
 name: Web edition (GitHub Pages)
 on:
   push:
