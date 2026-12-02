@@ -1,0 +1,73 @@
+# Release — two editions, each with its own tag
+#   play-v*  → Windows .exe + standalone zip  (release notes: release/<version>/RELEASE_NOTES_PLAY.md)
+#   k8s-v*   → Kubernetes / Docker zip         (release notes: release/<version>/RELEASE_NOTES_K8S.md)
+name: Release
+on:
+  push:
+    tags: ["play-v*", "k8s-v*"]
+permissions:
+  contents: write
+jobs:
+  windows-exe:
+    if: startsWith(github.ref_name, 'play-v')
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyinstaller
+      - name: Build exe
+        run: >
+          pyinstaller --onefile --console --noconfirm --name OnceUponAnEscape-v0.1.0
+          --paths . --add-data "web;web" --add-data "data;data" --add-data "scripts;scripts"
+          --hidden-import server.main --hidden-import server.sessions --hidden-import server.store
+          --hidden-import server.run --hidden-import server.themes --hidden-import server.achievements
+          desktop/launcher.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exe
+          path: dist/OnceUponAnEscape-v0.1.0.exe
+  zips:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_release.py dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zips
+          path: dist/*.zip
+  publish:
+    needs: [zips, windows-exe]
+    if: always() && needs.zips.result == 'success' && (needs.windows-exe.result == 'success' || needs.windows-exe.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Pick files and notes for this edition
+        id: pick
+        run: |
+          ver="${GITHUB_REF_NAME#*-}"                     # play-v0.1.0 → v0.1.0
+          mkdir -p upload
+          if [[ "$GITHUB_REF_NAME" == play-* ]]; then
+            cp out/*.exe out/*standalone.zip upload/
+            echo "notes=release/${ver}/RELEASE_NOTES_PLAY.md" >> "$GITHUB_OUTPUT"
+            echo "name=🎮 Play ${ver}" >> "$GITHUB_OUTPUT"
+            echo "latest=true" >> "$GITHUB_OUTPUT"
+          else
+            cp out/*k8s.zip upload/
+            echo "notes=release/${ver}/RELEASE_NOTES_K8S.md" >> "$GITHUB_OUTPUT"
+            echo "name=☸️ Kubernetes ${ver}" >> "$GITHUB_OUTPUT"
+            echo "latest=false" >> "$GITHUB_OUTPUT"
+          fi
+          (cd upload && sha256sum * > SHA256SUMS.txt)
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: ${{ steps.pick.outputs.name }}
+          body_path: ${{ steps.pick.outputs.notes }}
+          make_latest: ${{ steps.pick.outputs.latest }}
+          prerelease: false
+          files: upload/*
