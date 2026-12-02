@@ -40,6 +40,7 @@ once-upon-an-escape/
 ├── cluster/        01-node-prep … 06-test — cluster build scripts
 ├── k8s/            escape.yaml — namespaces, RBAC, lobby Deployment, LoadBalancer Service
 ├── scripts/        build-and-deploy.sh, fetch_assets.py
+├── examples/       custom-theme/lantern.json — a small custom theme
 ├── server/ web/ data/
 ├── Dockerfile  .dockerignore
 └── README.md
