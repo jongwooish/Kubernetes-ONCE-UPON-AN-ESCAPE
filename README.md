@@ -8,7 +8,7 @@ A first-person 3D escape room in your browser — and a hands-on Kubernetes proj
 
 **English** | [한국어](README/README.ko.md) | [日本語](README/README.ja.md) | [简体中文](README/README.zh-CN.md) | [Español](README/README.es.md) | [Français](README/README.fr.md)
 
-![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge)
+![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](LICENSE)
 
 [▶ Play in your browser](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [Downloads](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [Documentation](docs/README.md) · [Changelog](CHANGELOG/CHANGELOG.md) · [Report a problem](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
@@ -187,6 +187,7 @@ Write the edition (Web / Windows / Standalone / Kubernetes), the version, what y
 
 ## Credits and license
 
+- **Code and documentation: [MIT License](LICENSE)** © 2026 Jongwoo Yun. Third-party assets keep their own licenses below.
 - Stories: Grimm, Perrault and Beaumont fairy tales (public domain). All puzzles, dialogue and designs are original to this project.
 - 3D assets: [Poly Haven](https://polyhaven.com) — CC0 1.0, downloaded at build time.
 - Engine: [three.js](https://threejs.org) — MIT. Fonts: Cinzel, Cormorant Garamond (SIL OFL) via Google Fonts.

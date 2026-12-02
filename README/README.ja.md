@@ -8,7 +8,7 @@
 
 [English](../README.md) | [한국어](README.ko.md) | **日本語** | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [Français](README.fr.md)
 
-![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge)
+![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](../LICENSE)
 
 [▶ ブラウザで遊ぶ](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [ダウンロード](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [ドキュメント](../docs/README/README.ja.md) · [変更履歴](../CHANGELOG/CHANGELOG.ja.md) · [問題を報告](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
@@ -188,6 +188,7 @@ Kubernetes-ONCE-UPON-AN-ESCAPE/
 
 ## クレジットとライセンス
 
+- **コードとドキュメント：[MIT ライセンス](../LICENSE)** © 2026 Jongwoo Yun。外部のアセットは下記のそれぞれのライセンスに従います。
 - 物語：グリム、ペロー、ボーモンの童話（パブリックドメイン）。パズル、台詞、デザインはすべてこのプロジェクトのオリジナルです。
 - 3D アセット：[Poly Haven](https://polyhaven.com) — CC0 1.0、ビルド時にダウンロード。
 - エンジン：[three.js](https://threejs.org) — MIT。フォント：Cinzel、Cormorant Garamond（SIL OFL）、Google Fonts 経由。

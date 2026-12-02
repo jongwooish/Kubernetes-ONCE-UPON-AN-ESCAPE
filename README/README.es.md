@@ -8,7 +8,7 @@ Un escape room 3D en primera persona en tu navegador, con un proyecto práctico 
 
 [English](../README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | **Español** | [Français](README.fr.md)
 
-![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge)
+![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](../LICENSE)
 
 [▶ Jugar en el navegador](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [Descargas](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [Documentación](../docs/README/README.es.md) · [Cambios](../CHANGELOG/CHANGELOG.es.md) · [Informar de un problema](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
@@ -188,6 +188,7 @@ Indica la edición (Web / Windows / Independiente / Kubernetes), la versión, qu
 
 ## Créditos y licencia
 
+- **Código y documentación: [licencia MIT](../LICENSE)** © 2026 Jongwoo Yun. Los recursos de terceros conservan sus propias licencias (abajo).
 - Historias: cuentos de Grimm, Perrault y Beaumont (dominio público). Todos los acertijos, diálogos y diseños son originales de este proyecto.
 - Recursos 3D: [Poly Haven](https://polyhaven.com) — CC0 1.0, descargados al construir.
 - Motor: [three.js](https://threejs.org) — MIT. Fuentes: Cinzel, Cormorant Garamond (SIL OFL) vía Google Fonts.

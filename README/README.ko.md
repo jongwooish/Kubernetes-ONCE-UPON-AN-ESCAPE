@@ -8,7 +8,7 @@
 
 [English](../README.md) | **한국어** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [Français](README.fr.md)
 
-![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge)
+![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](../LICENSE)
 
 [▶ 브라우저에서 바로 플레이](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [다운로드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [문서](../docs/README/README.ko.md) · [변경 기록](../CHANGELOG/CHANGELOG.ko.md) · [문제 신고](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
@@ -187,6 +187,7 @@ Kubernetes-ONCE-UPON-AN-ESCAPE/
 
 ## 출처
 
+- **코드와 문서: [MIT 라이선스](../LICENSE)** © 2026 Jongwoo Yun. 외부 에셋은 아래 각자의 라이선스를 따라요.
 - 이야기: 그림 형제, 페로, 보몽 부인의 동화 (퍼블릭 도메인). 퍼즐, 대사, 디자인은 모두 이 프로젝트의 창작물입니다.
 - 3D 에셋: [Poly Haven](https://polyhaven.com) — CC0 1.0, 빌드할 때 내려받음.
 - 엔진: [three.js](https://threejs.org) — MIT. 글꼴: Cinzel, Cormorant Garamond (SIL OFL), Google Fonts.

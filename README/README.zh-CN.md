@@ -8,7 +8,7 @@
 
 [English](../README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | **简体中文** | [Español](README.es.md) | [Français](README.fr.md)
 
-![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge)
+![Release](https://img.shields.io/github/v/release/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE?style=for-the-badge&color=e8c77a) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.34-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-r170-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Languages](https://img.shields.io/badge/UI-6%20languages-8A2BE2?style=for-the-badge) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](../LICENSE)
 
 [▶ 在浏览器中游玩](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [下载](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [文档](../docs/README/README.zh-CN.md) · [更新日志](../CHANGELOG/CHANGELOG.zh-CN.md) · [报告问题](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
@@ -188,6 +188,7 @@ Kubernetes-ONCE-UPON-AN-ESCAPE/
 
 ## 致谢与许可
 
+- **代码和文档：[MIT 许可证](../LICENSE)** © 2026 Jongwoo Yun。第三方资源遵循下方各自的许可。
 - 故事：格林、佩罗和博蒙的童话（公有领域）。所有谜题、对话和设计均为本项目原创。
 - 3D 资源：[Poly Haven](https://polyhaven.com) —— CC0 1.0，在构建时下载。
 - 引擎：[three.js](https://threejs.org) —— MIT。字体：Cinzel、Cormorant Garamond（SIL OFL），来自 Google Fonts。
