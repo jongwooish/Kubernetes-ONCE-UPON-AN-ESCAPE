@@ -93,7 +93,7 @@ EOF
 | `spawn` | 객체 | `{"pos": [0, 2], "yaw": 0}` | 시작 위치 `[x, z]` |
 | `speakers` | 객체 | `{"RAVEN": {"name": {…}, "color": "#…", "portrait": "raven"}}` | 대화의 화자 |
 | `intro`, `scenes` | 대사 / 객체 | `[{"who": "NARR", "text": {…}}]` | 첫 컷신과 이름 붙은 장면 |
-| `diaries` | 객체 | `{"d_note": {"title": {…}, "text": {…}}}` | 일지의 기록 |
+| `diaries` | 객체 | `{"d_note": {"title": {…}, "text": {…}}}` | 수첩의 기록 |
 | `items` | 객체 | `{"rope": {"icon": "🪢", "name": {…}, "desc": {…}}}` | 인벤토리 아이템 |
 | `combos` | 목록 | `[{"a": "rope", "b": "hook", "result": "rope_hook"}]` | A + B → C 조합법 |
 | `objects` | 목록 | [물건](#물건) 참고 | 상호작용할 수 있는 모든 것 |

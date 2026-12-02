@@ -105,7 +105,7 @@ flowchart LR
 | `props.js` | 물건(책상, 궤짝, 거울 …)을 glTF 모델이나 기본 모양으로 만들고 애니메이션을 붙여요 |
 | `assets.js` / `materials.js` | 내려받은 Poly Haven 모델, PBR 텍스처, HDRI를 읽어요. 없으면 절차적 재질로 대신해요 |
 | `avatar.js` | 미리보기와 협동 동료용 3D 캐릭터 |
-| `hud.js` | 게임 중 창: 조사, 3D 물건 뷰어, 자물쇠, 힌트폰, 일지, 알림 |
+| `hud.js` | 게임 중 창: 조사, 3D 물건 뷰어, 자물쇠, 힌트폰, 수첩, 알림 |
 | `screens.js` | 타이틀, 로그인, 로비 탭, 상점, 캐릭터, 업적, 랭킹, 설정, 튜토리얼, 결과 |
 | `story.js` / `portraits.js` | 컷신과 초상화(SVG)가 있는 대화 |
 | `posters.js` | 테마 포스터 그림 |
