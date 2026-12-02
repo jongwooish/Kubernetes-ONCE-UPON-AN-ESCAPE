@@ -1,18 +1,23 @@
-# Part 2. containerd
+# Part 2 · containerd
 
-**실행 위치:** 세 노드 모두 · **필요:** Part 1 완료, 인터넷 연결
+**Run on:** all three nodes · **Needs:** Part 1, internet · Full guide: [01-Cluster-Setup](../../docs/06-Configuration/01-Cluster-Setup/README.md#part-2--containerd)
 
-`setup-containerd.sh` 가 하는 일
-- `apt install containerd`
-- 기본 설정 파일 생성 후 `SystemdCgroup = true` 로 수정 (kubelet 과 cgroup 드라이버 통일)
+`setup-containerd.sh`:
 
-## 실행
+- installs `containerd` from Debian,
+- writes the default config and sets `SystemdCgroup = true` (same cgroup driver as the kubelet),
+- sets the CNI `bin_dir` to `/opt/cni/bin`, where Calico installs its plugins (Debian's default is `/usr/lib/cni`).
+
+## Run
+
 ```bash
 bash setup-containerd.sh
 ```
 
-## 확인
+## Check
+
 ```bash
 systemctl is-active containerd                     # active
 grep SystemdCgroup /etc/containerd/config.toml     # SystemdCgroup = true
+grep bin_dir /etc/containerd/config.toml           # "/opt/cni/bin"
 ```
