@@ -1,0 +1,233 @@
+{
+  "id": "lantern",
+  "order": 6,
+  "poster": "tower",
+  "title": {
+    "en": "The Lantern Room",
+    "ko": "등불의 방"
+  },
+  "tagline": {
+    "en": "Count the flames.",
+    "ko": "불꽃을 세어라."
+  },
+  "story": {
+    "en": "A small test room: one clue, one lock, one door.",
+    "ko": "작은 테스트 방: 단서 하나, 자물쇠 하나, 문 하나."
+  },
+  "genre": {
+    "en": "Custom · Tutorial",
+    "ko": "사용자 · 연습"
+  },
+  "difficulty": 1,
+  "fear": 0,
+  "activity": 1,
+  "minutes": 10,
+  "unlock": null,
+  "ticket_price": 0,
+  "zones": [
+    {
+      "en": "Lantern room",
+      "ko": "등불의 방"
+    }
+  ],
+  "palette": {
+    "wall": "stone",
+    "floor": "wood",
+    "light": "#ffb46b",
+    "ambient": "#2b3a5c",
+    "fog": "#0b1020",
+    "sky": "night",
+    "env": 0.3
+  },
+  "rooms": [
+    {
+      "id": "main",
+      "zone": 0,
+      "origin": [
+        0,
+        0
+      ],
+      "size": [
+        6,
+        6
+      ],
+      "h": 3.5,
+      "wall": "stone",
+      "floor": "wood",
+      "doors": [],
+      "ambience": [
+        "wind"
+      ]
+    }
+  ],
+  "spawn": {
+    "pos": [
+      0,
+      2
+    ],
+    "yaw": 0
+  },
+  "speakers": {},
+  "intro": [
+    {
+      "who": "NARR",
+      "text": {
+        "en": "Four lanterns flicker on the wall.",
+        "ko": "벽에서 등불 네 개가 깜빡인다."
+      }
+    }
+  ],
+  "scenes": {},
+  "diaries": {},
+  "items": {},
+  "combos": [],
+  "decor": [],
+  "objects": [
+    {
+      "id": "table",
+      "kind": "table",
+      "room": "main",
+      "pos": [
+        -2,
+        0,
+        -2.4
+      ],
+      "rot": 0,
+      "name": {
+        "en": "Small table",
+        "ko": "작은 탁자"
+      },
+      "inspect": {
+        "text": {
+          "en": "A small table. A note lies on it.",
+          "ko": "작은 탁자. 위에 쪽지가 놓여 있다."
+        }
+      }
+    },
+    {
+      "id": "note",
+      "kind": "note",
+      "room": "main",
+      "pos": [
+        -2,
+        0.8,
+        -2.4
+      ],
+      "rot": 0,
+      "name": {
+        "en": "Note",
+        "ko": "쪽지"
+      },
+      "inspect": {
+        "hint_code": "L1",
+        "text": {
+          "en": "Lanterns: 2 red, 0 blue, 2 green, 6 gold. Read them in that order.",
+          "ko": "등불: 빨강 2, 파랑 0, 초록 2, 금색 6. 이 순서로 읽어라."
+        }
+      }
+    },
+    {
+      "id": "lanterns",
+      "kind": "candelabra",
+      "room": "main",
+      "pos": [
+        2,
+        0,
+        -2.6
+      ],
+      "rot": 0,
+      "name": {
+        "en": "Lanterns",
+        "ko": "등불"
+      },
+      "inspect": {
+        "hint_code": "L1",
+        "text": {
+          "en": "Red, blue, green and gold flames. How many of each?",
+          "ko": "빨강, 파랑, 초록, 금색 불꽃. 색마다 몇 개일까?"
+        }
+      }
+    },
+    {
+      "id": "exit",
+      "kind": "door",
+      "room": "main",
+      "pos": [
+        0,
+        0,
+        -3
+      ],
+      "rot": 0,
+      "name": {
+        "en": "Door",
+        "ko": "문"
+      },
+      "inspect": {
+        "hint_code": "L1",
+        "text": {
+          "en": "A door with a 4-digit lock.",
+          "ko": "4자리 자물쇠가 달린 문."
+        }
+      },
+      "lock": {
+        "type": "digits",
+        "length": 4,
+        "answer": "2026",
+        "on_open": [
+          {
+            "msg": {
+              "en": "The door swings open!",
+              "ko": "문이 열렸다!"
+            }
+          },
+          {
+            "escape": true
+          }
+        ]
+      }
+    }
+  ],
+  "hints": {
+    "L1": [
+      {
+        "en": "Count each colour.",
+        "ko": "색깔마다 세어 보세요."
+      },
+      {
+        "en": "2 · 0 · 2 · 6 → 2026",
+        "ko": "2 · 0 · 2 · 6 → 2026"
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "out",
+      "kind": "normal",
+      "title": {
+        "en": "Out!",
+        "ko": "탈출!"
+      },
+      "lines": [
+        {
+          "who": "NARR",
+          "text": {
+            "en": "You step into the night air.",
+            "ko": "밤공기 속으로 걸어 나간다."
+          }
+        }
+      ]
+    }
+  ],
+  "solution": [
+    [
+      "inspect",
+      "note"
+    ],
+    [
+      "unlock",
+      "exit",
+      "2026"
+    ]
+  ],
+  "expect_ending": "out"
+}

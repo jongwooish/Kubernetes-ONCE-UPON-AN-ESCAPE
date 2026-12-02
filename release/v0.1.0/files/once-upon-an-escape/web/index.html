@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONCE UPON AN ESCAPE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="world"></div>
+<div id="vignette"></div>
+<div id="fade"></div>
+
+<!-- ===== 게임 HUD ===== -->
+<div id="hud" class="hidden">
+  <div id="crosshair"></div>
+  <div id="prompt" class="hidden"></div>
+  <div id="topbar">
+    <div id="theme-name"></div>
+    <div id="timer"><small data-i18n="time_left"></small><b>00:00</b></div>
+    <div id="hint-count"></div>
+  </div>
+  <div id="room-info"></div>
+  <div id="objective"></div>
+  <div id="party"></div>
+  <canvas id="minimap" width="180" height="180" class="hidden"></canvas>
+  <div id="holding" class="hidden"></div>
+  <div id="inventory"></div>
+  <div id="help-bar" data-i18n="move_help"></div>
+</div>
+<div id="toast" class="hidden"></div>
+<div id="zone-label"></div>
+<div id="click-to-play" class="overlay hidden"><div class="ctp" data-i18n="click_to_play"></div></div>
+
+<!-- ===== 대사 ===== -->
+<div id="dialogue" class="hidden">
+  <div id="dlg-portraits"><div class="pt left"></div><div class="pt right"></div></div>
+  <div id="dlg-title"></div>
+  <div id="dlg-box"><div id="dlg-speaker"></div><div id="dlg-text"></div><div id="dlg-controls" data-i18n="story_controls"></div></div>
+  <div id="dlg-log" class="hidden"><h3 data-i18n="log_title"></h3><div id="dlg-log-body"></div></div>
+  <div id="dlg-summary" class="hidden"></div>
+</div>
+
+<!-- ===== 모달 (게임 중) ===== -->
+<div id="modal" class="overlay hidden"><div id="modal-box" class="panel"></div></div>
+
+<!-- ===== 화면 ===== -->
+<div id="screen" class="hidden"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

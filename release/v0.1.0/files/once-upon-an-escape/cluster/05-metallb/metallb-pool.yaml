@@ -1,0 +1,19 @@
+# Addresses MetalLB hands out to LoadBalancer Services (L2 mode)
+# ⚠ host-dependent: use free addresses from YOUR VMnet8 subnet
+apiVersion: metallb.io/v1beta1
+kind: IPAddressPool
+metadata:
+  name: escape-pool
+  namespace: metallb-system
+spec:
+  addresses:
+    - 192.168.126.100-192.168.126.120
+---
+apiVersion: metallb.io/v1beta1
+kind: L2Advertisement
+metadata:
+  name: escape-l2
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - escape-pool

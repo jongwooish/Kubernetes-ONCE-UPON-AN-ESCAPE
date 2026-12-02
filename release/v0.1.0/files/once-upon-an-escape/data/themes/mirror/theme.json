@@ -1,0 +1,2403 @@
+{
+ "id": "mirror",
+ "order": 4,
+ "poster": "mirror",
+ "genre": {
+  "ko": "동화 · 미스터리",
+  "en": "Fairy tale · Mystery",
+  "ja": "Fairy tale · Mystery",
+  "zh-CN": "Fairy tale · Mystery",
+  "es": "Fairy tale · Mystery",
+  "fr": "Fairy tale · Mystery"
+ },
+ "difficulty": 4,
+ "fear": 2,
+ "activity": 3,
+ "minutes": 55,
+ "unlock": {
+  "clears": 1
+ },
+ "ticket_price": 400,
+ "title": {
+  "ko": "거울 속의 왕비",
+  "en": "The Queen in the Mirror",
+  "ja": "The Queen in the Mirror",
+  "zh-CN": "The Queen in the Mirror",
+  "es": "The Queen in the Mirror",
+  "fr": "The Queen in the Mirror"
+ },
+ "tagline": {
+  "ko": "거울아, 거울아, 출구는 어디니",
+  "en": "Mirror, mirror — where is the way out?",
+  "ja": "Mirror, mirror — where is the way out?",
+  "zh-CN": "Mirror, mirror — where is the way out?",
+  "es": "Mirror, mirror — where is the way out?",
+  "fr": "Mirror, mirror — where is the way out?"
+ },
+ "story": {
+  "ko": "왕비의 거울을 들여다본 순간, 당신은 거울 속 세계에 갇혔다. 왕비의 화장실, 거울의 회랑, 일곱 난쟁이의 오두막, 그리고 유리관이 놓인 숲속 빈터. 왕비의 주문을 깨고 원래 세계로 돌아가야 한다.",
+  "en": "The moment you looked into the queen's mirror, you were trapped in the world behind the glass. Her dressing chamber, the hall of mirrors, the seven dwarfs' cottage, and the glade with the glass coffin. Break her spell and find your way back.",
+  "ja": "The moment you looked into the queen's mirror, you were trapped in the world behind the glass. Her dressing chamber, the hall of mirrors, the seven dwarfs' cottage, and the glade with the glass coffin. Break her spell and find your way back.",
+  "zh-CN": "The moment you looked into the queen's mirror, you were trapped in the world behind the glass. Her dressing chamber, the hall of mirrors, the seven dwarfs' cottage, and the glade with the glass coffin. Break her spell and find your way back.",
+  "es": "The moment you looked into the queen's mirror, you were trapped in the world behind the glass. Her dressing chamber, the hall of mirrors, the seven dwarfs' cottage, and the glade with the glass coffin. Break her spell and find your way back.",
+  "fr": "The moment you looked into the queen's mirror, you were trapped in the world behind the glass. Her dressing chamber, the hall of mirrors, the seven dwarfs' cottage, and the glade with the glass coffin. Break her spell and find your way back."
+ },
+ "zones": [
+  {
+   "ko": "왕비의 화장실",
+   "en": "Queen's chamber",
+   "ja": "Queen's chamber",
+   "zh-CN": "Queen's chamber",
+   "es": "Queen's chamber",
+   "fr": "Queen's chamber"
+  },
+  {
+   "ko": "거울의 회랑",
+   "en": "Hall of mirrors",
+   "ja": "Hall of mirrors",
+   "zh-CN": "Hall of mirrors",
+   "es": "Hall of mirrors",
+   "fr": "Hall of mirrors"
+  },
+  {
+   "ko": "난쟁이의 오두막",
+   "en": "Dwarfs' cottage",
+   "ja": "Dwarfs' cottage",
+   "zh-CN": "Dwarfs' cottage",
+   "es": "Dwarfs' cottage",
+   "fr": "Dwarfs' cottage"
+  },
+  {
+   "ko": "유리관의 빈터",
+   "en": "Glade of the glass coffin",
+   "ja": "Glade of the glass coffin",
+   "zh-CN": "Glade of the glass coffin",
+   "es": "Glade of the glass coffin",
+   "fr": "Glade of the glass coffin"
+  }
+ ],
+ "palette": {
+  "wall": "mirror",
+  "floor": "marble",
+  "light": "#b9d4ff",
+  "ambient": "#1c2440",
+  "fog": "#070912",
+  "sky": "night",
+  "hdri": "ballroom",
+  "env": 0.3
+ },
+ "rooms": [
+  {
+   "id": "chamber",
+   "zone": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "size": [
+    8,
+    7
+   ],
+   "h": 4.4,
+   "wall": "palace",
+   "floor": "marble",
+   "pbr_wall": "beige_wall_001",
+   "doors": [],
+   "ambience": [
+    "clock"
+   ]
+  },
+  {
+   "id": "hall",
+   "zone": 1,
+   "origin": [
+    20,
+    0
+   ],
+   "size": [
+    10,
+    7
+   ],
+   "h": 5.0,
+   "wall": "mirror",
+   "floor": "marble_dark",
+   "pbr_wall": "castle_wall_slates",
+   "light": "#a8c8ff",
+   "doors": [],
+   "ambience": [
+    "drone"
+   ]
+  },
+  {
+   "id": "cottage",
+   "zone": 2,
+   "origin": [
+    40,
+    0
+   ],
+   "size": [
+    9,
+    8
+   ],
+   "h": 3.4,
+   "wall": "wood",
+   "floor": "wood",
+   "pbr_wall": "brown_planks_05",
+   "pbr_floor": "dark_wooden_planks",
+   "light": "#ffbe7a",
+   "doors": [],
+   "ambience": [
+    "fire",
+    "clock"
+   ]
+  },
+  {
+   "id": "glade",
+   "zone": 3,
+   "origin": [
+    60,
+    0
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 7.0,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_wall": "castle_brick_07",
+   "pbr_floor": "forest_ground_06",
+   "light": "#c8e0ff",
+   "light_power": 8,
+   "doors": [],
+   "ambience": [
+    "wind",
+    "birds"
+   ]
+  }
+ ],
+ "spawn": {
+  "pos": [
+   0,
+   2.4
+  ],
+  "yaw": 0
+ },
+ "speakers": {
+  "ME": {
+   "name": {
+    "ko": "나",
+    "en": "Me",
+    "ja": "Me",
+    "zh-CN": "Me",
+    "es": "Me",
+    "fr": "Me"
+   },
+   "color": "#ffe0b0",
+   "portrait": "player"
+  },
+  "MIRROR": {
+   "name": {
+    "ko": "벽의 거울",
+    "en": "The mirror on the wall",
+    "ja": "The mirror on the wall",
+    "zh-CN": "The mirror on the wall",
+    "es": "The mirror on the wall",
+    "fr": "The mirror on the wall"
+   },
+   "color": "#b9d4ff",
+   "portrait": "mirror"
+  },
+  "DWARF": {
+   "name": {
+    "ko": "맏이 난쟁이",
+    "en": "The eldest dwarf",
+    "ja": "The eldest dwarf",
+    "zh-CN": "The eldest dwarf",
+    "es": "The eldest dwarf",
+    "fr": "The eldest dwarf"
+   },
+   "color": "#d8b070",
+   "portrait": "dwarf"
+  },
+  "QUEEN": {
+   "name": {
+    "ko": "왕비",
+    "en": "The queen",
+    "ja": "The queen",
+    "zh-CN": "The queen",
+    "es": "The queen",
+    "fr": "The queen"
+   },
+   "color": "#c77dff",
+   "portrait": "queen"
+  }
+ },
+ "intro": [
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "거울에 손끝이 닿은 순간, 세상이 뒤집혔다. 모든 글자가 거꾸로 보인다.",
+    "en": "Your fingertip touches the glass and the world flips. Every letter reads backwards.",
+    "ja": "Your fingertip touches the glass and the world flips. Every letter reads backwards.",
+    "zh-CN": "Your fingertip touches the glass and the world flips. Every letter reads backwards.",
+    "es": "Your fingertip touches the glass and the world flips. Every letter reads backwards.",
+    "fr": "Your fingertip touches the glass and the world flips. Every letter reads backwards."
+   }
+  },
+  {
+   "who": "QUEEN",
+   "text": {
+    "ko": "(메아리) 내 거울을 엿본 대가다. 영원히 그 안에서 나를 비춰라.",
+    "en": "(echoing) That is the price for peeking into my mirror. Reflect me forever.",
+    "ja": "(echoing) That is the price for peeking into my mirror. Reflect me forever.",
+    "zh-CN": "(echoing) That is the price for peeking into my mirror. Reflect me forever.",
+    "es": "(echoing) That is the price for peeking into my mirror. Reflect me forever.",
+    "fr": "(echoing) That is the price for peeking into my mirror. Reflect me forever."
+   }
+  },
+  {
+   "who": "ME",
+   "text": {
+    "ko": "거울 속 세계라도… 출구는 있을 거야.",
+    "en": "Even inside a mirror… there has to be a way out.",
+    "ja": "Even inside a mirror… there has to be a way out.",
+    "zh-CN": "Even inside a mirror… there has to be a way out.",
+    "es": "Even inside a mirror… there has to be a way out.",
+    "fr": "Even inside a mirror… there has to be a way out."
+   }
+  }
+ ],
+ "scenes": {
+  "hall": {
+   "title": {
+    "ko": "거울의 회랑",
+    "en": "The hall of mirrors",
+    "ja": "The hall of mirrors",
+    "zh-CN": "The hall of mirrors",
+    "es": "The hall of mirrors",
+    "fr": "The hall of mirrors"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "끝없이 이어지는 거울들. 수천 명의 내가 나를 바라본다.",
+      "en": "Mirrors without end. A thousand of you stare back.",
+      "ja": "Mirrors without end. A thousand of you stare back.",
+      "zh-CN": "Mirrors without end. A thousand of you stare back.",
+      "es": "Mirrors without end. A thousand of you stare back.",
+      "fr": "Mirrors without end. A thousand of you stare back."
+     }
+    },
+    {
+     "who": "MIRROR",
+     "text": {
+      "ko": "빛이 올바른 길로 흐르면, 숨은 것이 드러나리라.",
+      "en": "When light flows the true way, what is hidden shall appear.",
+      "ja": "When light flows the true way, what is hidden shall appear.",
+      "zh-CN": "When light flows the true way, what is hidden shall appear.",
+      "es": "When light flows the true way, what is hidden shall appear.",
+      "fr": "When light flows the true way, what is hidden shall appear."
+     }
+    }
+   ]
+  },
+  "cottage": {
+   "title": {
+    "ko": "난쟁이의 오두막",
+    "en": "The dwarfs' cottage",
+    "ja": "The dwarfs' cottage",
+    "zh-CN": "The dwarfs' cottage",
+    "es": "The dwarfs' cottage",
+    "fr": "The dwarfs' cottage"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "거울 조각을 대자 유리 표면이 물결치더니 작은 오두막으로 이어졌다.",
+      "en": "You press the shard to the glass; it ripples and opens into a small cottage.",
+      "ja": "You press the shard to the glass; it ripples and opens into a small cottage.",
+      "zh-CN": "You press the shard to the glass; it ripples and opens into a small cottage.",
+      "es": "You press the shard to the glass; it ripples and opens into a small cottage.",
+      "fr": "You press the shard to the glass; it ripples and opens into a small cottage."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "일곱 개의 작은 의자, 일곱 개의 작은 컵, 일곱 개의 작은 침대.",
+      "en": "Seven little chairs, seven little cups, seven little beds.",
+      "ja": "Seven little chairs, seven little cups, seven little beds.",
+      "zh-CN": "Seven little chairs, seven little cups, seven little beds.",
+      "es": "Seven little chairs, seven little cups, seven little beds.",
+      "fr": "Seven little chairs, seven little cups, seven little beds."
+     }
+    }
+   ]
+  },
+  "glade": {
+   "title": {
+    "ko": "유리관의 빈터",
+    "en": "The glade of the glass coffin",
+    "ja": "The glade of the glass coffin",
+    "zh-CN": "The glade of the glass coffin",
+    "es": "The glade of the glass coffin",
+    "fr": "The glade of the glass coffin"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "달빛 아래 유리관 하나. 그 안에 잠든 소녀의 뺨은 아직 붉다.",
+      "en": "A glass coffin under the moon. The sleeping girl inside still has rosy cheeks.",
+      "ja": "A glass coffin under the moon. The sleeping girl inside still has rosy cheeks.",
+      "zh-CN": "A glass coffin under the moon. The sleeping girl inside still has rosy cheeks.",
+      "es": "A glass coffin under the moon. The sleeping girl inside still has rosy cheeks.",
+      "fr": "A glass coffin under the moon. The sleeping girl inside still has rosy cheeks."
+     }
+    },
+    {
+     "who": "DWARF",
+     "text": {
+      "ko": "사과 한 조각이 목에 걸려 깨어나지 못하는 거야.",
+      "en": "A piece of apple is caught in her throat. That's why she cannot wake.",
+      "ja": "A piece of apple is caught in her throat. That's why she cannot wake.",
+      "zh-CN": "A piece of apple is caught in her throat. That's why she cannot wake.",
+      "es": "A piece of apple is caught in her throat. That's why she cannot wake.",
+      "fr": "A piece of apple is caught in her throat. That's why she cannot wake."
+     }
+    }
+   ]
+  }
+ },
+ "diaries": {
+  "d_queen": {
+   "title": {
+    "ko": "왕비의 일기",
+    "en": "The queen's diary",
+    "ja": "The queen's diary",
+    "zh-CN": "The queen's diary",
+    "es": "The queen's diary",
+    "fr": "The queen's diary"
+   },
+   "text": {
+    "ko": "'오늘도 거울은 그 아이의 이름을 말했다. 나보다 천 배는 아름답다고. 사냥꾼에게 맡겼건만 그는 사슴의 심장을 가져왔다.'",
+    "en": "'Again the mirror spoke that girl's name — a thousand times fairer than I. I sent the huntsman, and he brought back a deer's heart.'",
+    "ja": "'Again the mirror spoke that girl's name — a thousand times fairer than I. I sent the huntsman, and he brought back a deer's heart.'",
+    "zh-CN": "'Again the mirror spoke that girl's name — a thousand times fairer than I. I sent the huntsman, and he brought back a deer's heart.'",
+    "es": "'Again the mirror spoke that girl's name — a thousand times fairer than I. I sent the huntsman, and he brought back a deer's heart.'",
+    "fr": "'Again the mirror spoke that girl's name — a thousand times fairer than I. I sent the huntsman, and he brought back a deer's heart.'"
+   }
+  },
+  "d_huntsman": {
+   "title": {
+    "ko": "사냥꾼의 편지",
+    "en": "The huntsman's letter",
+    "ja": "The huntsman's letter",
+    "zh-CN": "The huntsman's letter",
+    "es": "The huntsman's letter",
+    "fr": "The huntsman's letter"
+   },
+   "text": {
+    "ko": "'저는 공주님을 죽일 수 없었습니다. 일곱 언덕 너머, 일곱 난쟁이에게 보내 드렸습니다. 일곱, 일곱, 일곱 — 그 길을 기억하십시오.'",
+    "en": "'I could not kill the princess. I sent her beyond the seven hills, to the seven dwarfs. Seven, seven, seven — remember the way.'",
+    "ja": "'I could not kill the princess. I sent her beyond the seven hills, to the seven dwarfs. Seven, seven, seven — remember the way.'",
+    "zh-CN": "'I could not kill the princess. I sent her beyond the seven hills, to the seven dwarfs. Seven, seven, seven — remember the way.'",
+    "es": "'I could not kill the princess. I sent her beyond the seven hills, to the seven dwarfs. Seven, seven, seven — remember the way.'",
+    "fr": "'I could not kill the princess. I sent her beyond the seven hills, to the seven dwarfs. Seven, seven, seven — remember the way.'"
+   }
+  },
+  "d_snow": {
+   "title": {
+    "ko": "공주의 쪽지",
+    "en": "The princess's note",
+    "ja": "The princess's note",
+    "zh-CN": "The princess's note",
+    "es": "The princess's note",
+    "fr": "The princess's note"
+   },
+   "text": {
+    "ko": "'친절한 난쟁이 아저씨들께. 오늘 낯선 노파가 빨간 사과를 팔러 왔어요. 문은 열지 않을게요. 약속해요.'",
+    "en": "'Dear kind dwarfs, today a strange old woman came selling red apples. I won't open the door. I promise.'",
+    "ja": "'Dear kind dwarfs, today a strange old woman came selling red apples. I won't open the door. I promise.'",
+    "zh-CN": "'Dear kind dwarfs, today a strange old woman came selling red apples. I won't open the door. I promise.'",
+    "es": "'Dear kind dwarfs, today a strange old woman came selling red apples. I won't open the door. I promise.'",
+    "fr": "'Dear kind dwarfs, today a strange old woman came selling red apples. I won't open the door. I promise.'"
+   }
+  },
+  "d_young_queen": {
+   "title": {
+    "ko": "어린 왕비의 편지",
+    "en": "The young queen's letter",
+    "ja": "The young queen's letter",
+    "zh-CN": "The young queen's letter",
+    "es": "The young queen's letter",
+    "fr": "The young queen's letter"
+   },
+   "text": {
+    "ko": "'어머니, 오늘 거울이 저더러 이 나라에서 가장 아름답대요!' — 수십 년 전, 소녀였던 왕비가 쓴 편지. 거울은 언제나 누군가를 1등으로 만들고, 누군가를 버렸다.",
+    "en": "'Mother, today the mirror said I'm the fairest in the land!' — written decades ago by the queen as a girl. The mirror always crowned someone, and discarded someone.",
+    "ja": "'Mother, today the mirror said I'm the fairest in the land!' — written decades ago by the queen as a girl. The mirror always crowned someone, and discarded someone.",
+    "zh-CN": "'Mother, today the mirror said I'm the fairest in the land!' — written decades ago by the queen as a girl. The mirror always crowned someone, and discarded someone.",
+    "es": "'Mother, today the mirror said I'm the fairest in the land!' — written decades ago by the queen as a girl. The mirror always crowned someone, and discarded someone.",
+    "fr": "'Mother, today the mirror said I'm the fairest in the land!' — written decades ago by the queen as a girl. The mirror always crowned someone, and discarded someone."
+   }
+  }
+ },
+ "endings": [
+  {
+   "id": "new_queen",
+   "kind": "bad",
+   "needs": [
+    "took_crown"
+   ],
+   "title": {
+    "ko": "새로운 왕비",
+    "en": "The new queen",
+    "ja": "The new queen",
+    "zh-CN": "The new queen",
+    "es": "The new queen",
+    "fr": "The new queen"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "왕관을 쓰고 거울 밖으로 걸어 나왔다. 성의 모든 거울이 당신을 비춘다.",
+      "en": "You step out of the mirror wearing the crown. Every mirror in the castle reflects you.",
+      "ja": "You step out of the mirror wearing the crown. Every mirror in the castle reflects you.",
+      "zh-CN": "You step out of the mirror wearing the crown. Every mirror in the castle reflects you.",
+      "es": "You step out of the mirror wearing the crown. Every mirror in the castle reflects you.",
+      "fr": "You step out of the mirror wearing the crown. Every mirror in the castle reflects you."
+     }
+    },
+    {
+     "who": "MIRROR",
+     "text": {
+      "ko": "거울아, 거울아… 이 세상에서 누가 제일 아름답니? — 당신은 이미 그 질문을 멈출 수 없다.",
+      "en": "Mirror, mirror… who is the fairest? — you already cannot stop asking.",
+      "ja": "Mirror, mirror… who is the fairest? — you already cannot stop asking.",
+      "zh-CN": "Mirror, mirror… who is the fairest? — you already cannot stop asking.",
+      "es": "Mirror, mirror… who is the fairest? — you already cannot stop asking.",
+      "fr": "Mirror, mirror… who is the fairest? — you already cannot stop asking."
+     }
+    }
+   ]
+  },
+  {
+   "id": "awakened",
+   "kind": "true",
+   "needs": [
+    "woke_snow",
+    "d_queen",
+    "d_huntsman",
+    "d_snow"
+   ],
+   "title": {
+    "ko": "깨어난 공주",
+    "en": "The princess awakens",
+    "ja": "The princess awakens",
+    "zh-CN": "The princess awakens",
+    "es": "The princess awakens",
+    "fr": "The princess awakens"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "유리관을 조심스럽게 들어 올리자 사과 조각이 떨어지고, 소녀가 숨을 쉬었다.",
+      "en": "As you gently lift the coffin, the apple piece falls free, and the girl breathes.",
+      "ja": "As you gently lift the coffin, the apple piece falls free, and the girl breathes.",
+      "zh-CN": "As you gently lift the coffin, the apple piece falls free, and the girl breathes.",
+      "es": "As you gently lift the coffin, the apple piece falls free, and the girl breathes.",
+      "fr": "As you gently lift the coffin, the apple piece falls free, and the girl breathes."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "그 순간 왕비의 거울이 산산이 부서졌다. 주문이 풀리고, 당신은 원래 세계의 바닥에 서 있었다.",
+      "en": "In that instant the queen's mirror shatters. The spell breaks, and you stand on the floor of the real world.",
+      "ja": "In that instant the queen's mirror shatters. The spell breaks, and you stand on the floor of the real world.",
+      "zh-CN": "In that instant the queen's mirror shatters. The spell breaks, and you stand on the floor of the real world.",
+      "es": "In that instant the queen's mirror shatters. The spell breaks, and you stand on the floor of the real world.",
+      "fr": "In that instant the queen's mirror shatters. The spell breaks, and you stand on the floor of the real world."
+     }
+    }
+   ]
+  },
+  {
+   "id": "returned",
+   "kind": "normal",
+   "title": {
+    "ko": "거울 밖으로",
+    "en": "Out of the mirror",
+    "ja": "Out of the mirror",
+    "zh-CN": "Out of the mirror",
+    "es": "Out of the mirror",
+    "fr": "Out of the mirror"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "마지막 거울을 통과하자 차가운 공기가 폐로 밀려들었다.",
+      "en": "You pass through the last mirror and cold air fills your lungs.",
+      "ja": "You pass through the last mirror and cold air fills your lungs.",
+      "zh-CN": "You pass through the last mirror and cold air fills your lungs.",
+      "es": "You pass through the last mirror and cold air fills your lungs.",
+      "fr": "You pass through the last mirror and cold air fills your lungs."
+     }
+    },
+    {
+     "who": "ME",
+     "text": {
+      "ko": "돌아왔어… 하지만 그 소녀는 아직 잠들어 있겠지.",
+      "en": "I'm back… but that girl must still be sleeping.",
+      "ja": "I'm back… but that girl must still be sleeping.",
+      "zh-CN": "I'm back… but that girl must still be sleeping.",
+      "es": "I'm back… but that girl must still be sleeping.",
+      "fr": "I'm back… but that girl must still be sleeping."
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "uv_lamp": {
+   "icon": "🔦",
+   "name": {
+    "ko": "자외선 등불",
+    "en": "UV lantern",
+    "ja": "UV lantern",
+    "zh-CN": "UV lantern",
+    "es": "UV lantern",
+    "fr": "UV lantern"
+   },
+   "desc": {
+    "ko": "보이지 않는 글씨를 비춘다.",
+    "en": "Reveals invisible writing.",
+    "ja": "Reveals invisible writing.",
+    "zh-CN": "Reveals invisible writing.",
+    "es": "Reveals invisible writing.",
+    "fr": "Reveals invisible writing."
+   }
+  },
+  "mirror_shard": {
+   "icon": "🔷",
+   "name": {
+    "ko": "거울 조각",
+    "en": "Mirror shard",
+    "ja": "Mirror shard",
+    "zh-CN": "Mirror shard",
+    "es": "Mirror shard",
+    "fr": "Mirror shard"
+   },
+   "desc": {
+    "ko": "반대편 세계가 비쳐 보이는 조각.",
+    "en": "A shard that shows another world.",
+    "ja": "A shard that shows another world.",
+    "zh-CN": "A shard that shows another world.",
+    "es": "A shard that shows another world.",
+    "fr": "A shard that shows another world."
+   }
+  },
+  "golden_comb": {
+   "icon": "🪮",
+   "name": {
+    "ko": "황금 빗",
+    "en": "Golden comb",
+    "ja": "Golden comb",
+    "zh-CN": "Golden comb",
+    "es": "Golden comb",
+    "fr": "Golden comb"
+   },
+   "desc": {
+    "ko": "독이 발린 빗. 맨손으로 잡지 말 것.",
+    "en": "A poisoned comb. Don't touch the teeth.",
+    "ja": "A poisoned comb. Don't touch the teeth.",
+    "zh-CN": "A poisoned comb. Don't touch the teeth.",
+    "es": "A poisoned comb. Don't touch the teeth.",
+    "fr": "A poisoned comb. Don't touch the teeth."
+   }
+  }
+ },
+ "combos": [],
+ "toggle_groups": [
+  {
+   "id": "beam",
+   "objects": [
+    "mirror_a",
+    "mirror_b",
+    "mirror_c"
+   ],
+   "solution": [
+    1,
+    2,
+    3
+   ],
+   "on_solve": [
+    {
+     "reveal": "safe"
+    },
+    {
+     "msg": {
+      "ko": "빛줄기가 세 거울을 지나 벽을 비추자 숨겨진 금고가 나타났다!",
+      "en": "The beam bounces through all three mirrors and reveals a hidden safe!",
+      "ja": "The beam bounces through all three mirrors and reveals a hidden safe!",
+      "zh-CN": "The beam bounces through all three mirrors and reveals a hidden safe!",
+      "es": "The beam bounces through all three mirrors and reveals a hidden safe!",
+      "fr": "The beam bounces through all three mirrors and reveals a hidden safe!"
+     }
+    }
+   ]
+  }
+ ],
+ "decor": [
+  {
+   "model": "ornate_mirror_01",
+   "pos": [
+    -3.95,
+    1.8,
+    0.6
+   ],
+   "rot": 90,
+   "fit": 1.4
+  },
+  {
+   "model": "Chandelier_03",
+   "pos": [
+    0,
+    3.6,
+    0
+   ],
+   "fit": 1.0
+  },
+  {
+   "model": "Ottoman_01",
+   "pos": [
+    2.6,
+    0,
+    1.6
+   ],
+   "fit": 0.45,
+   "radius": 0.4
+  },
+  {
+   "model": "chinese_screen_panels",
+   "pos": [
+    3.3,
+    0,
+    2.6
+   ],
+   "rot": -40,
+   "fit": 1.8,
+   "radius": 0.5
+  },
+  {
+   "model": "ornate_mirror_01",
+   "pos": [
+    15.05,
+    1.8,
+    2.2
+   ],
+   "rot": 90,
+   "fit": 1.6
+  },
+  {
+   "model": "ornate_mirror_01",
+   "pos": [
+    24.95,
+    1.8,
+    2.2
+   ],
+   "rot": -90,
+   "fit": 1.6
+  },
+  {
+   "model": "Chandelier_01",
+   "pos": [
+    20,
+    4.0,
+    0
+   ],
+   "fit": 1.2
+  },
+  {
+   "model": "wooden_stool_01",
+   "pos": [
+    38.0,
+    0,
+    1.0
+   ],
+   "fit": 0.45,
+   "radius": 0.25
+  },
+  {
+   "model": "wooden_stool_01",
+   "pos": [
+    39.0,
+    0,
+    1.0
+   ],
+   "fit": 0.45,
+   "radius": 0.25
+  },
+  {
+   "model": "wooden_stool_02",
+   "pos": [
+    40.0,
+    0,
+    1.0
+   ],
+   "fit": 0.45,
+   "radius": 0.25
+  },
+  {
+   "model": "brass_goblets",
+   "pos": [
+    39.0,
+    0.8,
+    0.2
+   ],
+   "fit": 0.18
+  },
+  {
+   "model": "Shelf_01",
+   "pos": [
+    44.3,
+    0,
+    -2.5
+   ],
+   "rot": -90,
+   "fit": 1.6,
+   "radius": 0.4
+  },
+  {
+   "model": "wooden_lantern_01",
+   "pos": [
+    41.5,
+    0.8,
+    0.2
+   ],
+   "fit": 0.35
+  },
+  {
+   "model": "shrub_01",
+   "pos": [
+    56.0,
+    0,
+    -4.0
+   ],
+   "fit": 1.5,
+   "radius": 0.8
+  },
+  {
+   "model": "shrub_01",
+   "pos": [
+    64.0,
+    0,
+    3.8
+   ],
+   "rot": 120,
+   "fit": 1.3,
+   "radius": 0.7
+  },
+  {
+   "model": "rock_moss_set_01",
+   "pos": [
+    63.5,
+    0,
+    -4.0
+   ],
+   "fit": 0.7,
+   "radius": 0.9
+  }
+ ],
+ "objects": [
+  {
+   "id": "wall_mirror",
+   "kind": "standing_mirror",
+   "room": "chamber",
+   "pos": [
+    0,
+    0,
+    -3.25
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "벽의 거울",
+    "en": "The mirror on the wall",
+    "ja": "The mirror on the wall",
+    "zh-CN": "The mirror on the wall",
+    "es": "The mirror on the wall",
+    "fr": "The mirror on the wall"
+   },
+   "inspect": {
+    "text": {
+     "ko": "왕비의 마법 거울. 말을 걸면 대답할 것 같다.",
+     "en": "The queen's magic mirror. It may answer if spoken to.",
+     "ja": "The queen's magic mirror. It may answer if spoken to.",
+     "zh-CN": "The queen's magic mirror. It may answer if spoken to.",
+     "es": "The queen's magic mirror. It may answer if spoken to.",
+     "fr": "The queen's magic mirror. It may answer if spoken to."
+    }
+   },
+   "talk": [
+    {
+     "id": "w1",
+     "who": "MIRROR",
+     "lines": [
+      {
+       "who": "MIRROR",
+       "text": {
+        "ko": "질문하라, 거울 안의 손님이여.",
+        "en": "Ask, guest within the glass.",
+        "ja": "Ask, guest within the glass.",
+        "zh-CN": "Ask, guest within the glass.",
+        "es": "Ask, guest within the glass.",
+        "fr": "Ask, guest within the glass."
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "fairest",
+       "label": {
+        "ko": "이 세상에서 누가 제일 아름답니?",
+        "en": "Who is the fairest of them all?",
+        "ja": "Who is the fairest of them all?",
+        "zh-CN": "Who is the fairest of them all?",
+        "es": "Who is the fairest of them all?",
+        "fr": "Who is the fairest of them all?"
+       },
+       "reply": [
+        {
+         "who": "MIRROR",
+         "text": {
+          "ko": "일곱 언덕 너머, 일곱 난쟁이 곁에 잠든 소녀. 그녀가 천 배는 더 아름답다.",
+          "en": "Beyond the seven hills, beside the seven dwarfs, sleeps a girl a thousand times fairer.",
+          "ja": "Beyond the seven hills, beside the seven dwarfs, sleeps a girl a thousand times fairer.",
+          "zh-CN": "Beyond the seven hills, beside the seven dwarfs, sleeps a girl a thousand times fairer.",
+          "es": "Beyond the seven hills, beside the seven dwarfs, sleeps a girl a thousand times fairer.",
+          "fr": "Beyond the seven hills, beside the seven dwarfs, sleeps a girl a thousand times fairer."
+         }
+        }
+       ]
+      },
+      {
+       "id": "exit",
+       "label": {
+        "ko": "출구는 어디니?",
+        "en": "Where is the way out?",
+        "ja": "Where is the way out?",
+        "zh-CN": "Where is the way out?",
+        "es": "Where is the way out?",
+        "fr": "Where is the way out?"
+       },
+       "reply": [
+        {
+         "who": "MIRROR",
+         "text": {
+          "ko": "이곳에선 모든 것이 거꾸로다. 보이는 숫자는 반대로 읽어라. 보이지 않는 글씨는 보이지 않는 빛으로.",
+          "en": "Here everything runs backwards — read the numbers you see in reverse. Invisible writing needs invisible light.",
+          "ja": "Here everything runs backwards — read the numbers you see in reverse. Invisible writing needs invisible light.",
+          "zh-CN": "Here everything runs backwards — read the numbers you see in reverse. Invisible writing needs invisible light.",
+          "es": "Here everything runs backwards — read the numbers you see in reverse. Invisible writing needs invisible light.",
+          "fr": "Here everything runs backwards — read the numbers you see in reverse. Invisible writing needs invisible light."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vanity",
+   "kind": "vanity",
+   "room": "chamber",
+   "pos": [
+    -2.6,
+    0,
+    -2.8
+   ],
+   "rot": 20,
+   "name": {
+    "ko": "화장대",
+    "en": "Vanity",
+    "ja": "Vanity",
+    "zh-CN": "Vanity",
+    "es": "Vanity",
+    "fr": "Vanity"
+   },
+   "inspect": {
+    "hint_code": "M1",
+    "text": {
+     "ko": "거울 틀에 카드 한 장이 꽂혀 있다: 『 1 8 5 』 — 하지만 여기는 거울 속 세계. 보이는 것은 모두 뒤집혀 있다.",
+     "en": "A card is tucked into the mirror frame: 『 1 8 5 』 — but this is the world inside the mirror. Everything you see is reversed.",
+     "ja": "A card is tucked into the mirror frame: 『 1 8 5 』 — but this is the world inside the mirror. Everything you see is reversed.",
+     "zh-CN": "A card is tucked into the mirror frame: 『 1 8 5 』 — but this is the world inside the mirror. Everything you see is reversed.",
+     "es": "A card is tucked into the mirror frame: 『 1 8 5 』 — but this is the world inside the mirror. Everything you see is reversed.",
+     "fr": "A card is tucked into the mirror frame: 『 1 8 5 』 — but this is the world inside the mirror. Everything you see is reversed."
+    }
+   }
+  },
+  {
+   "id": "queen_diary",
+   "kind": "book",
+   "room": "chamber",
+   "pos": [
+    -2.2,
+    0.82,
+    -2.6
+   ],
+   "rot": 30,
+   "name": {
+    "ko": "자물쇠 달린 일기",
+    "en": "Locked diary",
+    "ja": "Locked diary",
+    "zh-CN": "Locked diary",
+    "es": "Locked diary",
+    "fr": "Locked diary"
+   },
+   "diary": "d_queen",
+   "inspect": {
+    "text": {
+     "ko": "자물쇠가 망가진 왕비의 일기.",
+     "en": "The queen's diary, its clasp broken.",
+     "ja": "The queen's diary, its clasp broken.",
+     "zh-CN": "The queen's diary, its clasp broken.",
+     "es": "The queen's diary, its clasp broken.",
+     "fr": "The queen's diary, its clasp broken."
+    }
+   }
+  },
+  {
+   "id": "jewel_box",
+   "kind": "jewel_box",
+   "room": "chamber",
+   "pos": [
+    2.6,
+    0.82,
+    -2.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "보석함",
+    "en": "Jewel box",
+    "ja": "Jewel box",
+    "zh-CN": "Jewel box",
+    "es": "Jewel box",
+    "fr": "Jewel box"
+   },
+   "inspect": {
+    "hint_code": "M1",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠. 거울 문양이 새겨져 있다.",
+     "en": "A 3-digit lock engraved with a mirror pattern.",
+     "ja": "A 3-digit lock engraved with a mirror pattern.",
+     "zh-CN": "A 3-digit lock engraved with a mirror pattern.",
+     "es": "A 3-digit lock engraved with a mirror pattern.",
+     "fr": "A 3-digit lock engraved with a mirror pattern."
+    },
+    "open_text": {
+     "ko": "빈 보석함.",
+     "en": "An empty jewel box.",
+     "ja": "An empty jewel box.",
+     "zh-CN": "An empty jewel box.",
+     "es": "An empty jewel box.",
+     "fr": "An empty jewel box."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "581",
+    "on_open": [
+     {
+      "give": "uv_lamp"
+     },
+     {
+      "msg": {
+       "ko": "보석함 안에 자외선 등불이 들어 있었다.",
+       "en": "A UV lantern lies inside the jewel box.",
+       "ja": "A UV lantern lies inside the jewel box.",
+       "zh-CN": "A UV lantern lies inside the jewel box.",
+       "es": "A UV lantern lies inside the jewel box.",
+       "fr": "A UV lantern lies inside the jewel box."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "jewel_table",
+   "kind": "table",
+   "room": "chamber",
+   "pos": [
+    2.6,
+    0,
+    -2.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "보석 탁자",
+    "en": "Jewel table",
+    "ja": "Jewel table",
+    "zh-CN": "Jewel table",
+    "es": "Jewel table",
+    "fr": "Jewel table"
+   },
+   "model": "ClassicConsole_01",
+   "fit": [
+    1.2,
+    0.82,
+    0.5
+   ]
+  },
+  {
+   "id": "floor",
+   "kind": "floor_tiles",
+   "room": "chamber",
+   "pos": [
+    0,
+    0.01,
+    0.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "대리석 바닥",
+    "en": "Marble floor",
+    "ja": "Marble floor",
+    "zh-CN": "Marble floor",
+    "es": "Marble floor",
+    "fr": "Marble floor"
+   },
+   "inspect": {
+    "hint_code": "M2",
+    "text": {
+     "ko": "반짝이는 대리석 바닥.",
+     "en": "A gleaming marble floor.",
+     "ja": "A gleaming marble floor.",
+     "zh-CN": "A gleaming marble floor.",
+     "es": "A gleaming marble floor.",
+     "fr": "A gleaming marble floor."
+    },
+    "uv_text": {
+     "ko": "바닥에 빛나는 숫자: 1 1 2 1",
+     "en": "Glowing numbers on the floor: 1 1 2 1",
+     "ja": "Glowing numbers on the floor: 1 1 2 1",
+     "zh-CN": "Glowing numbers on the floor: 1 1 2 1",
+     "es": "Glowing numbers on the floor: 1 1 2 1",
+     "fr": "Glowing numbers on the floor: 1 1 2 1"
+    }
+   }
+  },
+  {
+   "id": "hall_door",
+   "kind": "grand_door",
+   "room": "chamber",
+   "pos": [
+    3.95,
+    0,
+    0.6
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "회랑의 문",
+    "en": "Door to the hall",
+    "ja": "Door to the hall",
+    "zh-CN": "Door to the hall",
+    "es": "Door to the hall",
+    "fr": "Door to the hall"
+   },
+   "inspect": {
+    "hint_code": "M2",
+    "text": {
+     "ko": "네 자리 숫자 자물쇠.",
+     "en": "A 4-digit lock.",
+     "ja": "A 4-digit lock.",
+     "zh-CN": "A 4-digit lock.",
+     "es": "A 4-digit lock.",
+     "fr": "A 4-digit lock."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "1121",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "chime"
+      }
+     },
+     {
+      "scene": "hall"
+     },
+     {
+      "goto": {
+       "pos": [
+        16.2,
+        0
+       ],
+       "yaw": -90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     16.2,
+     0
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "back_chamber",
+   "kind": "door",
+   "room": "hall",
+   "pos": [
+    15.05,
+    0,
+    -1.6
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "화장실로",
+    "en": "Back to the chamber",
+    "ja": "Back to the chamber",
+    "zh-CN": "Back to the chamber",
+    "es": "Back to the chamber",
+    "fr": "Back to the chamber"
+   },
+   "goto": {
+    "pos": [
+     3.0,
+     0.6
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "beam_text",
+   "kind": "wall_text",
+   "room": "hall",
+   "pos": [
+    20,
+    2.6,
+    -3.45
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "금빛 글귀",
+    "en": "Golden inscription",
+    "ja": "Golden inscription",
+    "zh-CN": "Golden inscription",
+    "es": "Golden inscription",
+    "fr": "Golden inscription"
+   },
+   "text": "☀ → ⟶",
+   "inspect": {
+    "hint_code": "M3",
+    "text": {
+     "ko": "'새벽의 거울은 동쪽을, 한낮의 거울은 남쪽을, 황혼의 거울은 서쪽을 보라.' (왼쪽부터 새벽·한낮·황혼)",
+     "en": "'The dawn mirror faces east, the noon mirror south, the dusk mirror west.' (left to right: dawn, noon, dusk)",
+     "ja": "'The dawn mirror faces east, the noon mirror south, the dusk mirror west.' (left to right: dawn, noon, dusk)",
+     "zh-CN": "'The dawn mirror faces east, the noon mirror south, the dusk mirror west.' (left to right: dawn, noon, dusk)",
+     "es": "'The dawn mirror faces east, the noon mirror south, the dusk mirror west.' (left to right: dawn, noon, dusk)",
+     "fr": "'The dawn mirror faces east, the noon mirror south, the dusk mirror west.' (left to right: dawn, noon, dusk)"
+    }
+   }
+  },
+  {
+   "id": "mirror_a",
+   "kind": "rot_mirror",
+   "room": "hall",
+   "pos": [
+    17.8,
+    0,
+    -1.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "새벽의 거울",
+    "en": "Dawn mirror",
+    "ja": "Dawn mirror",
+    "zh-CN": "Dawn mirror",
+    "es": "Dawn mirror",
+    "fr": "Dawn mirror"
+   },
+   "toggle": {
+    "states": 4
+   },
+   "inspect": {
+    "hint_code": "M3",
+    "text": {
+     "ko": "돌리면 방향이 바뀌는 거울.",
+     "en": "A mirror that turns to face a new direction.",
+     "ja": "A mirror that turns to face a new direction.",
+     "zh-CN": "A mirror that turns to face a new direction.",
+     "es": "A mirror that turns to face a new direction.",
+     "fr": "A mirror that turns to face a new direction."
+    }
+   }
+  },
+  {
+   "id": "mirror_b",
+   "kind": "rot_mirror",
+   "room": "hall",
+   "pos": [
+    20.0,
+    0,
+    -1.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "한낮의 거울",
+    "en": "Noon mirror",
+    "ja": "Noon mirror",
+    "zh-CN": "Noon mirror",
+    "es": "Noon mirror",
+    "fr": "Noon mirror"
+   },
+   "toggle": {
+    "states": 4
+   },
+   "inspect": {
+    "hint_code": "M3",
+    "text": {
+     "ko": "돌리면 방향이 바뀌는 거울.",
+     "en": "A mirror that turns to face a new direction.",
+     "ja": "A mirror that turns to face a new direction.",
+     "zh-CN": "A mirror that turns to face a new direction.",
+     "es": "A mirror that turns to face a new direction.",
+     "fr": "A mirror that turns to face a new direction."
+    }
+   }
+  },
+  {
+   "id": "mirror_c",
+   "kind": "rot_mirror",
+   "room": "hall",
+   "pos": [
+    22.2,
+    0,
+    -1.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "황혼의 거울",
+    "en": "Dusk mirror",
+    "ja": "Dusk mirror",
+    "zh-CN": "Dusk mirror",
+    "es": "Dusk mirror",
+    "fr": "Dusk mirror"
+   },
+   "toggle": {
+    "states": 4
+   },
+   "inspect": {
+    "hint_code": "M3",
+    "text": {
+     "ko": "돌리면 방향이 바뀌는 거울.",
+     "en": "A mirror that turns to face a new direction.",
+     "ja": "A mirror that turns to face a new direction.",
+     "zh-CN": "A mirror that turns to face a new direction.",
+     "es": "A mirror that turns to face a new direction.",
+     "fr": "A mirror that turns to face a new direction."
+    }
+   }
+  },
+  {
+   "id": "huntsman_letter",
+   "kind": "note",
+   "room": "hall",
+   "pos": [
+    23.8,
+    0.02,
+    2.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "떨어진 편지",
+    "en": "A dropped letter",
+    "ja": "A dropped letter",
+    "zh-CN": "A dropped letter",
+    "es": "A dropped letter",
+    "fr": "A dropped letter"
+   },
+   "diary": "d_huntsman",
+   "inspect": {
+    "hint_code": "M4",
+    "text": {
+     "ko": "사냥꾼의 문장이 찍힌 편지.",
+     "en": "A letter stamped with the huntsman's crest.",
+     "ja": "A letter stamped with the huntsman's crest.",
+     "zh-CN": "A letter stamped with the huntsman's crest.",
+     "es": "A letter stamped with the huntsman's crest.",
+     "fr": "A letter stamped with the huntsman's crest."
+    }
+   }
+  },
+  {
+   "id": "safe",
+   "kind": "wall_safe",
+   "room": "hall",
+   "pos": [
+    20,
+    1.5,
+    -3.45
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "숨겨진 금고",
+    "en": "Hidden safe",
+    "ja": "Hidden safe",
+    "zh-CN": "Hidden safe",
+    "es": "Hidden safe",
+    "fr": "Hidden safe"
+   },
+   "hidden": true,
+   "inspect": {
+    "hint_code": "M4",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠.",
+     "en": "A 3-digit lock.",
+     "ja": "A 3-digit lock.",
+     "zh-CN": "A 3-digit lock.",
+     "es": "A 3-digit lock.",
+     "fr": "A 3-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 금고.",
+     "en": "An empty safe.",
+     "ja": "An empty safe.",
+     "zh-CN": "An empty safe.",
+     "es": "An empty safe.",
+     "fr": "An empty safe."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "777",
+    "on_open": [
+     {
+      "give": "mirror_shard"
+     },
+     {
+      "msg": {
+       "ko": "금고 안에서 푸르게 빛나는 거울 조각을 찾았다.",
+       "en": "Inside the safe, a blue-glowing mirror shard.",
+       "ja": "Inside the safe, a blue-glowing mirror shard.",
+       "zh-CN": "Inside the safe, a blue-glowing mirror shard.",
+       "es": "Inside the safe, a blue-glowing mirror shard.",
+       "fr": "Inside the safe, a blue-glowing mirror shard."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "portal",
+   "kind": "cracked_mirror",
+   "room": "hall",
+   "pos": [
+    24.5,
+    0,
+    -1.6
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "금 간 큰 거울",
+    "en": "Large cracked mirror",
+    "ja": "Large cracked mirror",
+    "zh-CN": "Large cracked mirror",
+    "es": "Large cracked mirror",
+    "fr": "Large cracked mirror"
+   },
+   "inspect": {
+    "hint_code": "M5",
+    "text": {
+     "ko": "한 조각이 비어 있는 거울. 깨진 자리 너머로 나무 냄새가 난다.",
+     "en": "A mirror missing one piece. Beyond the gap you smell wood.",
+     "ja": "A mirror missing one piece. Beyond the gap you smell wood.",
+     "zh-CN": "A mirror missing one piece. Beyond the gap you smell wood.",
+     "es": "A mirror missing one piece. Beyond the gap you smell wood.",
+     "fr": "A mirror missing one piece. Beyond the gap you smell wood."
+    }
+   },
+   "use": {
+    "item": "mirror_shard",
+    "consume": false,
+    "on_use": [
+     {
+      "fx": {
+       "lights": "flash",
+       "sound": "whisper"
+      }
+     },
+     {
+      "scene": "cottage"
+     },
+     {
+      "goto": {
+       "pos": [
+        43.5,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     43.5,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_hall",
+   "kind": "cracked_mirror",
+   "room": "cottage",
+   "pos": [
+    44.3,
+    0,
+    1.5
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "돌아가는 거울",
+    "en": "Mirror back",
+    "ja": "Mirror back",
+    "zh-CN": "Mirror back",
+    "es": "Mirror back",
+    "fr": "Mirror back"
+   },
+   "goto": {
+    "pos": [
+     23.4,
+     -1.6
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "dwarf",
+   "kind": "chair",
+   "room": "cottage",
+   "pos": [
+    36.6,
+    0,
+    -2.6
+   ],
+   "rot": 45,
+   "name": {
+    "ko": "맏이 난쟁이",
+    "en": "The eldest dwarf",
+    "ja": "The eldest dwarf",
+    "zh-CN": "The eldest dwarf",
+    "es": "The eldest dwarf",
+    "fr": "The eldest dwarf"
+   },
+   "inspect": {
+    "text": {
+     "ko": "흰 수염의 난쟁이가 의자에 앉아 파이프를 문다.",
+     "en": "A white-bearded dwarf sits puffing a pipe.",
+     "ja": "A white-bearded dwarf sits puffing a pipe.",
+     "zh-CN": "A white-bearded dwarf sits puffing a pipe.",
+     "es": "A white-bearded dwarf sits puffing a pipe.",
+     "fr": "A white-bearded dwarf sits puffing a pipe."
+    }
+   },
+   "talk": [
+    {
+     "id": "d1",
+     "who": "DWARF",
+     "lines": [
+      {
+       "who": "DWARF",
+       "text": {
+        "ko": "거울에서 나온 손님이라니! 왕비의 짓이군.",
+        "en": "A guest out of a mirror! The queen's doing, no doubt.",
+        "ja": "A guest out of a mirror! The queen's doing, no doubt.",
+        "zh-CN": "A guest out of a mirror! The queen's doing, no doubt.",
+        "es": "A guest out of a mirror! The queen's doing, no doubt.",
+        "fr": "A guest out of a mirror! The queen's doing, no doubt."
+       }
+      },
+      {
+       "who": "DWARF",
+       "text": {
+        "ko": "빈터로 가는 문은 빗 모양 자물쇠야. 그 빗은 찬장에 넣어 뒀지. 번호는 우리 모자걸이에 있어.",
+        "en": "The door to the glade has a comb-shaped lock. The comb's in the cupboard — the code is on our hat pegs.",
+        "ja": "The door to the glade has a comb-shaped lock. The comb's in the cupboard — the code is on our hat pegs.",
+        "zh-CN": "The door to the glade has a comb-shaped lock. The comb's in the cupboard — the code is on our hat pegs.",
+        "es": "The door to the glade has a comb-shaped lock. The comb's in the cupboard — the code is on our hat pegs.",
+        "fr": "The door to the glade has a comb-shaped lock. The comb's in the cupboard — the code is on our hat pegs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hat_pegs",
+   "kind": "wall_text",
+   "room": "cottage",
+   "pos": [
+    40,
+    1.7,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "모자걸이",
+    "en": "Hat pegs",
+    "ja": "Hat pegs",
+    "zh-CN": "Hat pegs",
+    "es": "Hat pegs",
+    "fr": "Hat pegs"
+   },
+   "text": "Ⅲ · Ⅶ · Ⅰ",
+   "inspect": {
+    "hint_code": "M6",
+    "text": {
+     "ko": "일곱 개의 모자걸이 중 세 개에만 모자가 걸려 있고, 걸이 위에 로마 숫자: Ⅲ · Ⅶ · Ⅰ",
+     "en": "Only three of the seven pegs hold hats, marked with Roman numerals: Ⅲ · Ⅶ · Ⅰ",
+     "ja": "Only three of the seven pegs hold hats, marked with Roman numerals: Ⅲ · Ⅶ · Ⅰ",
+     "zh-CN": "Only three of the seven pegs hold hats, marked with Roman numerals: Ⅲ · Ⅶ · Ⅰ",
+     "es": "Only three of the seven pegs hold hats, marked with Roman numerals: Ⅲ · Ⅶ · Ⅰ",
+     "fr": "Only three of the seven pegs hold hats, marked with Roman numerals: Ⅲ · Ⅶ · Ⅰ"
+    }
+   }
+  },
+  {
+   "id": "cupboard",
+   "kind": "cabinet",
+   "room": "cottage",
+   "pos": [
+    42.4,
+    0,
+    -3.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "찬장",
+    "en": "Cupboard",
+    "ja": "Cupboard",
+    "zh-CN": "Cupboard",
+    "es": "Cupboard",
+    "fr": "Cupboard"
+   },
+   "inspect": {
+    "hint_code": "M6",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠.",
+     "en": "A 3-digit lock.",
+     "ja": "A 3-digit lock.",
+     "zh-CN": "A 3-digit lock.",
+     "es": "A 3-digit lock.",
+     "fr": "A 3-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 찬장.",
+     "en": "An empty cupboard.",
+     "ja": "An empty cupboard.",
+     "zh-CN": "An empty cupboard.",
+     "es": "An empty cupboard.",
+     "fr": "An empty cupboard."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "371",
+    "on_open": [
+     {
+      "give": "golden_comb"
+     },
+     {
+      "msg": {
+       "ko": "천에 싸인 황금 빗을 꺼냈다.",
+       "en": "You take out a golden comb wrapped in cloth.",
+       "ja": "You take out a golden comb wrapped in cloth.",
+       "zh-CN": "You take out a golden comb wrapped in cloth.",
+       "es": "You take out a golden comb wrapped in cloth.",
+       "fr": "You take out a golden comb wrapped in cloth."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "snow_note",
+   "kind": "note",
+   "room": "cottage",
+   "pos": [
+    37.4,
+    0.6,
+    2.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "침대 위 쪽지",
+    "en": "Note on the bed",
+    "ja": "Note on the bed",
+    "zh-CN": "Note on the bed",
+    "es": "Note on the bed",
+    "fr": "Note on the bed"
+   },
+   "diary": "d_snow",
+   "inspect": {
+    "text": {
+     "ko": "작은 침대 위에 놓인 쪽지.",
+     "en": "A note left on a little bed.",
+     "ja": "A note left on a little bed.",
+     "zh-CN": "A note left on a little bed.",
+     "es": "A note left on a little bed.",
+     "fr": "A note left on a little bed."
+    }
+   }
+  },
+  {
+   "id": "small_bed",
+   "kind": "bed",
+   "room": "cottage",
+   "pos": [
+    37.4,
+    0,
+    2.8
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "작은 침대",
+    "en": "Little bed",
+    "ja": "Little bed",
+    "zh-CN": "Little bed",
+    "es": "Little bed",
+    "fr": "Little bed"
+   },
+   "inspect": {
+    "text": {
+     "ko": "일곱 개 중 하나뿐인 큰 침대.",
+     "en": "The one big bed among seven small ones.",
+     "ja": "The one big bed among seven small ones.",
+     "zh-CN": "The one big bed among seven small ones.",
+     "es": "The one big bed among seven small ones.",
+     "fr": "The one big bed among seven small ones."
+    }
+   }
+  },
+  {
+   "id": "dwarf_table",
+   "kind": "table",
+   "room": "cottage",
+   "pos": [
+    39.0,
+    0,
+    0.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "긴 식탁",
+    "en": "Long table",
+    "ja": "Long table",
+    "zh-CN": "Long table",
+    "es": "Long table",
+    "fr": "Long table"
+   },
+   "model": "WoodenTable_02",
+   "fit": [
+    2.2,
+    0.75,
+    0.9
+   ]
+  },
+  {
+   "id": "glade_door",
+   "kind": "door",
+   "room": "cottage",
+   "pos": [
+    35.55,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "빈터로 가는 문",
+    "en": "Door to the glade",
+    "ja": "Door to the glade",
+    "zh-CN": "Door to the glade",
+    "es": "Door to the glade",
+    "fr": "Door to the glade"
+   },
+   "inspect": {
+    "hint_code": "M6",
+    "text": {
+     "ko": "빗 모양의 자물쇠가 달린 문.",
+     "en": "A door with a comb-shaped lock.",
+     "ja": "A door with a comb-shaped lock.",
+     "zh-CN": "A door with a comb-shaped lock.",
+     "es": "A door with a comb-shaped lock.",
+     "fr": "A door with a comb-shaped lock."
+    }
+   },
+   "use": {
+    "item": "golden_comb",
+    "on_use": [
+     {
+      "fx": {
+       "sound": "creak"
+      }
+     },
+     {
+      "scene": "glade"
+     },
+     {
+      "goto": {
+       "pos": [
+        64,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     64,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_cottage",
+   "kind": "door",
+   "room": "glade",
+   "pos": [
+    64.95,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "오두막으로",
+    "en": "Back to the cottage",
+    "ja": "Back to the cottage",
+    "zh-CN": "Back to the cottage",
+    "es": "Back to the cottage",
+    "fr": "Back to the cottage"
+   },
+   "goto": {
+    "pos": [
+     36.4,
+     0
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "coffin",
+   "kind": "display_case",
+   "room": "glade",
+   "pos": [
+    60,
+    0,
+    -1.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "유리관",
+    "en": "Glass coffin",
+    "ja": "Glass coffin",
+    "zh-CN": "Glass coffin",
+    "es": "Glass coffin",
+    "fr": "Glass coffin"
+   },
+   "inspect": {
+    "text": {
+     "ko": "유리관 속에서 소녀가 잠들어 있다. 관 옆에는 왕비의 왕관이 떨어져 있다.",
+     "en": "A girl sleeps inside the glass coffin. The queen's crown lies beside it.",
+     "ja": "A girl sleeps inside the glass coffin. The queen's crown lies beside it.",
+     "zh-CN": "A girl sleeps inside the glass coffin. The queen's crown lies beside it.",
+     "es": "A girl sleeps inside the glass coffin. The queen's crown lies beside it.",
+     "fr": "A girl sleeps inside the glass coffin. The queen's crown lies beside it."
+    }
+   },
+   "talk": [
+    {
+     "id": "g1",
+     "who": "NARR",
+     "lines": [
+      {
+       "who": "NARR",
+       "text": {
+        "ko": "무엇을 할까?",
+        "en": "What will you do?",
+        "ja": "What will you do?",
+        "zh-CN": "What will you do?",
+        "es": "What will you do?",
+        "fr": "What will you do?"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "lift",
+       "label": {
+        "ko": "유리관을 조심스럽게 들어 올린다",
+        "en": "Gently lift the coffin",
+        "ja": "Gently lift the coffin",
+        "zh-CN": "Gently lift the coffin",
+        "es": "Gently lift the coffin",
+        "fr": "Gently lift the coffin"
+       },
+       "effects": [
+        {
+         "flag": "woke_snow"
+        }
+       ],
+       "reply": [
+        {
+         "who": "NARR",
+         "text": {
+          "ko": "관이 기울자 소녀의 입에서 사과 조각이 굴러 나왔다. 작은 숨소리.",
+          "en": "The coffin tilts — a piece of apple slips from her lips. A small breath.",
+          "ja": "The coffin tilts — a piece of apple slips from her lips. A small breath.",
+          "zh-CN": "The coffin tilts — a piece of apple slips from her lips. A small breath.",
+          "es": "The coffin tilts — a piece of apple slips from her lips. A small breath.",
+          "fr": "The coffin tilts — a piece of apple slips from her lips. A small breath."
+         }
+        }
+       ]
+      },
+      {
+       "id": "crown",
+       "label": {
+        "ko": "왕비의 왕관을 집어 든다",
+        "en": "Pick up the queen's crown",
+        "ja": "Pick up the queen's crown",
+        "zh-CN": "Pick up the queen's crown",
+        "es": "Pick up the queen's crown",
+        "fr": "Pick up the queen's crown"
+       },
+       "effects": [
+        {
+         "flag": "took_crown"
+        }
+       ],
+       "reply": [
+        {
+         "who": "QUEEN",
+         "text": {
+          "ko": "(어딘가에서) 그래… 그게 네게 어울려.",
+          "en": "(from somewhere) Yes… it suits you.",
+          "ja": "(from somewhere) Yes… it suits you.",
+          "zh-CN": "(from somewhere) Yes… it suits you.",
+          "es": "(from somewhere) Yes… it suits you.",
+          "fr": "(from somewhere) Yes… it suits you."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "who": "NARR",
+     "needs": [
+      "took_crown"
+     ],
+     "lines": [
+      {
+       "who": "NARR",
+       "text": {
+        "ko": "머리 위의 왕관이 차갑게 조여 온다. 유리관 속 소녀는 아직 숨을 쉬지 않는다.",
+        "en": "The crown tightens coldly on your head. The girl in the coffin still isn't breathing.",
+        "ja": "The crown tightens coldly on your head. The girl in the coffin still isn't breathing.",
+        "zh-CN": "The crown tightens coldly on your head. The girl in the coffin still isn't breathing.",
+        "es": "The crown tightens coldly on your head. The girl in the coffin still isn't breathing.",
+        "fr": "The crown tightens coldly on your head. The girl in the coffin still isn't breathing."
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "redeem",
+       "label": {
+        "ko": "왕관을 내려놓고, 유리관을 들어 올린다",
+        "en": "Set down the crown and lift the coffin",
+        "ja": "Set down the crown and lift the coffin",
+        "zh-CN": "Set down the crown and lift the coffin",
+        "es": "Set down the crown and lift the coffin",
+        "fr": "Set down the crown and lift the coffin"
+       },
+       "effects": [
+        {
+         "unflag": "took_crown"
+        },
+        {
+         "flag": "woke_snow"
+        }
+       ],
+       "reply": [
+        {
+         "who": "NARR",
+         "text": {
+          "ko": "왕관이 풀 위로 굴렀다. 관이 기울자 사과 조각이 떨어지고, 소녀가 숨을 쉬었다.",
+          "en": "The crown rolls into the grass. The coffin tilts, the apple piece falls free, and the girl breathes.",
+          "ja": "The crown rolls into the grass. The coffin tilts, the apple piece falls free, and the girl breathes.",
+          "zh-CN": "The crown rolls into the grass. The coffin tilts, the apple piece falls free, and the girl breathes.",
+          "es": "The crown rolls into the grass. The coffin tilts, the apple piece falls free, and the girl breathes.",
+          "fr": "The crown rolls into the grass. The coffin tilts, the apple piece falls free, and the girl breathes."
+         }
+        }
+       ]
+      },
+      {
+       "id": "not_now",
+       "label": {
+        "ko": "아직은…",
+        "en": "Not yet…",
+        "ja": "Not yet…",
+        "zh-CN": "Not yet…",
+        "es": "Not yet…",
+        "fr": "Not yet…"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exit_mirror",
+   "kind": "standing_mirror",
+   "room": "glade",
+   "pos": [
+    55.6,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "빈터의 거울",
+    "en": "Mirror of the glade",
+    "ja": "Mirror of the glade",
+    "zh-CN": "Mirror of the glade",
+    "es": "Mirror of the glade",
+    "fr": "Mirror of the glade"
+   },
+   "inspect": {
+    "hint_code": "M7",
+    "text": {
+     "ko": "나무 사이에 선 거울에 원래 세계가 비친다. 조각 하나가 들어갈 자리가 있다.",
+     "en": "A mirror among the trees reflects the real world. There's a slot for one shard.",
+     "ja": "A mirror among the trees reflects the real world. There's a slot for one shard.",
+     "zh-CN": "A mirror among the trees reflects the real world. There's a slot for one shard.",
+     "es": "A mirror among the trees reflects the real world. There's a slot for one shard.",
+     "fr": "A mirror among the trees reflects the real world. There's a slot for one shard."
+    }
+   },
+   "use": {
+    "item": "mirror_shard",
+    "on_use": [
+     {
+      "escape": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "mirror_box",
+   "kind": "puzzle_box",
+   "room": "cottage",
+   "pos": [
+    42.7,
+    0,
+    2.6
+   ],
+   "rot": 200,
+   "name": {
+    "ko": "난쟁이의 공구 상자",
+    "en": "The dwarfs' tool box",
+    "ja": "The dwarfs' tool box",
+    "zh-CN": "The dwarfs' tool box",
+    "es": "The dwarfs' tool box",
+    "fr": "The dwarfs' tool box"
+   },
+   "back_text": {
+    "ko": "옆면 ①: '우리 형제의 수'   옆면 ②: 곡괭이 자국 ← → ← →   밑면 ③: '회랑에서 돌린 거울의 수'",
+    "en": "Side ①: 'how many brothers we are'   Side ②: pickaxe marks ← → ← →   Bottom ③: 'how many mirrors you turned in the hall'",
+    "ja": "Side ①: 'how many brothers we are'   Side ②: pickaxe marks ← → ← →   Bottom ③: 'how many mirrors you turned in the hall'",
+    "zh-CN": "Side ①: 'how many brothers we are'   Side ②: pickaxe marks ← → ← →   Bottom ③: 'how many mirrors you turned in the hall'",
+    "es": "Side ①: 'how many brothers we are'   Side ②: pickaxe marks ← → ← →   Bottom ③: 'how many mirrors you turned in the hall'",
+    "fr": "Side ①: 'how many brothers we are'   Side ②: pickaxe marks ← → ← →   Bottom ③: 'how many mirrors you turned in the hall'"
+   },
+   "diary_after": "d_young_queen",
+   "inspect": {
+    "text": {
+     "ko": "여러 겹의 장치가 맞물린 상자. 옆면과 밑면에 무언가 새겨져 있다. 돌려 보자.",
+     "en": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "ja": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "zh-CN": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "es": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "fr": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around."
+    },
+    "open_text": {
+     "ko": "비어 있는 상자. 장치들이 모두 풀려 있다.",
+     "en": "An empty box, every mechanism released.",
+     "ja": "An empty box, every mechanism released.",
+     "zh-CN": "An empty box, every mechanism released.",
+     "es": "An empty box, every mechanism released.",
+     "fr": "An empty box, every mechanism released."
+    }
+   },
+   "lock": {
+    "stages": [
+     {
+      "type": "digits",
+      "length": 1,
+      "answer": "7",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "direction",
+      "length": 4,
+      "answer": "LRLR",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 1,
+      "answer": "3",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     }
+    ],
+    "on_open": [
+     {
+      "reveal": "d_young_queen_note"
+     },
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "msg": {
+       "ko": "마지막 고리가 맞물리자 뚜껑이 스르르 열렸다. 안에 쪽지가 있다!",
+       "en": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "ja": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "zh-CN": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "es": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "fr": "The last ring clicks into place and the lid glides open. There's a note inside!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d_young_queen_note",
+   "kind": "note",
+   "room": "cottage",
+   "pos": [
+    42.7,
+    0.33,
+    2.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "상자 속 쪽지",
+    "en": "Note from the box",
+    "ja": "Note from the box",
+    "zh-CN": "Note from the box",
+    "es": "Note from the box",
+    "fr": "Note from the box"
+   },
+   "hidden": true,
+   "diary": "d_young_queen",
+   "inspect": {
+    "text": {
+     "ko": "상자 깊숙이 접혀 있던 쪽지.",
+     "en": "A note folded deep inside the box.",
+     "ja": "A note folded deep inside the box.",
+     "zh-CN": "A note folded deep inside the box.",
+     "es": "A note folded deep inside the box.",
+     "fr": "A note folded deep inside the box."
+    }
+   }
+  }
+ ],
+ "hints": {
+  "M1": [
+   {
+    "ko": "거울 속에서는 모든 것이 뒤집혀 있다.",
+    "en": "Inside the mirror, everything is reversed.",
+    "ja": "Inside the mirror, everything is reversed.",
+    "zh-CN": "Inside the mirror, everything is reversed.",
+    "es": "Inside the mirror, everything is reversed.",
+    "fr": "Inside the mirror, everything is reversed."
+   },
+   {
+    "ko": "185를 거꾸로 → 보석함 581",
+    "en": "185 reversed → jewel box 581",
+    "ja": "185 reversed → jewel box 581",
+    "zh-CN": "185 reversed → jewel box 581",
+    "es": "185 reversed → jewel box 581",
+    "fr": "185 reversed → jewel box 581"
+   }
+  ],
+  "M2": [
+   {
+    "ko": "보이지 않는 글씨는 보이지 않는 빛으로.",
+    "en": "Invisible writing needs invisible light.",
+    "ja": "Invisible writing needs invisible light.",
+    "zh-CN": "Invisible writing needs invisible light.",
+    "es": "Invisible writing needs invisible light.",
+    "fr": "Invisible writing needs invisible light."
+   },
+   {
+    "ko": "자외선 등불을 들고 바닥 조사 → 1121 → 회랑 문",
+    "en": "Inspect the floor with the UV lantern → 1121 → hall door",
+    "ja": "Inspect the floor with the UV lantern → 1121 → hall door",
+    "zh-CN": "Inspect the floor with the UV lantern → 1121 → hall door",
+    "es": "Inspect the floor with the UV lantern → 1121 → hall door",
+    "fr": "Inspect the floor with the UV lantern → 1121 → hall door"
+   }
+  ],
+  "M3": [
+   {
+    "ko": "거울은 돌릴 수 있다. 방향은 북·동·남·서 순서로 바뀐다.",
+    "en": "Mirrors turn: north, east, south, west.",
+    "ja": "Mirrors turn: north, east, south, west.",
+    "zh-CN": "Mirrors turn: north, east, south, west.",
+    "es": "Mirrors turn: north, east, south, west.",
+    "fr": "Mirrors turn: north, east, south, west."
+   },
+   {
+    "ko": "새벽=동(1번 돌림), 한낮=남(2번), 황혼=서(3번)",
+    "en": "Dawn = east (1 turn), noon = south (2), dusk = west (3)",
+    "ja": "Dawn = east (1 turn), noon = south (2), dusk = west (3)",
+    "zh-CN": "Dawn = east (1 turn), noon = south (2), dusk = west (3)",
+    "es": "Dawn = east (1 turn), noon = south (2), dusk = west (3)",
+    "fr": "Dawn = east (1 turn), noon = south (2), dusk = west (3)"
+   }
+  ],
+  "M4": [
+   {
+    "ko": "사냥꾼이 기억하라던 길.",
+    "en": "The way the huntsman said to remember.",
+    "ja": "The way the huntsman said to remember.",
+    "zh-CN": "The way the huntsman said to remember.",
+    "es": "The way the huntsman said to remember.",
+    "fr": "The way the huntsman said to remember."
+   },
+   {
+    "ko": "7·7·7 → 금고",
+    "en": "7·7·7 → safe",
+    "ja": "7·7·7 → safe",
+    "zh-CN": "7·7·7 → safe",
+    "es": "7·7·7 → safe",
+    "fr": "7·7·7 → safe"
+   }
+  ],
+  "M5": [
+   {
+    "ko": "깨진 거울에 맞는 조각.",
+    "en": "A piece that fits the cracked mirror.",
+    "ja": "A piece that fits the cracked mirror.",
+    "zh-CN": "A piece that fits the cracked mirror.",
+    "es": "A piece that fits the cracked mirror.",
+    "fr": "A piece that fits the cracked mirror."
+   },
+   {
+    "ko": "거울 조각을 큰 거울에 사용",
+    "en": "Use the shard on the large mirror",
+    "ja": "Use the shard on the large mirror",
+    "zh-CN": "Use the shard on the large mirror",
+    "es": "Use the shard on the large mirror",
+    "fr": "Use the shard on the large mirror"
+   }
+  ],
+  "M6": [
+   {
+    "ko": "로마 숫자를 읽어 보자.",
+    "en": "Read the Roman numerals.",
+    "ja": "Read the Roman numerals.",
+    "zh-CN": "Read the Roman numerals.",
+    "es": "Read the Roman numerals.",
+    "fr": "Read the Roman numerals."
+   },
+   {
+    "ko": "Ⅲ·Ⅶ·Ⅰ → 찬장 371 → 황금 빗 → 빈터 문",
+    "en": "Ⅲ·Ⅶ·Ⅰ → cupboard 371 → golden comb → glade door",
+    "ja": "Ⅲ·Ⅶ·Ⅰ → cupboard 371 → golden comb → glade door",
+    "zh-CN": "Ⅲ·Ⅶ·Ⅰ → cupboard 371 → golden comb → glade door",
+    "es": "Ⅲ·Ⅶ·Ⅰ → cupboard 371 → golden comb → glade door",
+    "fr": "Ⅲ·Ⅶ·Ⅰ → cupboard 371 → golden comb → glade door"
+   }
+  ],
+  "M7": [
+   {
+    "ko": "거울 조각은 아직 가지고 있다.",
+    "en": "You still have the mirror shard.",
+    "ja": "You still have the mirror shard.",
+    "zh-CN": "You still have the mirror shard.",
+    "es": "You still have the mirror shard.",
+    "fr": "You still have the mirror shard."
+   },
+   {
+    "ko": "거울 조각을 빈터의 거울에",
+    "en": "Use the shard on the glade mirror",
+    "ja": "Use the shard on the glade mirror",
+    "zh-CN": "Use the shard on the glade mirror",
+    "es": "Use the shard on the glade mirror",
+    "fr": "Use the shard on the glade mirror"
+   }
+  ]
+ },
+ "solution": [
+  [
+   "inspect",
+   "vanity"
+  ],
+  [
+   "inspect",
+   "queen_diary"
+  ],
+  [
+   "unlock",
+   "jewel_box",
+   "581"
+  ],
+  [
+   "inspect",
+   "floor"
+  ],
+  [
+   "unlock",
+   "hall_door",
+   "1121"
+  ],
+  [
+   "toggle",
+   "mirror_a"
+  ],
+  [
+   "toggle",
+   "mirror_b"
+  ],
+  [
+   "toggle",
+   "mirror_b"
+  ],
+  [
+   "toggle",
+   "mirror_c"
+  ],
+  [
+   "toggle",
+   "mirror_c"
+  ],
+  [
+   "toggle",
+   "mirror_c"
+  ],
+  [
+   "inspect",
+   "huntsman_letter"
+  ],
+  [
+   "unlock",
+   "safe",
+   "777"
+  ],
+  [
+   "use",
+   "mirror_shard",
+   "portal"
+  ],
+  [
+   "talk",
+   "dwarf"
+  ],
+  [
+   "inspect",
+   "snow_note"
+  ],
+  [
+   "unlock",
+   "cupboard",
+   "371"
+  ],
+  [
+   "use",
+   "golden_comb",
+   "glade_door"
+  ],
+  [
+   "talk",
+   "coffin"
+  ],
+  [
+   "choose",
+   "coffin",
+   "g1",
+   "lift"
+  ],
+  [
+   "unlock",
+   "mirror_box",
+   "7"
+  ],
+  [
+   "unlock",
+   "mirror_box",
+   "LRLR"
+  ],
+  [
+   "unlock",
+   "mirror_box",
+   "3"
+  ],
+  [
+   "inspect",
+   "d_young_queen_note"
+  ],
+  [
+   "use",
+   "mirror_shard",
+   "exit_mirror"
+  ]
+ ],
+ "expect_ending": "awakened"
+}

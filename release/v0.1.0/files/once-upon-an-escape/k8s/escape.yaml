@@ -1,0 +1,119 @@
+# ONCE UPON AN ESCAPE v0.1.0
+#  - escape-system : the lobby Deployment (web client + shop + booking)
+#  - escape-rooms  : private room Pods the lobby creates for every booking
+# ⚠ host-dependent values: the Service's loadBalancerIPs (192.168.126.100) and the nodeSelector (kube-cp)
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: escape-system
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: escape-rooms
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: escape-game
+  namespace: escape-system
+---
+# The lobby may only create / read / delete Pods in the escape-rooms namespace
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: escape-room-manager
+  namespace: escape-rooms
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["create", "get", "list", "watch", "delete", "patch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: escape-room-manager
+  namespace: escape-rooms
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: escape-room-manager
+subjects:
+  - kind: ServiceAccount
+    name: escape-game
+    namespace: escape-system
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: escape-lobby
+  namespace: escape-system
+  labels: { app: escape-lobby }
+spec:
+  replicas: 1                     # one lobby, because sessions are kept in memory (room Pods: one per booking)
+  strategy: { type: Recreate }
+  selector:
+    matchLabels: { app: escape-lobby }
+  template:
+    metadata:
+      labels: { app: escape-lobby }
+    spec:
+      serviceAccountName: escape-game
+      enableServiceLinks: false   # stop Kubernetes from injecting ESCAPE_* service variables
+      nodeSelector:
+        kubernetes.io/hostname: kube-cp
+      tolerations:
+        - key: node-role.kubernetes.io/control-plane
+          operator: Exists
+          effect: NoSchedule
+      containers:
+        - name: lobby
+          image: localhost/escape:0.1.0
+          imagePullPolicy: Never   # the image was imported with ctr, there is no registry
+          ports:
+            - containerPort: 8080
+          env:
+            - { name: ESCAPE_MODE, value: lobby }
+            - { name: ESCAPE_LISTEN_PORT, value: "8080" }
+            - { name: ESCAPE_IMAGE, value: localhost/escape:0.1.0 }
+            - { name: ESCAPE_ROOM_NS, value: escape-rooms }
+            - { name: ESCAPE_NODE_LABEL, value: escape.io/image }   # room Pods only run on nodes with this label = ready
+            - { name: ESCAPE_MAX_ROOMS, value: "12" }               # max room Pods at the same time
+            - { name: ESCAPE_SESSION_PODS, value: "1" }   # "0" = run rooms inside the lobby, no room Pods
+          readinessProbe:
+            httpGet: { path: /api/health, port: 8080 }
+            periodSeconds: 3
+          livenessProbe:
+            httpGet: { path: /api/health, port: 8080 }
+            initialDelaySeconds: 10
+            periodSeconds: 20
+          resources:
+            requests: { cpu: 100m, memory: 96Mi }
+            limits: { memory: 384Mi }
+          volumeMounts:
+            - { name: save, mountPath: /save }
+            - { name: custom-themes, mountPath: /extra-themes, readOnly: true }
+      volumes:
+        - name: custom-themes      # custom themes (optional): kubectl -n escape-system create configmap escape-custom-themes --from-file=my_theme.json
+          configMap:
+            name: escape-custom-themes
+            optional: true
+        - name: save               # player profiles (/var/lib/escape/players/*.json on kube-cp)
+          hostPath:
+            path: /var/lib/escape
+            type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: escape
+  namespace: escape-system
+  annotations:
+    metallb.universe.tf/loadBalancerIPs: 192.168.126.100
+spec:
+  type: LoadBalancer
+  selector: { app: escape-lobby }
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080

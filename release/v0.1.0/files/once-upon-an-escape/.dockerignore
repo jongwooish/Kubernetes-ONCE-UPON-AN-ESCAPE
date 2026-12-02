@@ -1,0 +1,8 @@
+**/__pycache__
+**/*.pyc
+.save
+k8s
+scripts/build-and-deploy.sh
+web/assets/ph
+*.md
+web/assets/index.json

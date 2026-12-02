@@ -1,0 +1,2377 @@
+{
+ "id": "rose",
+ "order": 2,
+ "poster": "rose",
+ "genre": {
+  "ko": "동화 · 로맨스 미스터리",
+  "en": "Fairy tale · Romantic mystery",
+  "ja": "Fairy tale · Romantic mystery",
+  "zh-CN": "Fairy tale · Romantic mystery",
+  "es": "Fairy tale · Romantic mystery",
+  "fr": "Fairy tale · Romantic mystery"
+ },
+ "difficulty": 3,
+ "fear": 1,
+ "activity": 3,
+ "minutes": 50,
+ "unlock": null,
+ "ticket_price": 0,
+ "title": {
+  "ko": "장미와 야수의 성",
+  "en": "The Castle of the Rose and the Beast",
+  "ja": "The Castle of the Rose and the Beast",
+  "zh-CN": "The Castle of the Rose and the Beast",
+  "es": "The Castle of the Rose and the Beast",
+  "fr": "The Castle of the Rose and the Beast"
+ },
+ "tagline": {
+  "ko": "마지막 꽃잎이 지기 전에",
+  "en": "Before the last petal falls",
+  "ja": "Before the last petal falls",
+  "zh-CN": "Before the last petal falls",
+  "es": "Before the last petal falls",
+  "fr": "Before the last petal falls"
+ },
+ "story": {
+  "ko": "아버지가 꺾은 장미 한 송이의 대가로, 당신은 숲속 성에 홀로 남겨졌다. 얼어붙은 현관, 먼지 쌓인 서재, 금지된 서쪽 별관, 그리고 장미의 탑. 성주는 모습을 보이지 않고, 탁자 위 장미의 꽃잎만 하나둘 떨어진다.",
+  "en": "In payment for a single rose your father picked, you were left alone in a castle in the woods. A frozen entrance hall, a dusty library, the forbidden west wing, and the tower of the rose. The master never shows himself — only the petals keep falling.",
+  "ja": "In payment for a single rose your father picked, you were left alone in a castle in the woods. A frozen entrance hall, a dusty library, the forbidden west wing, and the tower of the rose. The master never shows himself — only the petals keep falling.",
+  "zh-CN": "In payment for a single rose your father picked, you were left alone in a castle in the woods. A frozen entrance hall, a dusty library, the forbidden west wing, and the tower of the rose. The master never shows himself — only the petals keep falling.",
+  "es": "In payment for a single rose your father picked, you were left alone in a castle in the woods. A frozen entrance hall, a dusty library, the forbidden west wing, and the tower of the rose. The master never shows himself — only the petals keep falling.",
+  "fr": "In payment for a single rose your father picked, you were left alone in a castle in the woods. A frozen entrance hall, a dusty library, the forbidden west wing, and the tower of the rose. The master never shows himself — only the petals keep falling."
+ },
+ "zones": [
+  {
+   "ko": "얼어붙은 현관",
+   "en": "Frozen hall",
+   "ja": "Frozen hall",
+   "zh-CN": "Frozen hall",
+   "es": "Frozen hall",
+   "fr": "Frozen hall"
+  },
+  {
+   "ko": "서재",
+   "en": "Library",
+   "ja": "Library",
+   "zh-CN": "Library",
+   "es": "Library",
+   "fr": "Library"
+  },
+  {
+   "ko": "서쪽 별관",
+   "en": "West wing",
+   "ja": "West wing",
+   "zh-CN": "West wing",
+   "es": "West wing",
+   "fr": "West wing"
+  },
+  {
+   "ko": "장미의 탑",
+   "en": "Rose tower",
+   "ja": "Rose tower",
+   "zh-CN": "Rose tower",
+   "es": "Rose tower",
+   "fr": "Rose tower"
+  }
+ ],
+ "palette": {
+  "wall": "palace",
+  "floor": "marble",
+  "light": "#ffc78a",
+  "ambient": "#3a2a4a",
+  "fog": "#120a14",
+  "sky": "night",
+  "hdri": "entrance_hall",
+  "env": 0.32
+ },
+ "rooms": [
+  {
+   "id": "hall",
+   "zone": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "size": [
+    8,
+    8
+   ],
+   "h": 5.5,
+   "wall": "palace",
+   "floor": "marble",
+   "pbr_wall": "castle_wall_slates",
+   "doors": [],
+   "ambience": [
+    "wind",
+    "clock"
+   ]
+  },
+  {
+   "id": "library",
+   "zone": 1,
+   "origin": [
+    20,
+    0
+   ],
+   "size": [
+    9,
+    8
+   ],
+   "h": 5.0,
+   "wall": "wood",
+   "floor": "palace",
+   "pbr_wall": "brown_planks_05",
+   "pbr_floor": "diagonal_parquet",
+   "light": "#ffb070",
+   "doors": [],
+   "ambience": [
+    "fire"
+   ]
+  },
+  {
+   "id": "west",
+   "zone": 2,
+   "origin": [
+    40,
+    0
+   ],
+   "size": [
+    8,
+    8
+   ],
+   "h": 4.6,
+   "wall": "wallpaper",
+   "floor": "wood",
+   "pbr_wall": "decrepit_wallpaper",
+   "light": "#d0a070",
+   "light_power": 8,
+   "doors": [],
+   "ambience": [
+    "drone",
+    "clock"
+   ]
+  },
+  {
+   "id": "rose_tower",
+   "zone": 3,
+   "origin": [
+    60,
+    0
+   ],
+   "size": [
+    7,
+    7
+   ],
+   "h": 7.0,
+   "wall": "marble_dark",
+   "floor": "marble_dark",
+   "light": "#ff7a9a",
+   "light_power": 9,
+   "doors": [],
+   "ambience": [
+    "drone",
+    "wind"
+   ]
+  }
+ ],
+ "spawn": {
+  "pos": [
+   0,
+   3.0
+  ],
+  "yaw": 0
+ },
+ "speakers": {
+  "BELLE": {
+   "name": {
+    "ko": "나",
+    "en": "Me",
+    "ja": "Me",
+    "zh-CN": "Me",
+    "es": "Me",
+    "fr": "Me"
+   },
+   "color": "#ffd9a0",
+   "portrait": "player"
+  },
+  "BEAST": {
+   "name": {
+    "ko": "성의 주인",
+    "en": "Master of the castle",
+    "ja": "Master of the castle",
+    "zh-CN": "Master of the castle",
+    "es": "Master of the castle",
+    "fr": "Master of the castle"
+   },
+   "color": "#d08b6a",
+   "portrait": "beast"
+  },
+  "MIRROR": {
+   "name": {
+    "ko": "마법 거울",
+    "en": "The magic mirror",
+    "ja": "The magic mirror",
+    "zh-CN": "The magic mirror",
+    "es": "The magic mirror",
+    "fr": "The magic mirror"
+   },
+   "color": "#b9d4ff",
+   "portrait": "mirror"
+  }
+ },
+ "intro": [
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "성문이 등 뒤에서 무겁게 닫혔다. 현관의 촛불이 저절로 켜진다.",
+    "en": "The castle gate slams shut behind you. The candles in the hall light by themselves.",
+    "ja": "The castle gate slams shut behind you. The candles in the hall light by themselves.",
+    "zh-CN": "The castle gate slams shut behind you. The candles in the hall light by themselves.",
+    "es": "The castle gate slams shut behind you. The candles in the hall light by themselves.",
+    "fr": "The castle gate slams shut behind you. The candles in the hall light by themselves."
+   }
+  },
+  {
+   "who": "BEAST",
+   "text": {
+    "ko": "(어딘가에서 낮은 목소리) …네 아버지는 내 장미를 꺾었다. 대가는 네가 치른다.",
+    "en": "(A low voice from somewhere) …Your father picked my rose. You will pay the price.",
+    "ja": "(A low voice from somewhere) …Your father picked my rose. You will pay the price.",
+    "zh-CN": "(A low voice from somewhere) …Your father picked my rose. You will pay the price.",
+    "es": "(A low voice from somewhere) …Your father picked my rose. You will pay the price.",
+    "fr": "(A low voice from somewhere) …Your father picked my rose. You will pay the price."
+   }
+  },
+  {
+   "who": "BELLE",
+   "text": {
+    "ko": "모습도 보이지 않는 성주라니. 이 성의 비밀을 알아내야겠어.",
+    "en": "A master who won't even show himself. I must learn this castle's secret.",
+    "ja": "A master who won't even show himself. I must learn this castle's secret.",
+    "zh-CN": "A master who won't even show himself. I must learn this castle's secret.",
+    "es": "A master who won't even show himself. I must learn this castle's secret.",
+    "fr": "A master who won't even show himself. I must learn this castle's secret."
+   }
+  }
+ ],
+ "scenes": {
+  "library": {
+   "title": {
+    "ko": "서재",
+    "en": "The library",
+    "ja": "The library",
+    "zh-CN": "The library",
+    "es": "The library",
+    "fr": "The library"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "천장까지 닿는 책장. 벽난로의 불길만이 방을 비춘다.",
+      "en": "Bookshelves reach the ceiling. Only the fireplace lights the room.",
+      "ja": "Bookshelves reach the ceiling. Only the fireplace lights the room.",
+      "zh-CN": "Bookshelves reach the ceiling. Only the fireplace lights the room.",
+      "es": "Bookshelves reach the ceiling. Only the fireplace lights the room.",
+      "fr": "Bookshelves reach the ceiling. Only the fireplace lights the room."
+     }
+    },
+    {
+     "who": "BEAST",
+     "text": {
+      "ko": "…책은 마음대로 읽어도 좋다. 단, 서쪽 별관에는 가지 마라.",
+      "en": "…Read whatever you like. But never go to the west wing.",
+      "ja": "…Read whatever you like. But never go to the west wing.",
+      "zh-CN": "…Read whatever you like. But never go to the west wing.",
+      "es": "…Read whatever you like. But never go to the west wing.",
+      "fr": "…Read whatever you like. But never go to the west wing."
+     }
+    }
+   ]
+  },
+  "west": {
+   "title": {
+    "ko": "서쪽 별관",
+    "en": "The west wing",
+    "ja": "The west wing",
+    "zh-CN": "The west wing",
+    "es": "The west wing",
+    "fr": "The west wing"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "찢어진 초상화, 부서진 가구. 오래된 분노의 흔적이 가득하다.",
+      "en": "Torn portraits, broken furniture. Traces of an old rage everywhere.",
+      "ja": "Torn portraits, broken furniture. Traces of an old rage everywhere.",
+      "zh-CN": "Torn portraits, broken furniture. Traces of an old rage everywhere.",
+      "es": "Torn portraits, broken furniture. Traces of an old rage everywhere.",
+      "fr": "Torn portraits, broken furniture. Traces of an old rage everywhere."
+     }
+    },
+    {
+     "who": "BELLE",
+     "text": {
+      "ko": "여기서 무슨 일이 있었던 거지…?",
+      "en": "What happened here…?",
+      "ja": "What happened here…?",
+      "zh-CN": "What happened here…?",
+      "es": "What happened here…?",
+      "fr": "What happened here…?"
+     }
+    }
+   ]
+  },
+  "rose_tower": {
+   "title": {
+    "ko": "장미의 탑",
+    "en": "The rose tower",
+    "ja": "The rose tower",
+    "zh-CN": "The rose tower",
+    "es": "The rose tower",
+    "fr": "The rose tower"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "탑 꼭대기, 유리 덮개 아래 장미 한 송이가 붉게 빛난다.",
+      "en": "At the top of the tower, a single rose glows red beneath a glass dome.",
+      "ja": "At the top of the tower, a single rose glows red beneath a glass dome.",
+      "zh-CN": "At the top of the tower, a single rose glows red beneath a glass dome.",
+      "es": "At the top of the tower, a single rose glows red beneath a glass dome.",
+      "fr": "At the top of the tower, a single rose glows red beneath a glass dome."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "남은 꽃잎은 넷. 그리고 하나가, 막 떨어지려 한다.",
+      "en": "Four petals left — and one is about to fall.",
+      "ja": "Four petals left — and one is about to fall.",
+      "zh-CN": "Four petals left — and one is about to fall.",
+      "es": "Four petals left — and one is about to fall.",
+      "fr": "Four petals left — and one is about to fall."
+     }
+    }
+   ]
+  }
+ },
+ "diaries": {
+  "d_father": {
+   "title": {
+    "ko": "아버지의 편지",
+    "en": "Father's letter",
+    "ja": "Father's letter",
+    "zh-CN": "Father's letter",
+    "es": "Father's letter",
+    "fr": "Father's letter"
+   },
+   "text": {
+    "ko": "'사랑하는 딸아, 네가 부탁한 장미 한 송이를 꺾었을 뿐인데… 성주는 내 목숨 대신 너를 원했다. 미안하다. 그는 괴물이지만, 나를 해치지는 않았단다.'",
+    "en": "'My dear daughter, I only picked the one rose you asked for… The master wanted you instead of my life. Forgive me. He is a monster, yet he did me no harm.'",
+    "ja": "'My dear daughter, I only picked the one rose you asked for… The master wanted you instead of my life. Forgive me. He is a monster, yet he did me no harm.'",
+    "zh-CN": "'My dear daughter, I only picked the one rose you asked for… The master wanted you instead of my life. Forgive me. He is a monster, yet he did me no harm.'",
+    "es": "'My dear daughter, I only picked the one rose you asked for… The master wanted you instead of my life. Forgive me. He is a monster, yet he did me no harm.'",
+    "fr": "'My dear daughter, I only picked the one rose you asked for… The master wanted you instead of my life. Forgive me. He is a monster, yet he did me no harm.'"
+   }
+  },
+  "d_beast": {
+   "title": {
+    "ko": "성주의 일기",
+    "en": "The master's diary",
+    "ja": "The master's diary",
+    "zh-CN": "The master's diary",
+    "es": "The master's diary",
+    "fr": "The master's diary"
+   },
+   "text": {
+    "ko": "'오만했던 나에게 요정이 저주를 걸었다. 장미의 마지막 꽃잎이 지기 전, 누군가 이 흉한 모습을 사랑해 주지 않으면 나는 영원히 짐승으로 남는다.'",
+    "en": "'For my arrogance, a fairy cursed me. Unless someone loves this hideous form before the rose's last petal falls, I remain a beast forever.'",
+    "ja": "'For my arrogance, a fairy cursed me. Unless someone loves this hideous form before the rose's last petal falls, I remain a beast forever.'",
+    "zh-CN": "'For my arrogance, a fairy cursed me. Unless someone loves this hideous form before the rose's last petal falls, I remain a beast forever.'",
+    "es": "'For my arrogance, a fairy cursed me. Unless someone loves this hideous form before the rose's last petal falls, I remain a beast forever.'",
+    "fr": "'For my arrogance, a fairy cursed me. Unless someone loves this hideous form before the rose's last petal falls, I remain a beast forever.'"
+   }
+  },
+  "d_fairy": {
+   "title": {
+    "ko": "요정의 쪽지",
+    "en": "The fairy's note",
+    "ja": "The fairy's note",
+    "zh-CN": "The fairy's note",
+    "es": "The fairy's note",
+    "fr": "The fairy's note"
+   },
+   "text": {
+    "ko": "'겉모습에 속지 않는 눈을 가진 자만이 이 성을 구할 수 있다. 약속을 지키는 마음이 저주를 푸는 열쇠다.'",
+    "en": "'Only one whose eyes see past appearances can save this castle. A heart that keeps its promise is the key to the curse.'",
+    "ja": "'Only one whose eyes see past appearances can save this castle. A heart that keeps its promise is the key to the curse.'",
+    "zh-CN": "'Only one whose eyes see past appearances can save this castle. A heart that keeps its promise is the key to the curse.'",
+    "es": "'Only one whose eyes see past appearances can save this castle. A heart that keeps its promise is the key to the curse.'",
+    "fr": "'Only one whose eyes see past appearances can save this castle. A heart that keeps its promise is the key to the curse.'"
+   }
+  },
+  "d_prince": {
+   "title": {
+    "ko": "찢어진 초상화의 뒷면",
+    "en": "Back of the torn portrait",
+    "ja": "Back of the torn portrait",
+    "zh-CN": "Back of the torn portrait",
+    "es": "Back of the torn portrait",
+    "fr": "Back of the torn portrait"
+   },
+   "text": {
+    "ko": "'왕자 아드리앵, 스무 살 생일에.' — 초상화 속 청년의 눈빛이 어딘가 익숙하다.",
+    "en": "'Prince Adrien, on his twentieth birthday.' — the young man's eyes in the portrait seem strangely familiar.",
+    "ja": "'Prince Adrien, on his twentieth birthday.' — the young man's eyes in the portrait seem strangely familiar.",
+    "zh-CN": "'Prince Adrien, on his twentieth birthday.' — the young man's eyes in the portrait seem strangely familiar.",
+    "es": "'Prince Adrien, on his twentieth birthday.' — the young man's eyes in the portrait seem strangely familiar.",
+    "fr": "'Prince Adrien, on his twentieth birthday.' — the young man's eyes in the portrait seem strangely familiar."
+   }
+  },
+  "d_enchant": {
+   "title": {
+    "ko": "요정의 고백",
+    "en": "The fairy's confession",
+    "ja": "The fairy's confession",
+    "zh-CN": "The fairy's confession",
+    "es": "The fairy's confession",
+    "fr": "The fairy's confession"
+   },
+   "text": {
+    "ko": "'자정, 비를 피하러 온 늙은 거지를 그는 내쫓았다. 그 거지가 나였다. 저주는 벌이 아니라 기회였다.'",
+    "en": "'At midnight he turned away an old beggar seeking shelter from the rain. That beggar was me. The curse was not a punishment but a chance.'",
+    "ja": "'At midnight he turned away an old beggar seeking shelter from the rain. That beggar was me. The curse was not a punishment but a chance.'",
+    "zh-CN": "'At midnight he turned away an old beggar seeking shelter from the rain. That beggar was me. The curse was not a punishment but a chance.'",
+    "es": "'At midnight he turned away an old beggar seeking shelter from the rain. That beggar was me. The curse was not a punishment but a chance.'",
+    "fr": "'At midnight he turned away an old beggar seeking shelter from the rain. That beggar was me. The curse was not a punishment but a chance.'"
+   }
+  }
+ },
+ "endings": [
+  {
+   "id": "withered",
+   "kind": "bad",
+   "needs": [
+    "lied"
+   ],
+   "title": {
+    "ko": "시든 장미",
+    "en": "The withered rose",
+    "ja": "The withered rose",
+    "zh-CN": "The withered rose",
+    "es": "The withered rose",
+    "fr": "The withered rose"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "성문이 열리고 당신은 달려 나갔다. 돌아오겠다던 약속은 거짓이었다.",
+      "en": "The gate opens and you run. Your promise to return was a lie.",
+      "ja": "The gate opens and you run. Your promise to return was a lie.",
+      "zh-CN": "The gate opens and you run. Your promise to return was a lie.",
+      "es": "The gate opens and you run. Your promise to return was a lie.",
+      "fr": "The gate opens and you run. Your promise to return was a lie."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "등 뒤에서 마지막 꽃잎이 떨어지는 소리가 들렸다. 그리고 길고 슬픈 울부짖음.",
+      "en": "Behind you, the last petal falls. Then a long, sorrowful howl.",
+      "ja": "Behind you, the last petal falls. Then a long, sorrowful howl.",
+      "zh-CN": "Behind you, the last petal falls. Then a long, sorrowful howl.",
+      "es": "Behind you, the last petal falls. Then a long, sorrowful howl.",
+      "fr": "Behind you, the last petal falls. Then a long, sorrowful howl."
+     }
+    }
+   ]
+  },
+  {
+   "id": "curse_broken",
+   "kind": "true",
+   "needs": [
+    "promised",
+    "d_father",
+    "d_beast",
+    "d_fairy",
+    "d_prince"
+   ],
+   "title": {
+    "ko": "풀려난 저주",
+    "en": "The curse is broken",
+    "ja": "The curse is broken",
+    "zh-CN": "The curse is broken",
+    "es": "The curse is broken",
+    "fr": "The curse is broken"
+   },
+   "lines": [
+    {
+     "who": "BELLE",
+     "text": {
+      "ko": "약속했잖아요. 당신의 모습이 어떻든, 나는 돌아온다고.",
+      "en": "I promised. Whatever you look like, I'd come back.",
+      "ja": "I promised. Whatever you look like, I'd come back.",
+      "zh-CN": "I promised. Whatever you look like, I'd come back.",
+      "es": "I promised. Whatever you look like, I'd come back.",
+      "fr": "I promised. Whatever you look like, I'd come back."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "마지막 꽃잎이 떨어지기 직전, 장미가 눈부신 빛을 터뜨렸다.",
+      "en": "Just before the last petal fell, the rose burst into dazzling light.",
+      "ja": "Just before the last petal fell, the rose burst into dazzling light.",
+      "zh-CN": "Just before the last petal fell, the rose burst into dazzling light.",
+      "es": "Just before the last petal fell, the rose burst into dazzling light.",
+      "fr": "Just before the last petal fell, the rose burst into dazzling light."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "빛이 걷히자 초상화 속의 왕자가 서 있었다. 얼어붙은 성에 봄이 돌아왔다.",
+      "en": "When the light faded, the prince from the portrait stood there. Spring returned to the frozen castle.",
+      "ja": "When the light faded, the prince from the portrait stood there. Spring returned to the frozen castle.",
+      "zh-CN": "When the light faded, the prince from the portrait stood there. Spring returned to the frozen castle.",
+      "es": "When the light faded, the prince from the portrait stood there. Spring returned to the frozen castle.",
+      "fr": "When the light faded, the prince from the portrait stood there. Spring returned to the frozen castle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "kind": "normal",
+   "title": {
+    "ko": "집으로",
+    "en": "Home",
+    "ja": "Home",
+    "zh-CN": "Home",
+    "es": "Home",
+    "fr": "Home"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "제단에 장미를 올리자 성문이 소리 없이 열렸다.",
+      "en": "As you place the rose on the altar, the gate swings silently open.",
+      "ja": "As you place the rose on the altar, the gate swings silently open.",
+      "zh-CN": "As you place the rose on the altar, the gate swings silently open.",
+      "es": "As you place the rose on the altar, the gate swings silently open.",
+      "fr": "As you place the rose on the altar, the gate swings silently open."
+     }
+    },
+    {
+     "who": "BEAST",
+     "text": {
+      "ko": "…가라. 너는 자유다.",
+      "en": "…Go. You are free.",
+      "ja": "…Go. You are free.",
+      "zh-CN": "…Go. You are free.",
+      "es": "…Go. You are free.",
+      "fr": "…Go. You are free."
+     }
+    },
+    {
+     "who": "BELLE",
+     "text": {
+      "ko": "언젠가… 다시 올게요.",
+      "en": "Someday… I'll come back.",
+      "ja": "Someday… I'll come back.",
+      "zh-CN": "Someday… I'll come back.",
+      "es": "Someday… I'll come back.",
+      "fr": "Someday… I'll come back."
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "water_jug": {
+   "icon": "🏺",
+   "name": {
+    "ko": "물 항아리",
+    "en": "Water jug",
+    "ja": "Water jug",
+    "zh-CN": "Water jug",
+    "es": "Water jug",
+    "fr": "Water jug"
+   },
+   "desc": {
+    "ko": "차가운 물이 가득하다.",
+    "en": "Full of cold water.",
+    "ja": "Full of cold water.",
+    "zh-CN": "Full of cold water.",
+    "es": "Full of cold water.",
+    "fr": "Full of cold water."
+   }
+  },
+  "silver_key": {
+   "icon": "🗝",
+   "name": {
+    "ko": "은 열쇠",
+    "en": "Silver key",
+    "ja": "Silver key",
+    "zh-CN": "Silver key",
+    "es": "Silver key",
+    "fr": "Silver key"
+   },
+   "desc": {
+    "ko": "장미 문양이 새겨진 열쇠.",
+    "en": "A key engraved with a rose.",
+    "ja": "A key engraved with a rose.",
+    "zh-CN": "A key engraved with a rose.",
+    "es": "A key engraved with a rose.",
+    "fr": "A key engraved with a rose."
+   }
+  },
+  "gear": {
+   "icon": "⚙",
+   "name": {
+    "ko": "황동 톱니",
+    "en": "Brass gear",
+    "ja": "Brass gear",
+    "zh-CN": "Brass gear",
+    "es": "Brass gear",
+    "fr": "Brass gear"
+   },
+   "desc": {
+    "ko": "시계 부품처럼 보인다.",
+    "en": "Looks like a clock part.",
+    "ja": "Looks like a clock part.",
+    "zh-CN": "Looks like a clock part.",
+    "es": "Looks like a clock part.",
+    "fr": "Looks like a clock part."
+   }
+  },
+  "enchanted_rose": {
+   "icon": "🌹",
+   "name": {
+    "ko": "마법의 장미",
+    "en": "Enchanted rose",
+    "ja": "Enchanted rose",
+    "zh-CN": "Enchanted rose",
+    "es": "Enchanted rose",
+    "fr": "Enchanted rose"
+   },
+   "desc": {
+    "ko": "꽃잎 셋이 남은 장미. 따뜻하게 빛난다.",
+    "en": "A rose with three petals left, glowing warmly.",
+    "ja": "A rose with three petals left, glowing warmly.",
+    "zh-CN": "A rose with three petals left, glowing warmly.",
+    "es": "A rose with three petals left, glowing warmly.",
+    "fr": "A rose with three petals left, glowing warmly."
+   }
+  }
+ },
+ "combos": [],
+ "decor": [
+  {
+   "model": "Chandelier_02",
+   "pos": [
+    0,
+    3.6,
+    0
+   ],
+   "fit": 1.4
+  },
+  {
+   "model": "marble_bust_01",
+   "pos": [
+    -3.4,
+    0,
+    -3.3
+   ],
+   "fit": 1.6,
+   "radius": 0.4
+  },
+  {
+   "model": "gothic_statue",
+   "pos": [
+    3.4,
+    0,
+    -3.3
+   ],
+   "fit": 1.9,
+   "radius": 0.4
+  },
+  {
+   "model": "ArmChair_01",
+   "pos": [
+    -2.8,
+    0,
+    2.6
+   ],
+   "rot": 45,
+   "fit": 1.0,
+   "radius": 0.55
+  },
+  {
+   "model": "wooden_bookshelf_worn",
+   "pos": [
+    16.0,
+    0,
+    -3.7
+   ],
+   "fit": 2.4,
+   "radius": 0.5
+  },
+  {
+   "model": "wooden_bookshelf_worn",
+   "pos": [
+    17.4,
+    0,
+    -3.7
+   ],
+   "fit": 2.4,
+   "radius": 0.5
+  },
+  {
+   "model": "Rockingchair_01",
+   "pos": [
+    23.3,
+    0,
+    -1.8
+   ],
+   "rot": -60,
+   "fit": 1.05,
+   "radius": 0.5
+  },
+  {
+   "model": "decorative_book_set_01",
+   "pos": [
+    19.5,
+    0.79,
+    2.0
+   ],
+   "fit": 0.25
+  },
+  {
+   "model": "chess_set",
+   "pos": [
+    22.6,
+    0.78,
+    2.6
+   ],
+   "fit": 0.12
+  },
+  {
+   "model": "Chandelier_01",
+   "pos": [
+    40,
+    3.0,
+    0
+   ],
+   "fit": 1.0
+  },
+  {
+   "model": "GothicCommode_01",
+   "pos": [
+    43.5,
+    0,
+    2.6
+   ],
+   "rot": -90,
+   "fit": 1.0,
+   "radius": 0.5
+  },
+  {
+   "model": "Ottoman_01",
+   "pos": [
+    38.0,
+    0,
+    2.6
+   ],
+   "fit": 0.45,
+   "radius": 0.4
+  },
+  {
+   "model": "brass_candleholders",
+   "pos": [
+    58.0,
+    0,
+    -2.8
+   ],
+   "fit": 1.2,
+   "radius": 0.3
+  },
+  {
+   "model": "brass_candleholders",
+   "pos": [
+    62.0,
+    0,
+    -2.8
+   ],
+   "fit": 1.2,
+   "radius": 0.3
+  }
+ ],
+ "objects": [
+  {
+   "id": "tapestry",
+   "kind": "tapestry",
+   "room": "hall",
+   "pos": [
+    -3.95,
+    2.0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "태피스트리",
+    "en": "Tapestry",
+    "ja": "Tapestry",
+    "zh-CN": "Tapestry",
+    "es": "Tapestry",
+    "fr": "Tapestry"
+   },
+   "inspect": {
+    "hint_code": "R1",
+    "text": {
+     "ko": "위에서부터 네 줄로 수가 놓여 있다: 종 3개, 독수리 1마리, 백합 4송이, 등불 2개.",
+     "en": "Four rows are stitched, top to bottom: 3 bells, 1 eagle, 4 lilies, 2 lamps.",
+     "ja": "Four rows are stitched, top to bottom: 3 bells, 1 eagle, 4 lilies, 2 lamps.",
+     "zh-CN": "Four rows are stitched, top to bottom: 3 bells, 1 eagle, 4 lilies, 2 lamps.",
+     "es": "Four rows are stitched, top to bottom: 3 bells, 1 eagle, 4 lilies, 2 lamps.",
+     "fr": "Four rows are stitched, top to bottom: 3 bells, 1 eagle, 4 lilies, 2 lamps."
+    }
+   }
+  },
+  {
+   "id": "hall_table",
+   "kind": "table",
+   "room": "hall",
+   "pos": [
+    1.8,
+    0,
+    0.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "대리석 탁자",
+    "en": "Marble table",
+    "ja": "Marble table",
+    "zh-CN": "Marble table",
+    "es": "Marble table",
+    "fr": "Marble table"
+   },
+   "model": "WoodenTable_01",
+   "fit": [
+    1.6,
+    0.8,
+    0.9
+   ],
+   "inspect": {
+    "text": {
+     "ko": "탁자 위에 편지 한 통이 놓여 있다.",
+     "en": "A letter lies on the table.",
+     "ja": "A letter lies on the table.",
+     "zh-CN": "A letter lies on the table.",
+     "es": "A letter lies on the table.",
+     "fr": "A letter lies on the table."
+    }
+   }
+  },
+  {
+   "id": "father_letter",
+   "kind": "note",
+   "room": "hall",
+   "pos": [
+    1.8,
+    0.8,
+    0.6
+   ],
+   "rot": 10,
+   "name": {
+    "ko": "아버지의 편지",
+    "en": "Father's letter",
+    "ja": "Father's letter",
+    "zh-CN": "Father's letter",
+    "es": "Father's letter",
+    "fr": "Father's letter"
+   },
+   "diary": "d_father",
+   "inspect": {
+    "text": {
+     "ko": "아버지의 떨리는 글씨.",
+     "en": "Father's shaky handwriting.",
+     "ja": "Father's shaky handwriting.",
+     "zh-CN": "Father's shaky handwriting.",
+     "es": "Father's shaky handwriting.",
+     "fr": "Father's shaky handwriting."
+    }
+   }
+  },
+  {
+   "id": "window_hall",
+   "kind": "stained_window",
+   "room": "hall",
+   "pos": [
+    0,
+    2.6,
+    3.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "스테인드글라스",
+    "en": "Stained glass",
+    "ja": "Stained glass",
+    "zh-CN": "Stained glass",
+    "es": "Stained glass",
+    "fr": "Stained glass"
+   },
+   "inspect": {
+    "text": {
+     "ko": "장미를 든 왕자가 그려진 스테인드글라스. 창은 열리지 않는다.",
+     "en": "Stained glass of a prince holding a rose. It does not open.",
+     "ja": "Stained glass of a prince holding a rose. It does not open.",
+     "zh-CN": "Stained glass of a prince holding a rose. It does not open.",
+     "es": "Stained glass of a prince holding a rose. It does not open.",
+     "fr": "Stained glass of a prince holding a rose. It does not open."
+    }
+   }
+  },
+  {
+   "id": "library_door",
+   "kind": "grand_door",
+   "room": "hall",
+   "pos": [
+    0,
+    0,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "서재의 문",
+    "en": "Library door",
+    "ja": "Library door",
+    "zh-CN": "Library door",
+    "es": "Library door",
+    "fr": "Library door"
+   },
+   "inspect": {
+    "hint_code": "R1",
+    "text": {
+     "ko": "네 자리 숫자 자물쇠. 자물쇠에 태피스트리와 같은 실 문양이 새겨져 있다.",
+     "en": "A 4-digit lock engraved with the same thread pattern as the tapestry.",
+     "ja": "A 4-digit lock engraved with the same thread pattern as the tapestry.",
+     "zh-CN": "A 4-digit lock engraved with the same thread pattern as the tapestry.",
+     "es": "A 4-digit lock engraved with the same thread pattern as the tapestry.",
+     "fr": "A 4-digit lock engraved with the same thread pattern as the tapestry."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "3142",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "creak"
+      }
+     },
+     {
+      "scene": "library"
+     },
+     {
+      "goto": {
+       "pos": [
+        20,
+        3.0
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     20,
+     3.0
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_hall",
+   "kind": "door",
+   "room": "library",
+   "pos": [
+    20,
+    0,
+    3.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "현관으로",
+    "en": "Back to the hall",
+    "ja": "Back to the hall",
+    "zh-CN": "Back to the hall",
+    "es": "Back to the hall",
+    "fr": "Back to the hall"
+   },
+   "goto": {
+    "pos": [
+     0,
+     -3.0
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "jug",
+   "kind": "pickup",
+   "room": "library",
+   "pos": [
+    22.6,
+    0.8,
+    2.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "물 항아리",
+    "en": "Water jug",
+    "ja": "Water jug",
+    "zh-CN": "Water jug",
+    "es": "Water jug",
+    "fr": "Water jug"
+   },
+   "model": "jug_01",
+   "fit": 0.3,
+   "inspect": {
+    "text": {
+     "ko": "차가운 물이 담긴 항아리.",
+     "en": "A jug of cold water.",
+     "ja": "A jug of cold water.",
+     "zh-CN": "A jug of cold water.",
+     "es": "A jug of cold water.",
+     "fr": "A jug of cold water."
+    }
+   },
+   "pickup": {
+    "item": "water_jug"
+   }
+  },
+  {
+   "id": "library_table",
+   "kind": "table",
+   "room": "library",
+   "pos": [
+    22.6,
+    0,
+    2.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "독서 탁자",
+    "en": "Reading table",
+    "ja": "Reading table",
+    "zh-CN": "Reading table",
+    "es": "Reading table",
+    "fr": "Reading table"
+   },
+   "model": "WoodenTable_02",
+   "fit": [
+    1.8,
+    0.8,
+    1.0
+   ],
+   "inspect": {
+    "text": {
+     "ko": "체스판과 물 항아리가 놓인 탁자.",
+     "en": "A table with a chessboard and a water jug.",
+     "ja": "A table with a chessboard and a water jug.",
+     "zh-CN": "A table with a chessboard and a water jug.",
+     "es": "A table with a chessboard and a water jug.",
+     "fr": "A table with a chessboard and a water jug."
+    }
+   }
+  },
+  {
+   "id": "fireplace",
+   "kind": "fireplace",
+   "room": "library",
+   "pos": [
+    24.45,
+    0,
+    -1.0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "벽난로",
+    "en": "Fireplace",
+    "ja": "Fireplace",
+    "zh-CN": "Fireplace",
+    "es": "Fireplace",
+    "fr": "Fireplace"
+   },
+   "inspect": {
+    "hint_code": "R2",
+    "text": {
+     "ko": "불길 너머 벽돌 틈에서 무언가 반짝인다.",
+     "en": "Beyond the flames, something glints in a gap between the bricks.",
+     "ja": "Beyond the flames, something glints in a gap between the bricks.",
+     "zh-CN": "Beyond the flames, something glints in a gap between the bricks.",
+     "es": "Beyond the flames, something glints in a gap between the bricks.",
+     "fr": "Beyond the flames, something glints in a gap between the bricks."
+    },
+    "open_text": {
+     "ko": "불이 꺼진 벽난로.",
+     "en": "The fire is out.",
+     "ja": "The fire is out.",
+     "zh-CN": "The fire is out.",
+     "es": "The fire is out.",
+     "fr": "The fire is out."
+    }
+   },
+   "use": {
+    "item": "water_jug",
+    "on_use": [
+     {
+      "give": "silver_key"
+     },
+     {
+      "msg": {
+       "ko": "불을 끄자 벽돌 틈에서 은 열쇠를 꺼냈다.",
+       "en": "With the fire out, you pull a silver key from the bricks.",
+       "ja": "With the fire out, you pull a silver key from the bricks.",
+       "zh-CN": "With the fire out, you pull a silver key from the bricks.",
+       "es": "With the fire out, you pull a silver key from the bricks.",
+       "fr": "With the fire out, you pull a silver key from the bricks."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "beast_diary",
+   "kind": "book",
+   "room": "library",
+   "pos": [
+    17.0,
+    0.82,
+    1.6
+   ],
+   "rot": 30,
+   "name": {
+    "ko": "가죽 일기장",
+    "en": "Leather diary",
+    "ja": "Leather diary",
+    "zh-CN": "Leather diary",
+    "es": "Leather diary",
+    "fr": "Leather diary"
+   },
+   "diary": "d_beast",
+   "inspect": {
+    "hint_code": "R3",
+    "text": {
+     "ko": "발톱 자국이 남은 일기장.",
+     "en": "A diary scarred by claw marks.",
+     "ja": "A diary scarred by claw marks.",
+     "zh-CN": "A diary scarred by claw marks.",
+     "es": "A diary scarred by claw marks.",
+     "fr": "A diary scarred by claw marks."
+    }
+   }
+  },
+  {
+   "id": "reading_desk",
+   "kind": "desk",
+   "room": "library",
+   "pos": [
+    17.0,
+    0,
+    1.9
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "독서대",
+    "en": "Reading desk",
+    "ja": "Reading desk",
+    "zh-CN": "Reading desk",
+    "es": "Reading desk",
+    "fr": "Reading desk"
+   },
+   "inspect": {
+    "text": {
+     "ko": "낡은 독서대.",
+     "en": "An old reading desk.",
+     "ja": "An old reading desk.",
+     "zh-CN": "An old reading desk.",
+     "es": "An old reading desk.",
+     "fr": "An old reading desk."
+    }
+   }
+  },
+  {
+   "id": "west_door",
+   "kind": "grand_door",
+   "room": "library",
+   "pos": [
+    15.55,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "서쪽 별관의 문",
+    "en": "Door to the west wing",
+    "ja": "Door to the west wing",
+    "zh-CN": "Door to the west wing",
+    "es": "Door to the west wing",
+    "fr": "Door to the west wing"
+   },
+   "inspect": {
+    "hint_code": "R2",
+    "text": {
+     "ko": "장미 문양의 은빛 자물쇠.",
+     "en": "A silver lock shaped like a rose.",
+     "ja": "A silver lock shaped like a rose.",
+     "zh-CN": "A silver lock shaped like a rose.",
+     "es": "A silver lock shaped like a rose.",
+     "fr": "A silver lock shaped like a rose."
+    }
+   },
+   "talk": [
+    {
+     "id": "b1",
+     "who": "BEAST",
+     "lines": [
+      {
+       "who": "BEAST",
+       "text": {
+        "ko": "그 문은 열지 마라! …왜 그렇게까지 이 성을 알고 싶어 하지?",
+        "en": "Do not open that door! …Why do you want to know this castle so badly?",
+        "ja": "Do not open that door! …Why do you want to know this castle so badly?",
+        "zh-CN": "Do not open that door! …Why do you want to know this castle so badly?",
+        "es": "Do not open that door! …Why do you want to know this castle so badly?",
+        "fr": "Do not open that door! …Why do you want to know this castle so badly?"
+       }
+      },
+      {
+       "who": "BEAST",
+       "text": {
+        "ko": "하나만 묻지. 너를 보내 준다면… 다시 돌아오겠나?",
+        "en": "Let me ask you one thing. If I let you go… would you come back?",
+        "ja": "Let me ask you one thing. If I let you go… would you come back?",
+        "zh-CN": "Let me ask you one thing. If I let you go… would you come back?",
+        "es": "Let me ask you one thing. If I let you go… would you come back?",
+        "fr": "Let me ask you one thing. If I let you go… would you come back?"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "promise",
+       "label": {
+        "ko": "돌아오겠다고 약속한다",
+        "en": "Promise to return",
+        "ja": "Promise to return",
+        "zh-CN": "Promise to return",
+        "es": "Promise to return",
+        "fr": "Promise to return"
+       },
+       "effects": [
+        {
+         "flag": "promised"
+        }
+       ],
+       "reply": [
+        {
+         "who": "BEAST",
+         "text": {
+          "ko": "…약속이라. 오랜만에 듣는 말이군.",
+          "en": "…A promise. I haven't heard that word in a long time.",
+          "ja": "…A promise. I haven't heard that word in a long time.",
+          "zh-CN": "…A promise. I haven't heard that word in a long time.",
+          "es": "…A promise. I haven't heard that word in a long time.",
+          "fr": "…A promise. I haven't heard that word in a long time."
+         }
+        }
+       ]
+      },
+      {
+       "id": "lie",
+       "label": {
+        "ko": "그렇다고 거짓말한다",
+        "en": "Lie and say yes",
+        "ja": "Lie and say yes",
+        "zh-CN": "Lie and say yes",
+        "es": "Lie and say yes",
+        "fr": "Lie and say yes"
+       },
+       "effects": [
+        {
+         "flag": "lied"
+        }
+       ],
+       "reply": [
+        {
+         "who": "BEAST",
+         "text": {
+          "ko": "…그래. 그렇게 말해 주는 것만으로도.",
+          "en": "…I see. Even hearing it is enough.",
+          "ja": "…I see. Even hearing it is enough.",
+          "zh-CN": "…I see. Even hearing it is enough.",
+          "es": "…I see. Even hearing it is enough.",
+          "fr": "…I see. Even hearing it is enough."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "who": "BEAST",
+     "needs": [
+      "lied"
+     ],
+     "lines": [
+      {
+       "who": "BEAST",
+       "text": {
+        "ko": "…네 눈빛이 흔들리는군. 아까 그 말, 진심이었나?",
+        "en": "…Your eyes waver. Did you mean what you said?",
+        "ja": "…Your eyes waver. Did you mean what you said?",
+        "zh-CN": "…Your eyes waver. Did you mean what you said?",
+        "es": "…Your eyes waver. Did you mean what you said?",
+        "fr": "…Your eyes waver. Did you mean what you said?"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "redeem",
+       "label": {
+        "ko": "거짓말이었다고 고백하고, 진심으로 약속한다",
+        "en": "Confess the lie and make a true promise",
+        "ja": "Confess the lie and make a true promise",
+        "zh-CN": "Confess the lie and make a true promise",
+        "es": "Confess the lie and make a true promise",
+        "fr": "Confess the lie and make a true promise"
+       },
+       "effects": [
+        {
+         "unflag": "lied"
+        },
+        {
+         "flag": "promised"
+        }
+       ],
+       "reply": [
+        {
+         "who": "BEAST",
+         "text": {
+          "ko": "…솔직하군. 그 약속, 이번엔 믿어 보지.",
+          "en": "…Honest, at least. This time I'll believe your promise.",
+          "ja": "…Honest, at least. This time I'll believe your promise.",
+          "zh-CN": "…Honest, at least. This time I'll believe your promise.",
+          "es": "…Honest, at least. This time I'll believe your promise.",
+          "fr": "…Honest, at least. This time I'll believe your promise."
+         }
+        }
+       ]
+      },
+      {
+       "id": "not_now",
+       "label": {
+        "ko": "아직은…",
+        "en": "Not yet…",
+        "ja": "Not yet…",
+        "zh-CN": "Not yet…",
+        "es": "Not yet…",
+        "fr": "Not yet…"
+       }
+      }
+     ]
+    }
+   ],
+   "use": {
+    "item": "silver_key",
+    "on_use": [
+     {
+      "scene": "west"
+     },
+     {
+      "goto": {
+       "pos": [
+        43.0,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     43.0,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_library",
+   "kind": "door",
+   "room": "west",
+   "pos": [
+    43.95,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "서재로",
+    "en": "Back to the library",
+    "ja": "Back to the library",
+    "zh-CN": "Back to the library",
+    "es": "Back to the library",
+    "fr": "Back to the library"
+   },
+   "goto": {
+    "pos": [
+     16.6,
+     0
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "torn_portrait",
+   "kind": "painting",
+   "room": "west",
+   "pos": [
+    40,
+    1.8,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "찢어진 초상화",
+    "en": "Torn portrait",
+    "ja": "Torn portrait",
+    "zh-CN": "Torn portrait",
+    "es": "Torn portrait",
+    "fr": "Torn portrait"
+   },
+   "diary": "d_prince",
+   "inspect": {
+    "text": {
+     "ko": "발톱에 찢긴 초상화. 뒷면에 글씨가 있다.",
+     "en": "A portrait torn by claws. There's writing on the back.",
+     "ja": "A portrait torn by claws. There's writing on the back.",
+     "zh-CN": "A portrait torn by claws. There's writing on the back.",
+     "es": "A portrait torn by claws. There's writing on the back.",
+     "fr": "A portrait torn by claws. There's writing on the back."
+    }
+   }
+  },
+  {
+   "id": "sheet_music",
+   "kind": "note",
+   "room": "west",
+   "pos": [
+    37.6,
+    0.8,
+    -1.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "악보",
+    "en": "Sheet music",
+    "ja": "Sheet music",
+    "zh-CN": "Sheet music",
+    "es": "Sheet music",
+    "fr": "Sheet music"
+   },
+   "inspect": {
+    "hint_code": "R4",
+    "text": {
+     "ko": "'오르골의 노래: 미 · 도 · 파' — 음표 아래 알파벳이 적혀 있다: E · C · F",
+     "en": "'The music box's song: Mi · Do · Fa' — letters are written beneath: E · C · F",
+     "ja": "'The music box's song: Mi · Do · Fa' — letters are written beneath: E · C · F",
+     "zh-CN": "'The music box's song: Mi · Do · Fa' — letters are written beneath: E · C · F",
+     "es": "'The music box's song: Mi · Do · Fa' — letters are written beneath: E · C · F",
+     "fr": "'The music box's song: Mi · Do · Fa' — letters are written beneath: E · C · F"
+    }
+   }
+  },
+  {
+   "id": "music_table",
+   "kind": "table",
+   "room": "west",
+   "pos": [
+    37.6,
+    0,
+    -1.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "작은 탁자",
+    "en": "Small table",
+    "ja": "Small table",
+    "zh-CN": "Small table",
+    "es": "Small table",
+    "fr": "Small table"
+   },
+   "model": "ClassicNightstand_01",
+   "fit": [
+    0.7,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "id": "music_box",
+   "kind": "music_box",
+   "room": "west",
+   "pos": [
+    41.8,
+    0.8,
+    -3.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "오르골",
+    "en": "Music box",
+    "ja": "Music box",
+    "zh-CN": "Music box",
+    "es": "Music box",
+    "fr": "Music box"
+   },
+   "inspect": {
+    "hint_code": "R4",
+    "text": {
+     "ko": "세 글자 자물쇠가 달린 오르골.",
+     "en": "A music box with a 3-letter lock.",
+     "ja": "A music box with a 3-letter lock.",
+     "zh-CN": "A music box with a 3-letter lock.",
+     "es": "A music box with a 3-letter lock.",
+     "fr": "A music box with a 3-letter lock."
+    },
+    "open_text": {
+     "ko": "오르골이 맑은 노래를 연주한다.",
+     "en": "The music box plays a clear melody.",
+     "ja": "The music box plays a clear melody.",
+     "zh-CN": "The music box plays a clear melody.",
+     "es": "The music box plays a clear melody.",
+     "fr": "The music box plays a clear melody."
+    }
+   },
+   "lock": {
+    "type": "letters",
+    "length": 3,
+    "answer": "ECF",
+    "on_open": [
+     {
+      "give": "gear"
+     },
+     {
+      "msg": {
+       "ko": "오르골 속에서 황동 톱니가 굴러 나왔다.",
+       "en": "A brass gear rolls out of the music box.",
+       "ja": "A brass gear rolls out of the music box.",
+       "zh-CN": "A brass gear rolls out of the music box.",
+       "es": "A brass gear rolls out of the music box.",
+       "fr": "A brass gear rolls out of the music box."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "music_stand",
+   "kind": "table",
+   "room": "west",
+   "pos": [
+    41.8,
+    0,
+    -3.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "받침대",
+    "en": "Stand",
+    "ja": "Stand",
+    "zh-CN": "Stand",
+    "es": "Stand",
+    "fr": "Stand"
+   },
+   "model": "ClassicNightstand_01",
+   "fit": [
+    0.6,
+    0.8,
+    0.45
+   ]
+  },
+  {
+   "id": "west_clock",
+   "kind": "grandfather_clock",
+   "room": "west",
+   "pos": [
+    36.4,
+    0,
+    2.8
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "멈춘 괘종시계",
+    "en": "Stopped clock",
+    "ja": "Stopped clock",
+    "zh-CN": "Stopped clock",
+    "es": "Stopped clock",
+    "fr": "Stopped clock"
+   },
+   "model": "vintage_grandfather_clock_01",
+   "fit": [
+    0.6,
+    2.1,
+    0.45
+   ],
+   "clock": "12:00",
+   "inspect": {
+    "hint_code": "R5",
+    "text": {
+     "ko": "톱니 하나가 빠져 멈춰 있다.",
+     "en": "Stopped — a gear is missing.",
+     "ja": "Stopped — a gear is missing.",
+     "zh-CN": "Stopped — a gear is missing.",
+     "es": "Stopped — a gear is missing.",
+     "fr": "Stopped — a gear is missing."
+    },
+    "open_text": {
+     "ko": "시계가 23시 45분을 치고 다시 멈췄다.",
+     "en": "The clock strikes 23:45 and stops again.",
+     "ja": "The clock strikes 23:45 and stops again.",
+     "zh-CN": "The clock strikes 23:45 and stops again.",
+     "es": "The clock strikes 23:45 and stops again.",
+     "fr": "The clock strikes 23:45 and stops again."
+    }
+   },
+   "use": {
+    "item": "gear",
+    "on_use": [
+     {
+      "reveal": "fairy_note"
+     },
+     {
+      "msg": {
+       "ko": "톱니를 끼우자 시계가 빠르게 돌다 23시 45분에서 멈췄다. 시계 문이 열리며 쪽지가 떨어진다.",
+       "en": "With the gear in place, the hands spin and stop at 23:45. A note falls from the clock door.",
+       "ja": "With the gear in place, the hands spin and stop at 23:45. A note falls from the clock door.",
+       "zh-CN": "With the gear in place, the hands spin and stop at 23:45. A note falls from the clock door.",
+       "es": "With the gear in place, the hands spin and stop at 23:45. A note falls from the clock door.",
+       "fr": "With the gear in place, the hands spin and stop at 23:45. A note falls from the clock door."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fairy_note",
+   "kind": "note",
+   "room": "west",
+   "pos": [
+    36.9,
+    0.05,
+    2.3
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "빛나는 쪽지",
+    "en": "A glowing note",
+    "ja": "A glowing note",
+    "zh-CN": "A glowing note",
+    "es": "A glowing note",
+    "fr": "A glowing note"
+   },
+   "hidden": true,
+   "diary": "d_fairy",
+   "inspect": {
+    "text": {
+     "ko": "가루처럼 반짝이는 글씨.",
+     "en": "Writing that glitters like dust.",
+     "ja": "Writing that glitters like dust.",
+     "zh-CN": "Writing that glitters like dust.",
+     "es": "Writing that glitters like dust.",
+     "fr": "Writing that glitters like dust."
+    }
+   }
+  },
+  {
+   "id": "magic_mirror",
+   "kind": "standing_mirror",
+   "room": "west",
+   "pos": [
+    43.2,
+    0,
+    2.6
+   ],
+   "rot": -120,
+   "name": {
+    "ko": "마법 거울",
+    "en": "Magic mirror",
+    "ja": "Magic mirror",
+    "zh-CN": "Magic mirror",
+    "es": "Magic mirror",
+    "fr": "Magic mirror"
+   },
+   "inspect": {
+    "text": {
+     "ko": "손잡이 달린 은거울. 말을 걸면 대답할 것 같다.",
+     "en": "A silver hand mirror. It seems it would answer if spoken to.",
+     "ja": "A silver hand mirror. It seems it would answer if spoken to.",
+     "zh-CN": "A silver hand mirror. It seems it would answer if spoken to.",
+     "es": "A silver hand mirror. It seems it would answer if spoken to.",
+     "fr": "A silver hand mirror. It seems it would answer if spoken to."
+    }
+   },
+   "talk": [
+    {
+     "id": "m1",
+     "who": "MIRROR",
+     "lines": [
+      {
+       "who": "MIRROR",
+       "text": {
+        "ko": "보고 싶은 것을 말하렴. 무엇이든 보여 주마.",
+        "en": "Tell me what you wish to see, and I shall show it.",
+        "ja": "Tell me what you wish to see, and I shall show it.",
+        "zh-CN": "Tell me what you wish to see, and I shall show it.",
+        "es": "Tell me what you wish to see, and I shall show it.",
+        "fr": "Tell me what you wish to see, and I shall show it."
+       }
+      },
+      {
+       "who": "MIRROR",
+       "text": {
+        "ko": "…네 아버지는 너를 그리워하며 앓아누웠단다.",
+        "en": "…Your father has fallen ill, longing for you.",
+        "ja": "…Your father has fallen ill, longing for you.",
+        "zh-CN": "…Your father has fallen ill, longing for you.",
+        "es": "…Your father has fallen ill, longing for you.",
+        "fr": "…Your father has fallen ill, longing for you."
+       }
+      },
+      {
+       "who": "MIRROR",
+       "text": {
+        "ko": "장미의 탑 문은 시계가 마지막으로 가리킨 시각으로 열린다.",
+        "en": "The rose tower opens with the time the clock last showed.",
+        "ja": "The rose tower opens with the time the clock last showed.",
+        "zh-CN": "The rose tower opens with the time the clock last showed.",
+        "es": "The rose tower opens with the time the clock last showed.",
+        "fr": "The rose tower opens with the time the clock last showed."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower_door",
+   "kind": "door",
+   "room": "west",
+   "pos": [
+    40,
+    0,
+    3.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "장미의 탑으로 가는 문",
+    "en": "Door to the rose tower",
+    "ja": "Door to the rose tower",
+    "zh-CN": "Door to the rose tower",
+    "es": "Door to the rose tower",
+    "fr": "Door to the rose tower"
+   },
+   "inspect": {
+    "hint_code": "R5",
+    "text": {
+     "ko": "네 자리 숫자 자물쇠.",
+     "en": "A 4-digit lock.",
+     "ja": "A 4-digit lock.",
+     "zh-CN": "A 4-digit lock.",
+     "es": "A 4-digit lock.",
+     "fr": "A 4-digit lock."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "2345",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "bell",
+       "lights": "dim"
+      }
+     },
+     {
+      "scene": "rose_tower"
+     },
+     {
+      "goto": {
+       "pos": [
+        60,
+        2.6
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     60,
+     2.6
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_west",
+   "kind": "door",
+   "room": "rose_tower",
+   "pos": [
+    60,
+    0,
+    3.45
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "별관으로",
+    "en": "Back to the west wing",
+    "ja": "Back to the west wing",
+    "zh-CN": "Back to the west wing",
+    "es": "Back to the west wing",
+    "fr": "Back to the west wing"
+   },
+   "goto": {
+    "pos": [
+     40,
+     2.8
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "petals",
+   "kind": "petals",
+   "room": "rose_tower",
+   "pos": [
+    60,
+    0.02,
+    -0.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "떨어진 꽃잎",
+    "en": "Fallen petals",
+    "ja": "Fallen petals",
+    "zh-CN": "Fallen petals",
+    "es": "Fallen petals",
+    "fr": "Fallen petals"
+   },
+   "inspect": {
+    "hint_code": "R6",
+    "text": {
+     "ko": "바닥에 꽃잎이 흩어져 있다. 그 옆 금박 글씨: '그제 셋, 어제 하나, 그리고 남은 넷.'",
+     "en": "Petals on the floor, and gilded words beside them: 'Three the day before, one yesterday, and four remain.'",
+     "ja": "Petals on the floor, and gilded words beside them: 'Three the day before, one yesterday, and four remain.'",
+     "zh-CN": "Petals on the floor, and gilded words beside them: 'Three the day before, one yesterday, and four remain.'",
+     "es": "Petals on the floor, and gilded words beside them: 'Three the day before, one yesterday, and four remain.'",
+     "fr": "Petals on the floor, and gilded words beside them: 'Three the day before, one yesterday, and four remain.'"
+    }
+   }
+  },
+  {
+   "id": "dome",
+   "kind": "rose_dome",
+   "room": "rose_tower",
+   "pos": [
+    60,
+    0,
+    -2.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "유리 덮개",
+    "en": "Glass dome",
+    "ja": "Glass dome",
+    "zh-CN": "Glass dome",
+    "es": "Glass dome",
+    "fr": "Glass dome"
+   },
+   "inspect": {
+    "hint_code": "R6",
+    "text": {
+     "ko": "유리 덮개 아래의 장미. 받침에 세 자리 숫자 자물쇠.",
+     "en": "The rose beneath a glass dome. The base has a 3-digit lock.",
+     "ja": "The rose beneath a glass dome. The base has a 3-digit lock.",
+     "zh-CN": "The rose beneath a glass dome. The base has a 3-digit lock.",
+     "es": "The rose beneath a glass dome. The base has a 3-digit lock.",
+     "fr": "The rose beneath a glass dome. The base has a 3-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 받침.",
+     "en": "An empty stand.",
+     "ja": "An empty stand.",
+     "zh-CN": "An empty stand.",
+     "es": "An empty stand.",
+     "fr": "An empty stand."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "314",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "give": "enchanted_rose"
+     },
+     {
+      "msg": {
+       "ko": "덮개가 열렸다. 장미를 조심스럽게 들어 올린다.",
+       "en": "The dome opens. You carefully lift the rose.",
+       "ja": "The dome opens. You carefully lift the rose.",
+       "zh-CN": "The dome opens. You carefully lift the rose.",
+       "es": "The dome opens. You carefully lift the rose.",
+       "fr": "The dome opens. You carefully lift the rose."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "altar",
+   "kind": "altar",
+   "room": "rose_tower",
+   "pos": [
+    62.2,
+    0,
+    1.2
+   ],
+   "rot": -60,
+   "name": {
+    "ko": "장미 제단",
+    "en": "Rose altar",
+    "ja": "Rose altar",
+    "zh-CN": "Rose altar",
+    "es": "Rose altar",
+    "fr": "Rose altar"
+   },
+   "inspect": {
+    "hint_code": "R7",
+    "text": {
+     "ko": "장미 한 송이가 놓일 자리가 비어 있다.",
+     "en": "There's an empty place for a single rose.",
+     "ja": "There's an empty place for a single rose.",
+     "zh-CN": "There's an empty place for a single rose.",
+     "es": "There's an empty place for a single rose.",
+     "fr": "There's an empty place for a single rose."
+    }
+   },
+   "use": {
+    "item": "enchanted_rose",
+    "on_use": [
+     {
+      "anim": "altar"
+     },
+     {
+      "escape": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "rose_box",
+   "kind": "puzzle_box",
+   "room": "library",
+   "pos": [
+    21.6,
+    0,
+    -2.9
+   ],
+   "rot": -20,
+   "name": {
+    "ko": "장미 넝쿨 상자",
+    "en": "Rose-vine box",
+    "ja": "Rose-vine box",
+    "zh-CN": "Rose-vine box",
+    "es": "Rose-vine box",
+    "fr": "Rose-vine box"
+   },
+   "back_text": {
+    "ko": "옆면 ①: 넝쿨 화살표 ↑ ↑ ↓   옆면 ②: '초상화 속 왕자의 나이'   밑면 ③: '저주가 시작된 시각(시)'",
+    "en": "Side ①: vine arrows ↑ ↑ ↓   Side ②: 'the prince's age in the portrait'   Bottom ③: 'the hour the curse began'",
+    "ja": "Side ①: vine arrows ↑ ↑ ↓   Side ②: 'the prince's age in the portrait'   Bottom ③: 'the hour the curse began'",
+    "zh-CN": "Side ①: vine arrows ↑ ↑ ↓   Side ②: 'the prince's age in the portrait'   Bottom ③: 'the hour the curse began'",
+    "es": "Side ①: vine arrows ↑ ↑ ↓   Side ②: 'the prince's age in the portrait'   Bottom ③: 'the hour the curse began'",
+    "fr": "Side ①: vine arrows ↑ ↑ ↓   Side ②: 'the prince's age in the portrait'   Bottom ③: 'the hour the curse began'"
+   },
+   "diary_after": "d_enchant",
+   "inspect": {
+    "text": {
+     "ko": "여러 겹의 장치가 맞물린 상자. 옆면과 밑면에 무언가 새겨져 있다. 돌려 보자.",
+     "en": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "ja": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "zh-CN": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "es": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "fr": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around."
+    },
+    "open_text": {
+     "ko": "비어 있는 상자. 장치들이 모두 풀려 있다.",
+     "en": "An empty box, every mechanism released.",
+     "ja": "An empty box, every mechanism released.",
+     "zh-CN": "An empty box, every mechanism released.",
+     "es": "An empty box, every mechanism released.",
+     "fr": "An empty box, every mechanism released."
+    }
+   },
+   "lock": {
+    "stages": [
+     {
+      "type": "direction",
+      "length": 3,
+      "answer": "UUD",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "20",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "12",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     }
+    ],
+    "on_open": [
+     {
+      "reveal": "d_enchant_note"
+     },
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "msg": {
+       "ko": "마지막 고리가 맞물리자 뚜껑이 스르르 열렸다. 안에 쪽지가 있다!",
+       "en": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "ja": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "zh-CN": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "es": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "fr": "The last ring clicks into place and the lid glides open. There's a note inside!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d_enchant_note",
+   "kind": "note",
+   "room": "library",
+   "pos": [
+    21.6,
+    0.33,
+    -2.9
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "상자 속 쪽지",
+    "en": "Note from the box",
+    "ja": "Note from the box",
+    "zh-CN": "Note from the box",
+    "es": "Note from the box",
+    "fr": "Note from the box"
+   },
+   "hidden": true,
+   "diary": "d_enchant",
+   "inspect": {
+    "text": {
+     "ko": "상자 깊숙이 접혀 있던 쪽지.",
+     "en": "A note folded deep inside the box.",
+     "ja": "A note folded deep inside the box.",
+     "zh-CN": "A note folded deep inside the box.",
+     "es": "A note folded deep inside the box.",
+     "fr": "A note folded deep inside the box."
+    }
+   }
+  }
+ ],
+ "hints": {
+  "R1": [
+   {
+    "ko": "태피스트리의 각 줄에 그려진 개수를 세어 보자.",
+    "en": "Count what is stitched in each row of the tapestry.",
+    "ja": "Count what is stitched in each row of the tapestry.",
+    "zh-CN": "Count what is stitched in each row of the tapestry.",
+    "es": "Count what is stitched in each row of the tapestry.",
+    "fr": "Count what is stitched in each row of the tapestry."
+   },
+   {
+    "ko": "3·1·4·2 → 서재 문 3142",
+    "en": "3·1·4·2 → library door 3142",
+    "ja": "3·1·4·2 → library door 3142",
+    "zh-CN": "3·1·4·2 → library door 3142",
+    "es": "3·1·4·2 → library door 3142",
+    "fr": "3·1·4·2 → library door 3142"
+   }
+  ],
+  "R2": [
+   {
+    "ko": "벽난로 속 반짝임. 불을 꺼야 한다.",
+    "en": "Something glints in the fire. Put it out.",
+    "ja": "Something glints in the fire. Put it out.",
+    "zh-CN": "Something glints in the fire. Put it out.",
+    "es": "Something glints in the fire. Put it out.",
+    "fr": "Something glints in the fire. Put it out."
+   },
+   {
+    "ko": "서재의 물 항아리를 벽난로에 → 은 열쇠 → 서쪽 문",
+    "en": "Water jug on the fireplace → silver key → west door",
+    "ja": "Water jug on the fireplace → silver key → west door",
+    "zh-CN": "Water jug on the fireplace → silver key → west door",
+    "es": "Water jug on the fireplace → silver key → west door",
+    "fr": "Water jug on the fireplace → silver key → west door"
+   }
+  ],
+  "R3": [
+   {
+    "ko": "일기와 편지는 엔딩에 영향을 준다.",
+    "en": "Diaries and letters affect the ending.",
+    "ja": "Diaries and letters affect the ending.",
+    "zh-CN": "Diaries and letters affect the ending.",
+    "es": "Diaries and letters affect the ending.",
+    "fr": "Diaries and letters affect the ending."
+   },
+   {
+    "ko": "이 테마에는 기록이 넷 있다.",
+    "en": "There are four records in this theme.",
+    "ja": "There are four records in this theme.",
+    "zh-CN": "There are four records in this theme.",
+    "es": "There are four records in this theme.",
+    "fr": "There are four records in this theme."
+   }
+  ],
+  "R4": [
+   {
+    "ko": "악보의 음 이름 아래 적힌 글자.",
+    "en": "The letters under the notes.",
+    "ja": "The letters under the notes.",
+    "zh-CN": "The letters under the notes.",
+    "es": "The letters under the notes.",
+    "fr": "The letters under the notes."
+   },
+   {
+    "ko": "E·C·F → 오르골",
+    "en": "E·C·F → music box",
+    "ja": "E·C·F → music box",
+    "zh-CN": "E·C·F → music box",
+    "es": "E·C·F → music box",
+    "fr": "E·C·F → music box"
+   }
+  ],
+  "R5": [
+   {
+    "ko": "톱니는 어디에 맞을까?",
+    "en": "Where does the gear fit?",
+    "ja": "Where does the gear fit?",
+    "zh-CN": "Where does the gear fit?",
+    "es": "Where does the gear fit?",
+    "fr": "Where does the gear fit?"
+   },
+   {
+    "ko": "톱니를 시계에 → 23:45 → 탑 문 2345",
+    "en": "Gear in the clock → 23:45 → tower door 2345",
+    "ja": "Gear in the clock → 23:45 → tower door 2345",
+    "zh-CN": "Gear in the clock → 23:45 → tower door 2345",
+    "es": "Gear in the clock → 23:45 → tower door 2345",
+    "fr": "Gear in the clock → 23:45 → tower door 2345"
+   }
+  ],
+  "R6": [
+   {
+    "ko": "꽃잎 글씨의 숫자들.",
+    "en": "The numbers in the petal inscription.",
+    "ja": "The numbers in the petal inscription.",
+    "zh-CN": "The numbers in the petal inscription.",
+    "es": "The numbers in the petal inscription.",
+    "fr": "The numbers in the petal inscription."
+   },
+   {
+    "ko": "3·1·4 → 유리 덮개",
+    "en": "3·1·4 → glass dome",
+    "ja": "3·1·4 → glass dome",
+    "zh-CN": "3·1·4 → glass dome",
+    "es": "3·1·4 → glass dome",
+    "fr": "3·1·4 → glass dome"
+   }
+  ],
+  "R7": [
+   {
+    "ko": "장미는 제자리로.",
+    "en": "The rose belongs on the altar.",
+    "ja": "The rose belongs on the altar.",
+    "zh-CN": "The rose belongs on the altar.",
+    "es": "The rose belongs on the altar.",
+    "fr": "The rose belongs on the altar."
+   },
+   {
+    "ko": "장미를 제단에 사용",
+    "en": "Use the rose on the altar",
+    "ja": "Use the rose on the altar",
+    "zh-CN": "Use the rose on the altar",
+    "es": "Use the rose on the altar",
+    "fr": "Use the rose on the altar"
+   }
+  ]
+ },
+ "solution": [
+  [
+   "inspect",
+   "tapestry"
+  ],
+  [
+   "inspect",
+   "father_letter"
+  ],
+  [
+   "unlock",
+   "library_door",
+   "3142"
+  ],
+  [
+   "take",
+   "jug"
+  ],
+  [
+   "use",
+   "water_jug",
+   "fireplace"
+  ],
+  [
+   "inspect",
+   "beast_diary"
+  ],
+  [
+   "talk",
+   "west_door"
+  ],
+  [
+   "choose",
+   "west_door",
+   "b1",
+   "promise"
+  ],
+  [
+   "use",
+   "silver_key",
+   "west_door"
+  ],
+  [
+   "inspect",
+   "torn_portrait"
+  ],
+  [
+   "inspect",
+   "sheet_music"
+  ],
+  [
+   "unlock",
+   "music_box",
+   "ECF"
+  ],
+  [
+   "use",
+   "gear",
+   "west_clock"
+  ],
+  [
+   "inspect",
+   "fairy_note"
+  ],
+  [
+   "talk",
+   "magic_mirror"
+  ],
+  [
+   "unlock",
+   "rose_box",
+   "UUD"
+  ],
+  [
+   "unlock",
+   "rose_box",
+   "20"
+  ],
+  [
+   "unlock",
+   "rose_box",
+   "12"
+  ],
+  [
+   "inspect",
+   "d_enchant_note"
+  ],
+  [
+   "unlock",
+   "tower_door",
+   "2345"
+  ],
+  [
+   "inspect",
+   "petals"
+  ],
+  [
+   "unlock",
+   "dome",
+   "314"
+  ],
+  [
+   "use",
+   "enchanted_rose",
+   "altar"
+  ]
+ ],
+ "expect_ending": "curse_broken"
+}

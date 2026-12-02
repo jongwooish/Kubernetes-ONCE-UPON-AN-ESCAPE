@@ -1,0 +1,2063 @@
+{
+ "id": "midnight",
+ "order": 5,
+ "poster": "midnight",
+ "genre": {
+  "ko": "동화 · 피날레 보스전",
+  "en": "Fairy tale · Finale boss",
+  "ja": "Fairy tale · Finale boss",
+  "zh-CN": "Fairy tale · Finale boss",
+  "es": "Fairy tale · Finale boss",
+  "fr": "Fairy tale · Finale boss"
+ },
+ "difficulty": 5,
+ "fear": 3,
+ "activity": 4,
+ "minutes": 60,
+ "unlock": {
+  "clears": 3
+ },
+ "ticket_price": 800,
+ "title": {
+  "ko": "자정의 무도회",
+  "en": "The Midnight Ball",
+  "ja": "The Midnight Ball",
+  "zh-CN": "The Midnight Ball",
+  "es": "The Midnight Ball",
+  "fr": "The Midnight Ball"
+ },
+ "tagline": {
+  "ko": "열두 번째 종이 울리기 전에",
+  "en": "Before the twelfth stroke",
+  "ja": "Before the twelfth stroke",
+  "zh-CN": "Before the twelfth stroke",
+  "es": "Before the twelfth stroke",
+  "fr": "Before the twelfth stroke"
+ },
+ "story": {
+  "ko": "재투성이 다락방에서 시작된 마법의 밤. 하지만 이번 무도회에는 초대받지 않은 손님이 있다 — 자정마다 소원을 거두어 가는 마녀. 다락방, 궁전 현관, 무도회장, 그리고 대계단까지. 열두 번째 종이 울리기 전에 마녀를 물리치고 궁전을 빠져나가라.",
+  "en": "A night of magic that began in a cinder-covered attic. But this ball has an uninvited guest — a witch who reaps wishes every midnight. The attic, the palace foyer, the ballroom, and the grand staircase. Defeat the witch and escape before the twelfth stroke.",
+  "ja": "A night of magic that began in a cinder-covered attic. But this ball has an uninvited guest — a witch who reaps wishes every midnight. The attic, the palace foyer, the ballroom, and the grand staircase. Defeat the witch and escape before the twelfth stroke.",
+  "zh-CN": "A night of magic that began in a cinder-covered attic. But this ball has an uninvited guest — a witch who reaps wishes every midnight. The attic, the palace foyer, the ballroom, and the grand staircase. Defeat the witch and escape before the twelfth stroke.",
+  "es": "A night of magic that began in a cinder-covered attic. But this ball has an uninvited guest — a witch who reaps wishes every midnight. The attic, the palace foyer, the ballroom, and the grand staircase. Defeat the witch and escape before the twelfth stroke.",
+  "fr": "A night of magic that began in a cinder-covered attic. But this ball has an uninvited guest — a witch who reaps wishes every midnight. The attic, the palace foyer, the ballroom, and the grand staircase. Defeat the witch and escape before the twelfth stroke."
+ },
+ "zones": [
+  {
+   "ko": "재투성이 다락방",
+   "en": "Cinder attic",
+   "ja": "Cinder attic",
+   "zh-CN": "Cinder attic",
+   "es": "Cinder attic",
+   "fr": "Cinder attic"
+  },
+  {
+   "ko": "궁전 현관",
+   "en": "Palace foyer",
+   "ja": "Palace foyer",
+   "zh-CN": "Palace foyer",
+   "es": "Palace foyer",
+   "fr": "Palace foyer"
+  },
+  {
+   "ko": "무도회장",
+   "en": "Ballroom",
+   "ja": "Ballroom",
+   "zh-CN": "Ballroom",
+   "es": "Ballroom",
+   "fr": "Ballroom"
+  },
+  {
+   "ko": "대계단",
+   "en": "Grand staircase",
+   "ja": "Grand staircase",
+   "zh-CN": "Grand staircase",
+   "es": "Grand staircase",
+   "fr": "Grand staircase"
+  }
+ ],
+ "palette": {
+  "wall": "palace",
+  "floor": "marble",
+  "light": "#ffd59a",
+  "ambient": "#2a2440",
+  "fog": "#0a0812",
+  "sky": "night",
+  "hdri": "ballroom",
+  "env": 0.34
+ },
+ "rooms": [
+  {
+   "id": "attic",
+   "zone": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "size": [
+    7,
+    6
+   ],
+   "h": 3.0,
+   "wall": "wood",
+   "floor": "wood",
+   "pbr_wall": "brown_planks_05",
+   "pbr_floor": "dark_wooden_planks",
+   "light": "#ff9a50",
+   "light_power": 5,
+   "doors": [],
+   "ambience": [
+    "fire"
+   ]
+  },
+  {
+   "id": "foyer",
+   "zone": 1,
+   "origin": [
+    20,
+    0
+   ],
+   "size": [
+    8,
+    8
+   ],
+   "h": 6.0,
+   "wall": "palace",
+   "floor": "marble",
+   "pbr_wall": "beige_wall_001",
+   "doors": [],
+   "ambience": [
+    "ball"
+   ]
+  },
+  {
+   "id": "ballroom",
+   "zone": 2,
+   "origin": [
+    40,
+    0
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "h": 7.5,
+   "wall": "palace",
+   "floor": "palace",
+   "pbr_wall": "beige_wall_001",
+   "pbr_floor": "diagonal_parquet",
+   "light": "#ffe0a8",
+   "light_power": 14,
+   "doors": [],
+   "ambience": [
+    "ball",
+    "clock"
+   ]
+  },
+  {
+   "id": "staircase",
+   "zone": 3,
+   "origin": [
+    62,
+    0
+   ],
+   "size": [
+    8,
+    10
+   ],
+   "h": 8.0,
+   "wall": "marble",
+   "floor": "marble",
+   "pbr_wall": "marble_01",
+   "light": "#c0d0ff",
+   "light_power": 10,
+   "doors": [],
+   "ambience": [
+    "wind",
+    "clock"
+   ]
+  }
+ ],
+ "spawn": {
+  "pos": [
+   0,
+   1.8
+  ],
+  "yaw": 0
+ },
+ "speakers": {
+  "ELLA": {
+   "name": {
+    "ko": "나",
+    "en": "Me",
+    "ja": "Me",
+    "zh-CN": "Me",
+    "es": "Me",
+    "fr": "Me"
+   },
+   "color": "#ffe0b0",
+   "portrait": "player"
+  },
+  "GODMOTHER": {
+   "name": {
+    "ko": "대모 요정",
+    "en": "Fairy godmother",
+    "ja": "Fairy godmother",
+    "zh-CN": "Fairy godmother",
+    "es": "Fairy godmother",
+    "fr": "Fairy godmother"
+   },
+   "color": "#b8f0ff",
+   "portrait": "godmother"
+  },
+  "SISTER": {
+   "name": {
+    "ko": "의붓언니",
+    "en": "Stepsister",
+    "ja": "Stepsister",
+    "zh-CN": "Stepsister",
+    "es": "Stepsister",
+    "fr": "Stepsister"
+   },
+   "color": "#e0a0c0",
+   "portrait": "sister"
+  },
+  "WITCH": {
+   "name": {
+    "ko": "자정의 마녀",
+    "en": "Witch of Midnight",
+    "ja": "Witch of Midnight",
+    "zh-CN": "Witch of Midnight",
+    "es": "Witch of Midnight",
+    "fr": "Witch of Midnight"
+   },
+   "color": "#c77dff",
+   "portrait": "witch"
+  }
+ },
+ "intro": [
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "다락방의 화덕에 재가 수북하다. 멀리 궁전에서 음악 소리가 들려온다.",
+    "en": "Ash piles in the attic hearth. Music drifts from the distant palace.",
+    "ja": "Ash piles in the attic hearth. Music drifts from the distant palace.",
+    "zh-CN": "Ash piles in the attic hearth. Music drifts from the distant palace.",
+    "es": "Ash piles in the attic hearth. Music drifts from the distant palace.",
+    "fr": "Ash piles in the attic hearth. Music drifts from the distant palace."
+   }
+  },
+  {
+   "who": "ELLA",
+   "text": {
+    "ko": "엄마… 오늘 밤만은 저도 무도회에 가고 싶어요.",
+    "en": "Mother… just tonight, I want to go to the ball too.",
+    "ja": "Mother… just tonight, I want to go to the ball too.",
+    "zh-CN": "Mother… just tonight, I want to go to the ball too.",
+    "es": "Mother… just tonight, I want to go to the ball too.",
+    "fr": "Mother… just tonight, I want to go to the ball too."
+   }
+  },
+  {
+   "who": "GODMOTHER",
+   "text": {
+    "ko": "(빛 속에서) 울지 마렴. 하지만 조심해. 오늘 밤 궁전엔 자정의 마녀가 와 있단다.",
+    "en": "(from a glow) Don't cry. But be careful — the Witch of Midnight is at the palace tonight.",
+    "ja": "(from a glow) Don't cry. But be careful — the Witch of Midnight is at the palace tonight.",
+    "zh-CN": "(from a glow) Don't cry. But be careful — the Witch of Midnight is at the palace tonight.",
+    "es": "(from a glow) Don't cry. But be careful — the Witch of Midnight is at the palace tonight.",
+    "fr": "(from a glow) Don't cry. But be careful — the Witch of Midnight is at the palace tonight."
+   }
+  }
+ ],
+ "scenes": {
+  "foyer": {
+   "title": {
+    "ko": "궁전 현관",
+    "en": "The palace foyer",
+    "ja": "The palace foyer",
+    "zh-CN": "The palace foyer",
+    "es": "The palace foyer",
+    "fr": "The palace foyer"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "호박 마차에서 내리자 대리석 계단과 금빛 샹들리에가 눈부시다.",
+      "en": "Stepping down from the pumpkin coach, marble steps and golden chandeliers dazzle you.",
+      "ja": "Stepping down from the pumpkin coach, marble steps and golden chandeliers dazzle you.",
+      "zh-CN": "Stepping down from the pumpkin coach, marble steps and golden chandeliers dazzle you.",
+      "es": "Stepping down from the pumpkin coach, marble steps and golden chandeliers dazzle you.",
+      "fr": "Stepping down from the pumpkin coach, marble steps and golden chandeliers dazzle you."
+     }
+    },
+    {
+     "who": "SISTER",
+     "text": {
+      "ko": "…너? 설마 너 맞아? 어떻게 여기에…!",
+      "en": "…You? Is that really you? How did you get here…!",
+      "ja": "…You? Is that really you? How did you get here…!",
+      "zh-CN": "…You? Is that really you? How did you get here…!",
+      "es": "…You? Is that really you? How did you get here…!",
+      "fr": "…You? Is that really you? How did you get here…!"
+     }
+    }
+   ]
+  },
+  "ballroom": {
+   "title": {
+    "ko": "무도회장",
+    "en": "The ballroom",
+    "ja": "The ballroom",
+    "zh-CN": "The ballroom",
+    "es": "The ballroom",
+    "fr": "The ballroom"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "왈츠가 멈췄다. 손님들이 모두 밀랍 인형처럼 굳어 있다.",
+      "en": "The waltz stops. Every guest is frozen like a wax figure.",
+      "ja": "The waltz stops. Every guest is frozen like a wax figure.",
+      "zh-CN": "The waltz stops. Every guest is frozen like a wax figure.",
+      "es": "The waltz stops. Every guest is frozen like a wax figure.",
+      "fr": "The waltz stops. Every guest is frozen like a wax figure."
+     }
+    },
+    {
+     "who": "WITCH",
+     "text": {
+      "ko": "자정이 되면 이 궁전의 모든 소원은 내 것이다. 너의 것까지.",
+      "en": "At midnight every wish in this palace is mine. Yours too.",
+      "ja": "At midnight every wish in this palace is mine. Yours too.",
+      "zh-CN": "At midnight every wish in this palace is mine. Yours too.",
+      "es": "At midnight every wish in this palace is mine. Yours too.",
+      "fr": "At midnight every wish in this palace is mine. Yours too."
+     }
+    }
+   ]
+  },
+  "staircase": {
+   "title": {
+    "ko": "대계단",
+    "en": "The grand staircase",
+    "ja": "The grand staircase",
+    "zh-CN": "The grand staircase",
+    "es": "The grand staircase",
+    "fr": "The grand staircase"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "마녀가 연기처럼 흩어지자 시계탑의 종이 울리기 시작했다. 하나, 둘…",
+      "en": "The witch scatters like smoke, and the clock tower begins to toll. One, two…",
+      "ja": "The witch scatters like smoke, and the clock tower begins to toll. One, two…",
+      "zh-CN": "The witch scatters like smoke, and the clock tower begins to toll. One, two…",
+      "es": "The witch scatters like smoke, and the clock tower begins to toll. One, two…",
+      "fr": "The witch scatters like smoke, and the clock tower begins to toll. One, two…"
+     }
+    },
+    {
+     "who": "GODMOTHER",
+     "text": {
+      "ko": "서둘러! 열두 번째 종이 울리면 마법이 풀려 버려.",
+      "en": "Hurry! At the twelfth stroke the magic ends.",
+      "ja": "Hurry! At the twelfth stroke the magic ends.",
+      "zh-CN": "Hurry! At the twelfth stroke the magic ends.",
+      "es": "Hurry! At the twelfth stroke the magic ends.",
+      "fr": "Hurry! At the twelfth stroke the magic ends."
+     }
+    }
+   ]
+  }
+ },
+ "diaries": {
+  "d_mother": {
+   "title": {
+    "ko": "엄마의 편지",
+    "en": "Mother's letter",
+    "ja": "Mother's letter",
+    "zh-CN": "Mother's letter",
+    "es": "Mother's letter",
+    "fr": "Mother's letter"
+   },
+   "text": {
+    "ko": "'착하고 경건하게 지내렴. 내 무덤가의 개암나무는 네가 태어난 날, 9월 6일에 심었단다. 힘들 땐 그 나무를 불러. 언제나 너를 지켜 줄게.'",
+    "en": "'Stay good and kind. I planted the hazel tree by my grave on the day you were born, September 6. When things are hard, call to it. I will always watch over you.'",
+    "ja": "'Stay good and kind. I planted the hazel tree by my grave on the day you were born, September 6. When things are hard, call to it. I will always watch over you.'",
+    "zh-CN": "'Stay good and kind. I planted the hazel tree by my grave on the day you were born, September 6. When things are hard, call to it. I will always watch over you.'",
+    "es": "'Stay good and kind. I planted the hazel tree by my grave on the day you were born, September 6. When things are hard, call to it. I will always watch over you.'",
+    "fr": "'Stay good and kind. I planted the hazel tree by my grave on the day you were born, September 6. When things are hard, call to it. I will always watch over you.'"
+   }
+  },
+  "d_prince": {
+   "title": {
+    "ko": "왕자의 포고문",
+    "en": "The prince's proclamation",
+    "ja": "The prince's proclamation",
+    "zh-CN": "The prince's proclamation",
+    "es": "The prince's proclamation",
+    "fr": "The prince's proclamation"
+   },
+   "text": {
+    "ko": "'오늘 밤 무도회에 온 모든 이에게 고한다. 자정의 마녀가 다시 나타난다면, 유리구두의 주인만이 그녀를 물리칠 수 있다는 옛 예언을 기억하라.'",
+    "en": "'To all at tonight's ball: if the Witch of Midnight returns, remember the old prophecy — only the owner of the glass slipper can defeat her.'",
+    "ja": "'To all at tonight's ball: if the Witch of Midnight returns, remember the old prophecy — only the owner of the glass slipper can defeat her.'",
+    "zh-CN": "'To all at tonight's ball: if the Witch of Midnight returns, remember the old prophecy — only the owner of the glass slipper can defeat her.'",
+    "es": "'To all at tonight's ball: if the Witch of Midnight returns, remember the old prophecy — only the owner of the glass slipper can defeat her.'",
+    "fr": "'To all at tonight's ball: if the Witch of Midnight returns, remember the old prophecy — only the owner of the glass slipper can defeat her.'"
+   }
+  },
+  "d_godmother": {
+   "title": {
+    "ko": "대모 요정의 쪽지",
+    "en": "The godmother's note",
+    "ja": "The godmother's note",
+    "zh-CN": "The godmother's note",
+    "es": "The godmother's note",
+    "fr": "The godmother's note"
+   },
+   "text": {
+    "ko": "'마법은 자정에 풀리지만, 친절은 풀리지 않는단다. 너를 미워한 이들까지 용서할 수 있다면, 너의 밤은 끝나지 않을 거야.'",
+    "en": "'Magic ends at midnight, but kindness does not. If you can forgive even those who hated you, your night will never end.'",
+    "ja": "'Magic ends at midnight, but kindness does not. If you can forgive even those who hated you, your night will never end.'",
+    "zh-CN": "'Magic ends at midnight, but kindness does not. If you can forgive even those who hated you, your night will never end.'",
+    "es": "'Magic ends at midnight, but kindness does not. If you can forgive even those who hated you, your night will never end.'",
+    "fr": "'Magic ends at midnight, but kindness does not. If you can forgive even those who hated you, your night will never end.'"
+   }
+  },
+  "d_stepmother": {
+   "title": {
+    "ko": "새어머니의 일기",
+    "en": "The stepmother's diary",
+    "ja": "The stepmother's diary",
+    "zh-CN": "The stepmother's diary",
+    "es": "The stepmother's diary",
+    "fr": "The stepmother's diary"
+   },
+   "text": {
+    "ko": "'나도 한때는 재투성이였다. 아무도 나를 무도회에 데려가 주지 않았지. 그래서 내 딸들만은…' — 잉크가 번져 더 읽을 수 없다.",
+    "en": "'I too was once covered in cinders. No one ever took me to the ball. So my daughters, at least…' — the ink is smeared beyond reading.",
+    "ja": "'I too was once covered in cinders. No one ever took me to the ball. So my daughters, at least…' — the ink is smeared beyond reading.",
+    "zh-CN": "'I too was once covered in cinders. No one ever took me to the ball. So my daughters, at least…' — the ink is smeared beyond reading.",
+    "es": "'I too was once covered in cinders. No one ever took me to the ball. So my daughters, at least…' — the ink is smeared beyond reading.",
+    "fr": "'I too was once covered in cinders. No one ever took me to the ball. So my daughters, at least…' — the ink is smeared beyond reading."
+   }
+  }
+ },
+ "endings": [
+  {
+   "id": "ashes",
+   "kind": "bad",
+   "needs": [
+    "mocked"
+   ],
+   "title": {
+    "ko": "재로 돌아간 밤",
+    "en": "A night back to ashes",
+    "ja": "A night back to ashes",
+    "zh-CN": "A night back to ashes",
+    "es": "A night back to ashes",
+    "fr": "A night back to ashes"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "궁전을 빠져나왔지만, 언니를 비웃던 목소리가 귓가에서 떠나지 않는다.",
+      "en": "You escape the palace, but your own mocking voice keeps ringing in your ears.",
+      "ja": "You escape the palace, but your own mocking voice keeps ringing in your ears.",
+      "zh-CN": "You escape the palace, but your own mocking voice keeps ringing in your ears.",
+      "es": "You escape the palace, but your own mocking voice keeps ringing in your ears.",
+      "fr": "You escape the palace, but your own mocking voice keeps ringing in your ears."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "다음 날 아침, 거울 속 당신의 얼굴은 어딘가 새어머니를 닮아 있었다.",
+      "en": "The next morning, the face in the mirror looked strangely like your stepmother's.",
+      "ja": "The next morning, the face in the mirror looked strangely like your stepmother's.",
+      "zh-CN": "The next morning, the face in the mirror looked strangely like your stepmother's.",
+      "es": "The next morning, the face in the mirror looked strangely like your stepmother's.",
+      "fr": "The next morning, the face in the mirror looked strangely like your stepmother's."
+     }
+    }
+   ]
+  },
+  {
+   "id": "forever",
+   "kind": "true",
+   "needs": [
+    "forgave",
+    "d_mother",
+    "d_prince",
+    "d_godmother"
+   ],
+   "title": {
+    "ko": "끝나지 않는 밤",
+    "en": "A night that never ends",
+    "ja": "A night that never ends",
+    "zh-CN": "A night that never ends",
+    "es": "A night that never ends",
+    "fr": "A night that never ends"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "열두 번째 종이 울렸다. 드레스는 재가 되었지만, 유리구두 한 짝만은 빛을 잃지 않았다.",
+      "en": "The twelfth stroke sounds. Your gown turns to ash — but one glass slipper keeps shining.",
+      "ja": "The twelfth stroke sounds. Your gown turns to ash — but one glass slipper keeps shining.",
+      "zh-CN": "The twelfth stroke sounds. Your gown turns to ash — but one glass slipper keeps shining.",
+      "es": "The twelfth stroke sounds. Your gown turns to ash — but one glass slipper keeps shining.",
+      "fr": "The twelfth stroke sounds. Your gown turns to ash — but one glass slipper keeps shining."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "계단 아래에서 왕자가 다른 한 짝을 들고 서 있었다. 그 뒤로 용서받은 언니가 눈물을 훔친다.",
+      "en": "At the foot of the stairs the prince holds the other slipper. Behind him, your forgiven sister wipes her tears.",
+      "ja": "At the foot of the stairs the prince holds the other slipper. Behind him, your forgiven sister wipes her tears.",
+      "zh-CN": "At the foot of the stairs the prince holds the other slipper. Behind him, your forgiven sister wipes her tears.",
+      "es": "At the foot of the stairs the prince holds the other slipper. Behind him, your forgiven sister wipes her tears.",
+      "fr": "At the foot of the stairs the prince holds the other slipper. Behind him, your forgiven sister wipes her tears."
+     }
+    },
+    {
+     "who": "GODMOTHER",
+     "text": {
+      "ko": "봐, 친절은 자정에도 풀리지 않는단다.",
+      "en": "See? Kindness doesn't end at midnight.",
+      "ja": "See? Kindness doesn't end at midnight.",
+      "zh-CN": "See? Kindness doesn't end at midnight.",
+      "es": "See? Kindness doesn't end at midnight.",
+      "fr": "See? Kindness doesn't end at midnight."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pumpkin",
+   "kind": "normal",
+   "title": {
+    "ko": "호박 마차",
+    "en": "The pumpkin coach",
+    "ja": "The pumpkin coach",
+    "zh-CN": "The pumpkin coach",
+    "es": "The pumpkin coach",
+    "fr": "The pumpkin coach"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "마지막 종소리와 함께 마차가 호박으로 돌아갔다. 당신은 맨발로 숲길을 달렸다.",
+      "en": "With the final stroke the coach turns back into a pumpkin. You run barefoot down the forest road.",
+      "ja": "With the final stroke the coach turns back into a pumpkin. You run barefoot down the forest road.",
+      "zh-CN": "With the final stroke the coach turns back into a pumpkin. You run barefoot down the forest road.",
+      "es": "With the final stroke the coach turns back into a pumpkin. You run barefoot down the forest road.",
+      "fr": "With the final stroke the coach turns back into a pumpkin. You run barefoot down the forest road."
+     }
+    },
+    {
+     "who": "ELLA",
+     "text": {
+      "ko": "그래도… 꿈같은 밤이었어.",
+      "en": "Still… it was a night like a dream.",
+      "ja": "Still… it was a night like a dream.",
+      "zh-CN": "Still… it was a night like a dream.",
+      "es": "Still… it was a night like a dream.",
+      "fr": "Still… it was a night like a dream."
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "invitation": {
+   "icon": "✉",
+   "name": {
+    "ko": "무도회 초대장",
+    "en": "Ball invitation",
+    "ja": "Ball invitation",
+    "zh-CN": "Ball invitation",
+    "es": "Ball invitation",
+    "fr": "Ball invitation"
+   },
+   "desc": {
+    "ko": "금박 테두리에 화살표 문양: ↑ → ↓ ←",
+    "en": "Gilded border with arrow motifs: ↑ → ↓ ←",
+    "ja": "Gilded border with arrow motifs: ↑ → ↓ ←",
+    "zh-CN": "Gilded border with arrow motifs: ↑ → ↓ ←",
+    "es": "Gilded border with arrow motifs: ↑ → ↓ ←",
+    "fr": "Gilded border with arrow motifs: ↑ → ↓ ←"
+   }
+  },
+  "glass_slipper": {
+   "icon": "👠",
+   "name": {
+    "ko": "유리구두",
+    "en": "Glass slipper",
+    "ja": "Glass slipper",
+    "zh-CN": "Glass slipper",
+    "es": "Glass slipper",
+    "fr": "Glass slipper"
+   },
+   "desc": {
+    "ko": "별빛처럼 투명한 구두 한 짝.",
+    "en": "A single slipper, clear as starlight.",
+    "ja": "A single slipper, clear as starlight.",
+    "zh-CN": "A single slipper, clear as starlight.",
+    "es": "A single slipper, clear as starlight.",
+    "fr": "A single slipper, clear as starlight."
+   }
+  },
+  "star_wand": {
+   "icon": "🪄",
+   "name": {
+    "ko": "별의 지팡이",
+    "en": "Star wand",
+    "ja": "Star wand",
+    "zh-CN": "Star wand",
+    "es": "Star wand",
+    "fr": "Star wand"
+   },
+   "desc": {
+    "ko": "대모 요정이 남긴 지팡이.",
+    "en": "The wand the godmother left behind.",
+    "ja": "The wand the godmother left behind.",
+    "zh-CN": "The wand the godmother left behind.",
+    "es": "The wand the godmother left behind.",
+    "fr": "The wand the godmother left behind."
+   }
+  }
+ },
+ "combos": [],
+ "decor": [
+  {
+   "model": "wooden_bucket_02",
+   "pos": [
+    -2.8,
+    0,
+    2.2
+   ],
+   "fit": 0.4,
+   "radius": 0.3
+  },
+  {
+   "model": "wicker_basket_01",
+   "pos": [
+    2.8,
+    0,
+    2.3
+   ],
+   "fit": 0.35,
+   "radius": 0.3
+  },
+  {
+   "model": "vintage_oil_lamp",
+   "pos": [
+    1.4,
+    0.8,
+    -2.2
+   ],
+   "fit": 0.35
+  },
+  {
+   "model": "Chandelier_02",
+   "pos": [
+    20,
+    4.3,
+    0
+   ],
+   "fit": 1.6
+  },
+  {
+   "model": "marble_bust_01",
+   "pos": [
+    16.6,
+    0,
+    -3.4
+   ],
+   "fit": 1.7,
+   "radius": 0.4
+  },
+  {
+   "model": "horse_statue_01",
+   "pos": [
+    23.4,
+    0,
+    -3.4
+   ],
+   "fit": 1.6,
+   "radius": 0.5
+  },
+  {
+   "model": "Chandelier_01",
+   "pos": [
+    40,
+    5.4,
+    0
+   ],
+   "fit": 2.0
+  },
+  {
+   "model": "Chandelier_03",
+   "pos": [
+    36,
+    5.6,
+    -3
+   ],
+   "fit": 1.3
+  },
+  {
+   "model": "Chandelier_03",
+   "pos": [
+    44,
+    5.6,
+    -3
+   ],
+   "fit": 1.3
+  },
+  {
+   "model": "Sofa_01",
+   "pos": [
+    35.0,
+    0,
+    4.4
+   ],
+   "rot": 90,
+   "fit": 0.9,
+   "radius": 0.9
+  },
+  {
+   "model": "brass_vase_01",
+   "pos": [
+    45.4,
+    0,
+    5.2
+   ],
+   "fit": 1.0,
+   "radius": 0.3
+  },
+  {
+   "model": "fancy_picture_frame_01",
+   "pos": [
+    34.05,
+    2.4,
+    -2
+   ],
+   "rot": 90,
+   "fit": 1.2
+  },
+  {
+   "model": "brass_candleholders",
+   "pos": [
+    59.0,
+    0,
+    -4.0
+   ],
+   "fit": 1.4,
+   "radius": 0.3
+  },
+  {
+   "model": "brass_candleholders",
+   "pos": [
+    65.0,
+    0,
+    -4.0
+   ],
+   "fit": 1.4,
+   "radius": 0.3
+  }
+ ],
+ "objects": [
+  {
+   "id": "hearth",
+   "kind": "fireplace",
+   "room": "attic",
+   "pos": [
+    -3.45,
+    0,
+    -0.6
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "재투성이 화덕",
+    "en": "Cinder hearth",
+    "ja": "Cinder hearth",
+    "zh-CN": "Cinder hearth",
+    "es": "Cinder hearth",
+    "fr": "Cinder hearth"
+   },
+   "inspect": {
+    "text": {
+     "ko": "재 속에 편지 한 장이 반쯤 묻혀 있다.",
+     "en": "A letter lies half-buried in the ashes.",
+     "ja": "A letter lies half-buried in the ashes.",
+     "zh-CN": "A letter lies half-buried in the ashes.",
+     "es": "A letter lies half-buried in the ashes.",
+     "fr": "A letter lies half-buried in the ashes."
+    },
+    "on_inspect": [
+     {
+      "reveal": "mother_letter"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mother_letter",
+   "kind": "note",
+   "room": "attic",
+   "pos": [
+    -2.7,
+    0.02,
+    -0.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "엄마의 편지",
+    "en": "Mother's letter",
+    "ja": "Mother's letter",
+    "zh-CN": "Mother's letter",
+    "es": "Mother's letter",
+    "fr": "Mother's letter"
+   },
+   "hidden": true,
+   "diary": "d_mother",
+   "inspect": {
+    "hint_code": "B1",
+    "text": {
+     "ko": "재를 털어 내자 엄마의 글씨가 드러났다.",
+     "en": "Brushing off the ash reveals Mother's handwriting.",
+     "ja": "Brushing off the ash reveals Mother's handwriting.",
+     "zh-CN": "Brushing off the ash reveals Mother's handwriting.",
+     "es": "Brushing off the ash reveals Mother's handwriting.",
+     "fr": "Brushing off the ash reveals Mother's handwriting."
+    }
+   }
+  },
+  {
+   "id": "godmother",
+   "kind": "crystal",
+   "room": "attic",
+   "pos": [
+    2.4,
+    0,
+    -1.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "빛나는 수정",
+    "en": "Glowing crystal",
+    "ja": "Glowing crystal",
+    "zh-CN": "Glowing crystal",
+    "es": "Glowing crystal",
+    "fr": "Glowing crystal"
+   },
+   "inspect": {
+    "text": {
+     "ko": "수정 속에서 누군가 미소 짓는다.",
+     "en": "Someone smiles from inside the crystal.",
+     "ja": "Someone smiles from inside the crystal.",
+     "zh-CN": "Someone smiles from inside the crystal.",
+     "es": "Someone smiles from inside the crystal.",
+     "fr": "Someone smiles from inside the crystal."
+    }
+   },
+   "talk": [
+    {
+     "id": "gm1",
+     "who": "GODMOTHER",
+     "once": true,
+     "effects": [
+      {
+       "give": "invitation"
+      }
+     ],
+     "lines": [
+      {
+       "who": "GODMOTHER",
+       "text": {
+        "ko": "자, 이 초대장을 받아. 초대장의 무늬가 무도회장 문을 열어 줄 거야.",
+        "en": "Here, take this invitation. Its pattern will open the ballroom doors.",
+        "ja": "Here, take this invitation. Its pattern will open the ballroom doors.",
+        "zh-CN": "Here, take this invitation. Its pattern will open the ballroom doors.",
+        "es": "Here, take this invitation. Its pattern will open the ballroom doors.",
+        "fr": "Here, take this invitation. Its pattern will open the ballroom doors."
+       }
+      },
+      {
+       "who": "GODMOTHER",
+       "text": {
+        "ko": "다락방 문은 엄마가 개암나무를 심은 날로 열린단다.",
+        "en": "The attic door opens with the day your mother planted the hazel tree.",
+        "ja": "The attic door opens with the day your mother planted the hazel tree.",
+        "zh-CN": "The attic door opens with the day your mother planted the hazel tree.",
+        "es": "The attic door opens with the day your mother planted the hazel tree.",
+        "fr": "The attic door opens with the day your mother planted the hazel tree."
+       }
+      }
+     ]
+    },
+    {
+     "id": "gm2",
+     "who": "GODMOTHER",
+     "needs": [
+      "invitation"
+     ],
+     "lines": [
+      {
+       "who": "GODMOTHER",
+       "text": {
+        "ko": "서두르렴. 자정까지 얼마 남지 않았어.",
+        "en": "Hurry. Midnight is near.",
+        "ja": "Hurry. Midnight is near.",
+        "zh-CN": "Hurry. Midnight is near.",
+        "es": "Hurry. Midnight is near.",
+        "fr": "Hurry. Midnight is near."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "attic_door",
+   "kind": "door",
+   "room": "attic",
+   "pos": [
+    0,
+    0,
+    -2.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "다락방 문",
+    "en": "Attic door",
+    "ja": "Attic door",
+    "zh-CN": "Attic door",
+    "es": "Attic door",
+    "fr": "Attic door"
+   },
+   "inspect": {
+    "hint_code": "B1",
+    "text": {
+     "ko": "새어머니가 채워 둔 네 자리 숫자 자물쇠: [월 월 일 일]",
+     "en": "A 4-digit lock your stepmother put on: [M M D D]",
+     "ja": "A 4-digit lock your stepmother put on: [M M D D]",
+     "zh-CN": "A 4-digit lock your stepmother put on: [M M D D]",
+     "es": "A 4-digit lock your stepmother put on: [M M D D]",
+     "fr": "A 4-digit lock your stepmother put on: [M M D D]"
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "0906",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "creak"
+      }
+     },
+     {
+      "scene": "foyer"
+     },
+     {
+      "goto": {
+       "pos": [
+        20,
+        3.0
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     20,
+     3.0
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_attic",
+   "kind": "door",
+   "room": "foyer",
+   "pos": [
+    20,
+    0,
+    3.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "다락방으로",
+    "en": "Back to the attic",
+    "ja": "Back to the attic",
+    "zh-CN": "Back to the attic",
+    "es": "Back to the attic",
+    "fr": "Back to the attic"
+   },
+   "goto": {
+    "pos": [
+     0,
+     -2.0
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "sister",
+   "kind": "chair",
+   "room": "foyer",
+   "pos": [
+    17.4,
+    0,
+    1.6
+   ],
+   "rot": 60,
+   "name": {
+    "ko": "의붓언니",
+    "en": "Stepsister",
+    "ja": "Stepsister",
+    "zh-CN": "Stepsister",
+    "es": "Stepsister",
+    "fr": "Stepsister"
+   },
+   "inspect": {
+    "text": {
+     "ko": "의붓언니가 구석 의자에 앉아 울고 있다. 발에 맞지 않는 구두 때문에 발이 피투성이다.",
+     "en": "Your stepsister sits crying in a corner, her feet bloody from shoes that don't fit.",
+     "ja": "Your stepsister sits crying in a corner, her feet bloody from shoes that don't fit.",
+     "zh-CN": "Your stepsister sits crying in a corner, her feet bloody from shoes that don't fit.",
+     "es": "Your stepsister sits crying in a corner, her feet bloody from shoes that don't fit.",
+     "fr": "Your stepsister sits crying in a corner, her feet bloody from shoes that don't fit."
+    }
+   },
+   "talk": [
+    {
+     "id": "s1",
+     "who": "SISTER",
+     "lines": [
+      {
+       "who": "SISTER",
+       "text": {
+        "ko": "웃고 싶으면 웃어. 엄마는 왕자님 눈에 들려면 발가락을 잘라서라도 구두를 신으라고 했어.",
+        "en": "Go on, laugh. Mother told me to cut my toes if that's what it takes to fit the slipper.",
+        "ja": "Go on, laugh. Mother told me to cut my toes if that's what it takes to fit the slipper.",
+        "zh-CN": "Go on, laugh. Mother told me to cut my toes if that's what it takes to fit the slipper.",
+        "es": "Go on, laugh. Mother told me to cut my toes if that's what it takes to fit the slipper.",
+        "fr": "Go on, laugh. Mother told me to cut my toes if that's what it takes to fit the slipper."
+       }
+      },
+      {
+       "who": "SISTER",
+       "text": {
+        "ko": "…늘 너한테 못되게 굴었지. 미안해.",
+        "en": "…I was always cruel to you. I'm sorry.",
+        "ja": "…I was always cruel to you. I'm sorry.",
+        "zh-CN": "…I was always cruel to you. I'm sorry.",
+        "es": "…I was always cruel to you. I'm sorry.",
+        "fr": "…I was always cruel to you. I'm sorry."
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "forgive",
+       "label": {
+        "ko": "언니를 용서한다",
+        "en": "Forgive her",
+        "ja": "Forgive her",
+        "zh-CN": "Forgive her",
+        "es": "Forgive her",
+        "fr": "Forgive her"
+       },
+       "effects": [
+        {
+         "flag": "forgave"
+        }
+       ],
+       "reply": [
+        {
+         "who": "SISTER",
+         "text": {
+          "ko": "…고마워. 마녀가 무도회장 융단에 무언가 숨겼다는 소문이 있어.",
+          "en": "…Thank you. They say the witch's weakness is woven into the ballroom tapestry.",
+          "ja": "…Thank you. They say the witch's weakness is woven into the ballroom tapestry.",
+          "zh-CN": "…Thank you. They say the witch's weakness is woven into the ballroom tapestry.",
+          "es": "…Thank you. They say the witch's weakness is woven into the ballroom tapestry.",
+          "fr": "…Thank you. They say the witch's weakness is woven into the ballroom tapestry."
+         }
+        }
+       ]
+      },
+      {
+       "id": "mock",
+       "label": {
+        "ko": "비웃어 준다",
+        "en": "Mock her",
+        "ja": "Mock her",
+        "zh-CN": "Mock her",
+        "es": "Mock her",
+        "fr": "Mock her"
+       },
+       "effects": [
+        {
+         "flag": "mocked"
+        }
+       ],
+       "reply": [
+        {
+         "who": "SISTER",
+         "text": {
+          "ko": "…그래. 그게 너한테 어울려.",
+          "en": "…Fine. That suits you.",
+          "ja": "…Fine. That suits you.",
+          "zh-CN": "…Fine. That suits you.",
+          "es": "…Fine. That suits you.",
+          "fr": "…Fine. That suits you."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "who": "SISTER",
+     "needs": [
+      "mocked"
+     ],
+     "lines": [
+      {
+       "who": "SISTER",
+       "text": {
+        "ko": "…아직 할 말이 남았어?",
+        "en": "…Is there something else?",
+        "ja": "…Is there something else?",
+        "zh-CN": "…Is there something else?",
+        "es": "…Is there something else?",
+        "fr": "…Is there something else?"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "redeem",
+       "label": {
+        "ko": "비웃은 걸 사과한다",
+        "en": "Apologize for mocking her",
+        "ja": "Apologize for mocking her",
+        "zh-CN": "Apologize for mocking her",
+        "es": "Apologize for mocking her",
+        "fr": "Apologize for mocking her"
+       },
+       "effects": [
+        {
+         "unflag": "mocked"
+        },
+        {
+         "flag": "forgave"
+        }
+       ],
+       "reply": [
+        {
+         "who": "SISTER",
+         "text": {
+          "ko": "…나도 미안해. 정말로.",
+          "en": "…I'm sorry too. Truly.",
+          "ja": "…I'm sorry too. Truly.",
+          "zh-CN": "…I'm sorry too. Truly.",
+          "es": "…I'm sorry too. Truly.",
+          "fr": "…I'm sorry too. Truly."
+         }
+        }
+       ]
+      },
+      {
+       "id": "not_now",
+       "label": {
+        "ko": "아직은…",
+        "en": "Not yet…",
+        "ja": "Not yet…",
+        "zh-CN": "Not yet…",
+        "es": "Not yet…",
+        "fr": "Not yet…"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proclamation",
+   "kind": "note",
+   "room": "foyer",
+   "pos": [
+    22.8,
+    1.4,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "왕자의 포고문",
+    "en": "Royal proclamation",
+    "ja": "Royal proclamation",
+    "zh-CN": "Royal proclamation",
+    "es": "Royal proclamation",
+    "fr": "Royal proclamation"
+   },
+   "diary": "d_prince",
+   "inspect": {
+    "text": {
+     "ko": "벽에 붙은 금빛 포고문.",
+     "en": "A gilded proclamation on the wall.",
+     "ja": "A gilded proclamation on the wall.",
+     "zh-CN": "A gilded proclamation on the wall.",
+     "es": "A gilded proclamation on the wall.",
+     "fr": "A gilded proclamation on the wall."
+    }
+   }
+  },
+  {
+   "id": "ball_doors",
+   "kind": "grand_door",
+   "room": "foyer",
+   "pos": [
+    20,
+    0,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "무도회장 문",
+    "en": "Ballroom doors",
+    "ja": "Ballroom doors",
+    "zh-CN": "Ballroom doors",
+    "es": "Ballroom doors",
+    "fr": "Ballroom doors"
+   },
+   "inspect": {
+    "hint_code": "B2",
+    "text": {
+     "ko": "방향 자물쇠가 달린 거대한 문.",
+     "en": "Enormous doors with a direction lock.",
+     "ja": "Enormous doors with a direction lock.",
+     "zh-CN": "Enormous doors with a direction lock.",
+     "es": "Enormous doors with a direction lock.",
+     "fr": "Enormous doors with a direction lock."
+    }
+   },
+   "lock": {
+    "type": "direction",
+    "length": 4,
+    "answer": "URDL",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "bell"
+      }
+     },
+     {
+      "scene": "ballroom"
+     },
+     {
+      "goto": {
+       "pos": [
+        40,
+        4.6
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     40,
+     4.6
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_foyer",
+   "kind": "grand_door",
+   "room": "ballroom",
+   "pos": [
+    40,
+    0,
+    5.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "현관으로",
+    "en": "Back to the foyer",
+    "ja": "Back to the foyer",
+    "zh-CN": "Back to the foyer",
+    "es": "Back to the foyer",
+    "fr": "Back to the foyer"
+   },
+   "goto": {
+    "pos": [
+     20,
+     -3.0
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "dance_card",
+   "kind": "note",
+   "room": "ballroom",
+   "pos": [
+    44.2,
+    0.8,
+    2.0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "무도 카드",
+    "en": "Dance card",
+    "ja": "Dance card",
+    "zh-CN": "Dance card",
+    "es": "Dance card",
+    "fr": "Dance card"
+   },
+   "inspect": {
+    "hint_code": "B3",
+    "text": {
+     "ko": "'오늘 밤 연주 순서: 왈츠(2번 홀), 미뉴에트(3번 홀), 가보트(5번 홀).'",
+     "en": "'Tonight's order: Waltz (hall 2), Minuet (hall 3), Gavotte (hall 5).'",
+     "ja": "'Tonight's order: Waltz (hall 2), Minuet (hall 3), Gavotte (hall 5).'",
+     "zh-CN": "'Tonight's order: Waltz (hall 2), Minuet (hall 3), Gavotte (hall 5).'",
+     "es": "'Tonight's order: Waltz (hall 2), Minuet (hall 3), Gavotte (hall 5).'",
+     "fr": "'Tonight's order: Waltz (hall 2), Minuet (hall 3), Gavotte (hall 5).'"
+    }
+   }
+  },
+  {
+   "id": "card_table",
+   "kind": "table",
+   "room": "ballroom",
+   "pos": [
+    44.2,
+    0,
+    2.0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "음료 탁자",
+    "en": "Refreshment table",
+    "ja": "Refreshment table",
+    "zh-CN": "Refreshment table",
+    "es": "Refreshment table",
+    "fr": "Refreshment table"
+   },
+   "model": "round_wooden_table_02",
+   "fit": [
+    1.0,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "slipper_case",
+   "kind": "display_case",
+   "room": "ballroom",
+   "pos": [
+    36.0,
+    0,
+    1.0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "유리 진열장",
+    "en": "Glass display case",
+    "ja": "Glass display case",
+    "zh-CN": "Glass display case",
+    "es": "Glass display case",
+    "fr": "Glass display case"
+   },
+   "inspect": {
+    "hint_code": "B3",
+    "text": {
+     "ko": "유리구두가 든 진열장. 세 자리 숫자 자물쇠.",
+     "en": "A display case holding a glass slipper. 3-digit lock.",
+     "ja": "A display case holding a glass slipper. 3-digit lock.",
+     "zh-CN": "A display case holding a glass slipper. 3-digit lock.",
+     "es": "A display case holding a glass slipper. 3-digit lock.",
+     "fr": "A display case holding a glass slipper. 3-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 진열장.",
+     "en": "An empty case.",
+     "ja": "An empty case.",
+     "zh-CN": "An empty case.",
+     "es": "An empty case.",
+     "fr": "An empty case."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "235",
+    "on_open": [
+     {
+      "give": "glass_slipper"
+     },
+     {
+      "msg": {
+       "ko": "유리구두를 꺼냈다. 발에 꼭 맞을 것 같다.",
+       "en": "You take the glass slipper. It looks like a perfect fit.",
+       "ja": "You take the glass slipper. It looks like a perfect fit.",
+       "zh-CN": "You take the glass slipper. It looks like a perfect fit.",
+       "es": "You take the glass slipper. It looks like a perfect fit.",
+       "fr": "You take the glass slipper. It looks like a perfect fit."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tapestry",
+   "kind": "tapestry",
+   "room": "ballroom",
+   "pos": [
+    45.95,
+    2.6,
+    -2.5
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "기사단의 융단",
+    "en": "Knights' tapestry",
+    "ja": "Knights' tapestry",
+    "zh-CN": "Knights' tapestry",
+    "es": "Knights' tapestry",
+    "fr": "Knights' tapestry"
+   },
+   "inspect": {
+    "hint_code": "B4",
+    "text": {
+     "ko": "마녀를 물리친 옛 기사단의 융단. 문양과 숫자: 🌙=1 ⭐=2 🌹=3 👑=4",
+     "en": "The tapestry of the knights who once defeated the witch. Symbols: 🌙=1 ⭐=2 🌹=3 👑=4",
+     "ja": "The tapestry of the knights who once defeated the witch. Symbols: 🌙=1 ⭐=2 🌹=3 👑=4",
+     "zh-CN": "The tapestry of the knights who once defeated the witch. Symbols: 🌙=1 ⭐=2 🌹=3 👑=4",
+     "es": "The tapestry of the knights who once defeated the witch. Symbols: 🌙=1 ⭐=2 🌹=3 👑=4",
+     "fr": "The tapestry of the knights who once defeated the witch. Symbols: 🌙=1 ⭐=2 🌹=3 👑=4"
+    }
+   }
+  },
+  {
+   "id": "throne",
+   "kind": "throne",
+   "room": "ballroom",
+   "pos": [
+    40,
+    0,
+    -5.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "왕좌",
+    "en": "Throne",
+    "ja": "Throne",
+    "zh-CN": "Throne",
+    "es": "Throne",
+    "fr": "Throne"
+   },
+   "inspect": {
+    "hint_code": "B4",
+    "text": {
+     "ko": "왕좌 앞 받침대에 구두 모양 홈이 파여 있다.",
+     "en": "The pedestal before the throne has a slipper-shaped hollow.",
+     "ja": "The pedestal before the throne has a slipper-shaped hollow.",
+     "zh-CN": "The pedestal before the throne has a slipper-shaped hollow.",
+     "es": "The pedestal before the throne has a slipper-shaped hollow.",
+     "fr": "The pedestal before the throne has a slipper-shaped hollow."
+    }
+   },
+   "use": {
+    "item": "glass_slipper",
+    "on_use": [
+     {
+      "fx": {
+       "sound": "thunder",
+       "lights": "flicker",
+       "shake": 1.0
+      }
+     },
+     {
+      "reveal": "witch"
+     },
+     {
+      "boss": "witch"
+     },
+     {
+      "msg": {
+       "ko": "구두를 올려놓자 샹들리에가 흔들리고, 마녀가 나타났다!",
+       "en": "As you place the slipper, the chandelier sways — the witch appears!",
+       "ja": "As you place the slipper, the chandelier sways — the witch appears!",
+       "zh-CN": "As you place the slipper, the chandelier sways — the witch appears!",
+       "es": "As you place the slipper, the chandelier sways — the witch appears!",
+       "fr": "As you place the slipper, the chandelier sways — the witch appears!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "witch",
+   "kind": "witch_boss",
+   "room": "ballroom",
+   "pos": [
+    40,
+    0,
+    -3.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "자정의 마녀",
+    "en": "Witch of Midnight",
+    "ja": "Witch of Midnight",
+    "zh-CN": "Witch of Midnight",
+    "es": "Witch of Midnight",
+    "fr": "Witch of Midnight"
+   },
+   "hidden": true,
+   "inspect": {
+    "hint_code": "B4",
+    "text": {
+     "ko": "마녀가 문양으로 주문을 건다. 융단의 숫자로 맞받아쳐라!",
+     "en": "The witch casts spells in symbols. Counter them with the tapestry's numbers!",
+     "ja": "The witch casts spells in symbols. Counter them with the tapestry's numbers!",
+     "zh-CN": "The witch casts spells in symbols. Counter them with the tapestry's numbers!",
+     "es": "The witch casts spells in symbols. Counter them with the tapestry's numbers!",
+     "fr": "The witch casts spells in symbols. Counter them with the tapestry's numbers!"
+    }
+   },
+   "boss": {
+    "phases": 3,
+    "phase_seconds": 40,
+    "length": 3,
+    "penalty": 120,
+    "wrong_penalty": 20,
+    "legend": {
+     "moon": 1,
+     "star": 2,
+     "rose": 3,
+     "crown": 4
+    },
+    "on_win": [
+     {
+      "remove": "witch"
+     },
+     {
+      "give": "star_wand"
+     },
+     {
+      "scene": "staircase"
+     },
+     {
+      "goto": {
+       "pos": [
+        62,
+        4.0
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ball_clock",
+   "kind": "grandfather_clock",
+   "room": "ballroom",
+   "pos": [
+    44.6,
+    0,
+    -5.4
+   ],
+   "rot": -20,
+   "name": {
+    "ko": "무도회장 시계",
+    "en": "Ballroom clock",
+    "ja": "Ballroom clock",
+    "zh-CN": "Ballroom clock",
+    "es": "Ballroom clock",
+    "fr": "Ballroom clock"
+   },
+   "clock": "23:50",
+   "model": "vintage_grandfather_clock_01",
+   "fit": [
+    0.7,
+    2.4,
+    0.5
+   ],
+   "inspect": {
+    "text": {
+     "ko": "자정까지 얼마 남지 않았다.",
+     "en": "Midnight is close.",
+     "ja": "Midnight is close.",
+     "zh-CN": "Midnight is close.",
+     "es": "Midnight is close.",
+     "fr": "Midnight is close."
+    }
+   }
+  },
+  {
+   "id": "pillar1",
+   "kind": "pillar",
+   "room": "ballroom",
+   "pos": [
+    35.6,
+    0,
+    -4.0
+   ],
+   "rot": 0,
+   "deco": true
+  },
+  {
+   "id": "pillar2",
+   "kind": "pillar",
+   "room": "ballroom",
+   "pos": [
+    44.4,
+    0,
+    -4.0
+   ],
+   "rot": 0,
+   "deco": true
+  },
+  {
+   "id": "godmother_note",
+   "kind": "note",
+   "room": "staircase",
+   "pos": [
+    64.6,
+    0.02,
+    2.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "반짝이는 쪽지",
+    "en": "A sparkling note",
+    "ja": "A sparkling note",
+    "zh-CN": "A sparkling note",
+    "es": "A sparkling note",
+    "fr": "A sparkling note"
+   },
+   "diary": "d_godmother",
+   "inspect": {
+    "text": {
+     "ko": "계단참에 떨어진 쪽지가 별가루처럼 반짝인다.",
+     "en": "A note on the landing glitters like stardust.",
+     "ja": "A note on the landing glitters like stardust.",
+     "zh-CN": "A note on the landing glitters like stardust.",
+     "es": "A note on the landing glitters like stardust.",
+     "fr": "A note on the landing glitters like stardust."
+    }
+   }
+  },
+  {
+   "id": "stair_clock",
+   "kind": "wall_text",
+   "room": "staircase",
+   "pos": [
+    62,
+    4.0,
+    -4.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "시계탑의 창",
+    "en": "Clock tower window",
+    "ja": "Clock tower window",
+    "zh-CN": "Clock tower window",
+    "es": "Clock tower window",
+    "fr": "Clock tower window"
+   },
+   "text": "XII",
+   "inspect": {
+    "text": {
+     "ko": "창밖의 시계탑. 종이 일곱… 여덟… 울리고 있다.",
+     "en": "The clock tower outside. Seven… eight… strokes.",
+     "ja": "The clock tower outside. Seven… eight… strokes.",
+     "zh-CN": "The clock tower outside. Seven… eight… strokes.",
+     "es": "The clock tower outside. Seven… eight… strokes.",
+     "fr": "The clock tower outside. Seven… eight… strokes."
+    }
+   }
+  },
+  {
+   "id": "palace_gate",
+   "kind": "grand_door",
+   "room": "staircase",
+   "pos": [
+    62,
+    0,
+    -4.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "궁전 정문",
+    "en": "Palace gate",
+    "ja": "Palace gate",
+    "zh-CN": "Palace gate",
+    "es": "Palace gate",
+    "fr": "Palace gate"
+   },
+   "inspect": {
+    "hint_code": "B5",
+    "text": {
+     "ko": "굳게 닫힌 정문. 문 위에 별 모양 홈이 있다.",
+     "en": "The great gate is shut. Above it, a star-shaped hollow.",
+     "ja": "The great gate is shut. Above it, a star-shaped hollow.",
+     "zh-CN": "The great gate is shut. Above it, a star-shaped hollow.",
+     "es": "The great gate is shut. Above it, a star-shaped hollow.",
+     "fr": "The great gate is shut. Above it, a star-shaped hollow."
+    }
+   },
+   "use": {
+    "item": "star_wand",
+    "on_use": [
+     {
+      "escape": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "midnight_box",
+   "kind": "puzzle_box",
+   "room": "foyer",
+   "pos": [
+    23.0,
+    0,
+    2.6
+   ],
+   "rot": -40,
+   "name": {
+    "ko": "유리 장식 상자",
+    "en": "Glass-inlaid box",
+    "ja": "Glass-inlaid box",
+    "zh-CN": "Glass-inlaid box",
+    "es": "Glass-inlaid box",
+    "fr": "Glass-inlaid box"
+   },
+   "back_text": {
+    "ko": "옆면 ①: '자정의 종소리 수'   옆면 ②: 춤 스텝 ↑ → ↑ →   밑면 ③: '유리구두는 몇 짝?'",
+    "en": "Side ①: 'strokes at midnight'   Side ②: dance steps ↑ → ↑ →   Bottom ③: 'how many glass slippers?'",
+    "ja": "Side ①: 'strokes at midnight'   Side ②: dance steps ↑ → ↑ →   Bottom ③: 'how many glass slippers?'",
+    "zh-CN": "Side ①: 'strokes at midnight'   Side ②: dance steps ↑ → ↑ →   Bottom ③: 'how many glass slippers?'",
+    "es": "Side ①: 'strokes at midnight'   Side ②: dance steps ↑ → ↑ →   Bottom ③: 'how many glass slippers?'",
+    "fr": "Side ①: 'strokes at midnight'   Side ②: dance steps ↑ → ↑ →   Bottom ③: 'how many glass slippers?'"
+   },
+   "diary_after": "d_stepmother",
+   "inspect": {
+    "text": {
+     "ko": "여러 겹의 장치가 맞물린 상자. 옆면과 밑면에 무언가 새겨져 있다. 돌려 보자.",
+     "en": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "ja": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "zh-CN": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "es": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "fr": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around."
+    },
+    "open_text": {
+     "ko": "비어 있는 상자. 장치들이 모두 풀려 있다.",
+     "en": "An empty box, every mechanism released.",
+     "ja": "An empty box, every mechanism released.",
+     "zh-CN": "An empty box, every mechanism released.",
+     "es": "An empty box, every mechanism released.",
+     "fr": "An empty box, every mechanism released."
+    }
+   },
+   "lock": {
+    "stages": [
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "12",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "direction",
+      "length": 4,
+      "answer": "URUR",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 1,
+      "answer": "2",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     }
+    ],
+    "on_open": [
+     {
+      "reveal": "d_stepmother_note"
+     },
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "msg": {
+       "ko": "마지막 고리가 맞물리자 뚜껑이 스르르 열렸다. 안에 쪽지가 있다!",
+       "en": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "ja": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "zh-CN": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "es": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "fr": "The last ring clicks into place and the lid glides open. There's a note inside!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d_stepmother_note",
+   "kind": "note",
+   "room": "foyer",
+   "pos": [
+    23.0,
+    0.33,
+    2.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "상자 속 쪽지",
+    "en": "Note from the box",
+    "ja": "Note from the box",
+    "zh-CN": "Note from the box",
+    "es": "Note from the box",
+    "fr": "Note from the box"
+   },
+   "hidden": true,
+   "diary": "d_stepmother",
+   "inspect": {
+    "text": {
+     "ko": "상자 깊숙이 접혀 있던 쪽지.",
+     "en": "A note folded deep inside the box.",
+     "ja": "A note folded deep inside the box.",
+     "zh-CN": "A note folded deep inside the box.",
+     "es": "A note folded deep inside the box.",
+     "fr": "A note folded deep inside the box."
+    }
+   }
+  }
+ ],
+ "hints": {
+  "B1": [
+   {
+    "ko": "엄마의 편지에 나무를 심은 날이 있다.",
+    "en": "Mother's letter says when the tree was planted.",
+    "ja": "Mother's letter says when the tree was planted.",
+    "zh-CN": "Mother's letter says when the tree was planted.",
+    "es": "Mother's letter says when the tree was planted.",
+    "fr": "Mother's letter says when the tree was planted."
+   },
+   {
+    "ko": "9월 6일 → 다락방 문 0906",
+    "en": "September 6 → attic door 0906",
+    "ja": "September 6 → attic door 0906",
+    "zh-CN": "September 6 → attic door 0906",
+    "es": "September 6 → attic door 0906",
+    "fr": "September 6 → attic door 0906"
+   }
+  ],
+  "B2": [
+   {
+    "ko": "초대장의 화살표 무늬를 보자.",
+    "en": "Look at the invitation's arrows.",
+    "ja": "Look at the invitation's arrows.",
+    "zh-CN": "Look at the invitation's arrows.",
+    "es": "Look at the invitation's arrows.",
+    "fr": "Look at the invitation's arrows."
+   },
+   {
+    "ko": "↑→↓← → URDL",
+    "en": "↑→↓← → URDL",
+    "ja": "↑→↓← → URDL",
+    "zh-CN": "↑→↓← → URDL",
+    "es": "↑→↓← → URDL",
+    "fr": "↑→↓← → URDL"
+   }
+  ],
+  "B3": [
+   {
+    "ko": "무도 카드의 홀 번호를 연주 순서대로.",
+    "en": "The hall numbers, in playing order.",
+    "ja": "The hall numbers, in playing order.",
+    "zh-CN": "The hall numbers, in playing order.",
+    "es": "The hall numbers, in playing order.",
+    "fr": "The hall numbers, in playing order."
+   },
+   {
+    "ko": "2·3·5 → 진열장 235",
+    "en": "2·3·5 → display case 235",
+    "ja": "2·3·5 → display case 235",
+    "zh-CN": "2·3·5 → display case 235",
+    "es": "2·3·5 → display case 235",
+    "fr": "2·3·5 → display case 235"
+   }
+  ],
+  "B4": [
+   {
+    "ko": "유리구두를 왕좌에 올리면 보스전이 시작된다.",
+    "en": "Placing the slipper on the throne starts the boss fight.",
+    "ja": "Placing the slipper on the throne starts the boss fight.",
+    "zh-CN": "Placing the slipper on the throne starts the boss fight.",
+    "es": "Placing the slipper on the throne starts the boss fight.",
+    "fr": "Placing the slipper on the throne starts the boss fight."
+   },
+   {
+    "ko": "문양을 융단의 숫자로: 🌙1 ⭐2 🌹3 👑4",
+    "en": "Symbols to numbers: 🌙1 ⭐2 🌹3 👑4",
+    "ja": "Symbols to numbers: 🌙1 ⭐2 🌹3 👑4",
+    "zh-CN": "Symbols to numbers: 🌙1 ⭐2 🌹3 👑4",
+    "es": "Symbols to numbers: 🌙1 ⭐2 🌹3 👑4",
+    "fr": "Symbols to numbers: 🌙1 ⭐2 🌹3 👑4"
+   }
+  ],
+  "B5": [
+   {
+    "ko": "마녀를 물리치고 얻은 것.",
+    "en": "What you got for defeating the witch.",
+    "ja": "What you got for defeating the witch.",
+    "zh-CN": "What you got for defeating the witch.",
+    "es": "What you got for defeating the witch.",
+    "fr": "What you got for defeating the witch."
+   },
+   {
+    "ko": "별의 지팡이를 정문에",
+    "en": "Use the star wand on the gate",
+    "ja": "Use the star wand on the gate",
+    "zh-CN": "Use the star wand on the gate",
+    "es": "Use the star wand on the gate",
+    "fr": "Use the star wand on the gate"
+   }
+  ]
+ },
+ "solution": [
+  [
+   "inspect",
+   "hearth"
+  ],
+  [
+   "inspect",
+   "mother_letter"
+  ],
+  [
+   "talk",
+   "godmother"
+  ],
+  [
+   "unlock",
+   "attic_door",
+   "0906"
+  ],
+  [
+   "talk",
+   "sister"
+  ],
+  [
+   "choose",
+   "sister",
+   "s1",
+   "forgive"
+  ],
+  [
+   "inspect",
+   "proclamation"
+  ],
+  [
+   "unlock",
+   "midnight_box",
+   "12"
+  ],
+  [
+   "unlock",
+   "midnight_box",
+   "URUR"
+  ],
+  [
+   "unlock",
+   "midnight_box",
+   "2"
+  ],
+  [
+   "inspect",
+   "d_stepmother_note"
+  ],
+  [
+   "unlock",
+   "ball_doors",
+   "URDL"
+  ],
+  [
+   "inspect",
+   "dance_card"
+  ],
+  [
+   "unlock",
+   "slipper_case",
+   "235"
+  ],
+  [
+   "use",
+   "glass_slipper",
+   "throne"
+  ],
+  [
+   "boss"
+  ],
+  [
+   "boss"
+  ],
+  [
+   "boss"
+  ],
+  [
+   "inspect",
+   "godmother_note"
+  ],
+  [
+   "use",
+   "star_wand",
+   "palace_gate"
+  ]
+ ],
+ "expect_ending": "forever"
+}

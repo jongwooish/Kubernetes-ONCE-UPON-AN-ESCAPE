@@ -1,0 +1,35 @@
+# A "beacon" to check the cluster — Deployment + LoadBalancer Service
+# If a browser can open the EXTERNAL-IP (192.168.126.100…), Calico and MetalLB work
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: escape-beacon
+  labels:
+    app: escape-beacon
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: escape-beacon
+  template:
+    metadata:
+      labels:
+        app: escape-beacon
+    spec:
+      containers:
+        - name: web
+          image: nginx:stable-alpine
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: escape-beacon
+spec:
+  type: LoadBalancer
+  selector:
+    app: escape-beacon
+  ports:
+    - port: 80
+      targetPort: 80
