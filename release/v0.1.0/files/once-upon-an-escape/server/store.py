@@ -226,7 +226,7 @@ def grade(escaped, remaining, limit, hints):
     return "C"
 
 
-def finish(pid, theme_id, st, lang="ko"):
+def finish(pid, theme_id, st, lang="en"):
     """플레이 결과 기록, 보상, 엔딩, 업적"""
     t = themes.load(theme_id)
     escaped = st["status"] == "escaped"

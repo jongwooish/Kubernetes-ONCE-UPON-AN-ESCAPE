@@ -16,7 +16,7 @@ def norm(code, kind):
 
 
 class Run:
-    def __init__(self, theme_id, perks=None, lang="ko"):
+    def __init__(self, theme_id, perks=None, lang="en"):
         self.t = themes.load(theme_id)
         self.theme_id = theme_id
         self.lang = lang

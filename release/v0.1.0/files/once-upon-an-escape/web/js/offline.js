@@ -1,6 +1,6 @@
 // 웹판(GitHub Pages)용: 서버 없이 브라우저 안에서 게임 서버를 흉내 낸다.
 // server/run.py · store.py · achievements.py 를 옮긴 것. 저장은 이 브라우저(localStorage)에만.
-const LANGS = ["ko", "en", "ja", "zh-CN", "es", "fr"];
+const LANGS = ["en", "ko", "ja", "zh-CN", "es", "fr"];
 const now = () => Date.now() / 1000;
 const cache = {};
 let ids = null;

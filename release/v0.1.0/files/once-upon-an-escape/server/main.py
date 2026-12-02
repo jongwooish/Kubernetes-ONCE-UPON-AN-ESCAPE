@@ -24,7 +24,7 @@ ROOM_RUN = None
 if MODE == "room":
     from .run import Run
     ROOM_RUN = Run(os.environ["ESCAPE_THEME"], [p for p in os.environ.get("ESCAPE_PERKS", "").split(",") if p],
-                   os.environ.get("ESCAPE_LANG", "ko"))
+                   os.environ.get("ESCAPE_LANG", "en"))
 else:
     from . import sessions, store
 
@@ -85,7 +85,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         u = urlparse(self.path)
         q = parse_qs(u.query)
-        lang = (q.get("lang") or ["ko"])[0]
+        lang = (q.get("lang") or ["en"])[0]
         pid = unquote(self.headers.get("X-Player", ""))
         try:
             if MODE == "room":
@@ -116,7 +116,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         u = urlparse(self.path)
         q = parse_qs(u.query)
-        lang = (q.get("lang") or ["ko"])[0]
+        lang = (q.get("lang") or ["en"])[0]
         pid = unquote(self.headers.get("X-Player", ""))
         try:
             b = self.body()

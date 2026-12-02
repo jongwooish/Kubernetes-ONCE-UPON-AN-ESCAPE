@@ -45,7 +45,7 @@ export function loginScreen(onLogin) {
 
 // ---------------------------------------------------------------- 타이틀
 export function titleScreen({ onStart, onLang }) {
-  const s = show(`<div class="center"><div class="logo">ONCE UPON<br>AN ESCAPE<small>ESCAPE CAFÉ · KUBERNETES</small></div>
+  const s = show(`<div class="center"><div class="logo">ONCE UPON<br>AN ESCAPE<small>A FAIRY-TALE ESCAPE GAME</small></div>
     <div class="tagline">${t("tagline")}</div>
     <div class="col"><button class="btn primary" id="st">${t("menu_start")}</button><button class="btn" id="lg">${t("menu_language")} · ${LANGS.find(([c]) => c === getLang())?.[1]}</button></div>
     <div class="foot">${t("credits")}</div></div>`, { clear: true });
@@ -79,8 +79,9 @@ export async function lobbyScreen(ctx, tab) {
 
 function themesTab(body, ctx) {
   const { themes, profile } = L.data;
-  body.innerHTML = OFFLINE ? `<div class="joinbar">🌐 ${t("offline_note")}</div><div class="cards">` : `<div class="joinbar">🤝 ${t("party_join_title")} <input class="hint-in" id="jc" maxlength="4" placeholder="ABCD" style="width:110px">
-      <button class="btn small primary" id="jb">${t("party_join")}</button><small>${t("party_join_help")}</small></div><div class="cards">${themes.map((c) => `
+  const bar = OFFLINE ? `<div class="joinbar">🌐 ${t("offline_note")}</div>` : `<div class="joinbar">🤝 ${t("party_join_title")} <input class="hint-in" id="jc" maxlength="4" placeholder="ABCD" style="width:110px">
+      <button class="btn small primary" id="jb">${t("party_join")}</button><small>${t("party_join_help")}</small></div>`;
+  body.innerHTML = `${bar}<div class="cards">${themes.map((c) => `
     <div class="card" data-id="${c.id}">${poster(c.poster || c.id)}
       ${c.clears ? `<div class="done">✓ ${t("clears_n", { n: c.clears })}</div>` : ""}
       <div class="body"><h3>${c.title}</h3><div class="genre">${c.genre || ""} · ${t("minutes", { m: c.minutes })}</div>
