@@ -1,0 +1,13 @@
+# ONCE UPON AN ESCAPE v0.1.0 - standalone with Docker / Podman
+#   docker compose up -d --build     ->  http://localhost:8080/
+services:
+  escape:
+    build: .
+    image: once-upon-an-escape:0.1.0
+    ports:
+      - "8080:8080"
+    environment:
+      ESCAPE_SESSION_PODS: "0"     # no Kubernetes: every room runs inside this one container
+    volumes:
+      - ./save:/save               # player profiles, records, achievements
+    restart: unless-stopped
