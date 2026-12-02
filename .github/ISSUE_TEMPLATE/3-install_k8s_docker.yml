@@ -1,0 +1,77 @@
+name: ☸️ Install / Kubernetes / Docker problem / 설치·쿠버네티스·Docker 문제
+description: Cluster scripts, deploy script, room Pods, Docker, the Windows app or the standalone edition / 클러스터 스크립트, 배포, 방 Pod, Docker, Windows 앱, 스탠드얼론
+title: '[install] '
+labels:
+- install
+body:
+- type: markdown
+  attributes:
+    value: |
+      Any of the six languages is fine. / 6개 언어 중 아무 언어로 써도 괜찮아요.
+
+      **Read first / 먼저 읽어 주세요**: [Issue guide / 이슈 작성 가이드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/issue-guide/ISSUE_GUIDE.md)
+
+      Check [Troubleshooting / 문제 해결](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/docs/08-Troubleshooting/README.md) first — most problems have a screenshot and a fix there.
+- type: dropdown
+  id: edition
+  attributes:
+    label: Edition / 판
+    options:
+    - Kubernetes - cluster build (cluster/01–06) / 쿠버네티스 - 클러스터 구축
+    - Kubernetes - game deploy (build-and-deploy.sh) / 쿠버네티스 - 게임 배포
+    - Kubernetes - room Pods, co-op, scaling / 쿠버네티스 - 방 Pod, 협동, 확장
+    - Kubernetes - custom themes / 쿠버네티스 - 사용자 테마
+    - Docker or Podman / Docker 또는 Podman
+    - Standalone - Python / 스탠드얼론 - Python
+    - Windows app (.exe) / Windows 앱
+    - Web edition (GitHub Pages) / 웹판
+  validations:
+    required: true
+- type: input
+  id: step
+  attributes:
+    label: Which step? / 어느 단계?
+    placeholder: cluster/04-calico, build-and-deploy.sh [3/6], docker compose up ...
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment / 환경
+    description: Host OS, hypervisor, node OS, Kubernetes and containerd versions, subnet. / 호스트 OS, 하이퍼바이저, 노드 OS, 쿠버네티스·containerd 버전, 대역.
+    placeholder: |
+      Windows 11 + VMware Workstation 17
+      Debian 13 × 3, Kubernetes v1.34.13, containerd 1.7
+      VMnet8 192.168.126.0/24
+  validations:
+    required: true
+- type: textarea
+  id: command
+  attributes:
+    label: Command you ran / 실행한 명령
+    render: bash
+  validations:
+    required: true
+- type: textarea
+  id: output
+  attributes:
+    label: Output or error (as text) / 출력이나 오류 (텍스트로)
+    description: Paste text, not only a screenshot. Remove passwords and public IPs. / 스크린샷만이 아니라 텍스트로 붙여 주세요. 비밀번호와 공인 IP는 지워 주세요.
+    render: text
+  validations:
+    required: true
+- type: textarea
+  id: kubectl
+  attributes:
+    label: Cluster state (Kubernetes only) / 클러스터 상태 (쿠버네티스만)
+    description: kubectl get nodes -o wide; kubectl -n escape-system get pods,svc -o wide; kubectl -n escape-rooms get pods -o wide
+    render: text
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before posting / 올리기 전에
+    options:
+    - label: I read Troubleshooting. / 문제 해결 문서를 읽었어요.
+      required: true
+    - label: I removed passwords, keys and personal information. / 비밀번호, 키, 개인 정보를 지웠어요.
+      required: true
