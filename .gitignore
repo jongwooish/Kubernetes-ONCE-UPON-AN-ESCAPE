@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+# game data created at run time
+.save/
+save/
+# CC0 assets are downloaded at build time (scripts/fetch_assets.py)
+web/assets/ph/
+web/assets/index.json
+# build output
+_site/
+dist/
+build/
+*.spec
