@@ -1,0 +1,77 @@
+name: 🧩 Puzzle or story problem / 퍼즐·이야기 문제
+description: A clue, lock, hint, dialogue, ending or translation seems wrong / 단서, 자물쇠, 힌트, 대사, 엔딩, 번역이 이상함
+title: '[puzzle] '
+labels:
+- puzzle
+body:
+- type: markdown
+  attributes:
+    value: |
+      Any of the six languages is fine. / 6개 언어 중 아무 언어로 써도 괜찮아요.
+
+      **Read first / 먼저 읽어 주세요**: [Issue guide / 이슈 작성 가이드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/issue-guide/ISSUE_GUIDE.md)
+
+      Put spoilers inside `<details>` so other readers are not spoiled. / 스포일러는 `<details>` 안에 접어 주세요.
+- type: dropdown
+  id: theme
+  attributes:
+    label: Theme / 테마
+    options:
+    - The Girl in the High Tower / 높은 탑의 소녀
+    - The Castle of the Rose and the Beast / 장미와 야수의 성
+    - The Witch of the Candy House / 과자집의 마녀
+    - The Queen in the Mirror / 거울 속의 왕비
+    - The Midnight Ball / 자정의 무도회
+    - Custom theme / 사용자 테마
+  validations:
+    required: true
+- type: input
+  id: area
+  attributes:
+    label: Area and object / 구역과 물건
+    placeholder: Hall of mirrors → Hidden safe / 거울의 회랑 → 숨은 금고
+  validations:
+    required: true
+- type: dropdown
+  id: kind
+  attributes:
+    label: What kind of problem? / 어떤 문제인가요?
+    options:
+    - The clue does not match the lock / 단서와 자물쇠가 안 맞음
+    - I am stuck and cannot continue / 막혀서 더 진행할 수 없음
+    - The hint is confusing / 힌트가 헷갈림
+    - Dialogue, choice or ending / 대사, 선택, 엔딩
+    - Typo or translation / 오타나 번역
+    - Too hard or too easy / 너무 어렵거나 쉬움
+    - Other / 기타
+  validations:
+    required: true
+- type: dropdown
+  id: language
+  attributes:
+    label: Game language / 게임 언어
+    options:
+    - English
+    - 한국어
+    - 日本語
+    - 简体中文
+    - Español
+    - Français
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: What happened, and what did you expect? / 무슨 일이 있었고, 무엇을 기대했나요?
+    value: |
+      <details><summary>Spoiler / 스포일러</summary>
+
+      
+
+      </details>
+  validations:
+    required: true
+- type: textarea
+  id: screenshot
+  attributes:
+    label: Screenshot (optional) / 스크린샷 (선택)
