@@ -1,0 +1,2027 @@
+{
+ "id": "candy",
+ "order": 3,
+ "poster": "candy",
+ "genre": {
+  "ko": "동화 · 호러",
+  "en": "Fairy tale · Horror",
+  "ja": "Fairy tale · Horror",
+  "zh-CN": "Fairy tale · Horror",
+  "es": "Fairy tale · Horror",
+  "fr": "Fairy tale · Horror"
+ },
+ "difficulty": 3,
+ "fear": 4,
+ "activity": 3,
+ "minutes": 45,
+ "unlock": {
+  "clears": 1
+ },
+ "ticket_price": 300,
+ "title": {
+  "ko": "과자집의 마녀",
+  "en": "The Witch of the Candy House",
+  "ja": "The Witch of the Candy House",
+  "zh-CN": "The Witch of the Candy House",
+  "es": "The Witch of the Candy House",
+  "fr": "The Witch of the Candy House"
+ },
+ "tagline": {
+  "ko": "달콤한 냄새를 믿지 마라",
+  "en": "Never trust a sweet smell",
+  "ja": "Never trust a sweet smell",
+  "zh-CN": "Never trust a sweet smell",
+  "es": "Never trust a sweet smell",
+  "fr": "Never trust a sweet smell"
+ },
+ "story": {
+  "ko": "숲에서 길을 잃은 남매가 발견한 과자로 된 집. 오빠 헨젤은 지하 우리에 갇혔고, 마녀는 화덕 옆에서 잠들어 있다. 부엌, 식료품 창고, 지하 우리, 그리고 뒤뜰의 결계까지 — 소리 내지 말고 빠져나가라.",
+  "en": "Lost in the woods, a brother and sister found a house made of sweets. Hansel is locked in a cage below, and the witch sleeps beside the oven. The kitchen, the pantry, the cage cellar, and the barrier in the back yard — get out without a sound.",
+  "ja": "Lost in the woods, a brother and sister found a house made of sweets. Hansel is locked in a cage below, and the witch sleeps beside the oven. The kitchen, the pantry, the cage cellar, and the barrier in the back yard — get out without a sound.",
+  "zh-CN": "Lost in the woods, a brother and sister found a house made of sweets. Hansel is locked in a cage below, and the witch sleeps beside the oven. The kitchen, the pantry, the cage cellar, and the barrier in the back yard — get out without a sound.",
+  "es": "Lost in the woods, a brother and sister found a house made of sweets. Hansel is locked in a cage below, and the witch sleeps beside the oven. The kitchen, the pantry, the cage cellar, and the barrier in the back yard — get out without a sound.",
+  "fr": "Lost in the woods, a brother and sister found a house made of sweets. Hansel is locked in a cage below, and the witch sleeps beside the oven. The kitchen, the pantry, the cage cellar, and the barrier in the back yard — get out without a sound."
+ },
+ "zones": [
+  {
+   "ko": "부엌",
+   "en": "Kitchen",
+   "ja": "Kitchen",
+   "zh-CN": "Kitchen",
+   "es": "Kitchen",
+   "fr": "Kitchen"
+  },
+  {
+   "ko": "식료품 창고",
+   "en": "Pantry",
+   "ja": "Pantry",
+   "zh-CN": "Pantry",
+   "es": "Pantry",
+   "fr": "Pantry"
+  },
+  {
+   "ko": "지하 우리",
+   "en": "Cage cellar",
+   "ja": "Cage cellar",
+   "zh-CN": "Cage cellar",
+   "es": "Cage cellar",
+   "fr": "Cage cellar"
+  },
+  {
+   "ko": "어두운 뒤뜰",
+   "en": "Dark back yard",
+   "ja": "Dark back yard",
+   "zh-CN": "Dark back yard",
+   "es": "Dark back yard",
+   "fr": "Dark back yard"
+  }
+ ],
+ "palette": {
+  "wall": "candy",
+  "floor": "wood",
+  "light": "#ff9a5a",
+  "ambient": "#2a1418",
+  "fog": "#0a0406",
+  "sky": "night",
+  "horror": true,
+  "hdri": "abandoned_bakery",
+  "env": 0.14
+ },
+ "rooms": [
+  {
+   "id": "kitchen",
+   "zone": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "size": [
+    8,
+    7
+   ],
+   "h": 3.6,
+   "wall": "candy",
+   "floor": "wood",
+   "pbr_wall": "damaged_plaster",
+   "pbr_floor": "brown_planks_05",
+   "doors": [],
+   "ambience": [
+    "fire",
+    "drone"
+   ]
+  },
+  {
+   "id": "pantry",
+   "zone": 1,
+   "origin": [
+    20,
+    0
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "h": 3.0,
+   "wall": "wood",
+   "floor": "wood",
+   "pbr_wall": "brown_planks_05",
+   "light": "#ffb070",
+   "light_power": 5,
+   "doors": [],
+   "ambience": [
+    "drip",
+    "drone"
+   ]
+  },
+  {
+   "id": "cage_room",
+   "zone": 2,
+   "origin": [
+    40,
+    0
+   ],
+   "size": [
+    8,
+    8
+   ],
+   "h": 3.2,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_wall": "castle_wall_slates",
+   "pbr_floor": "cobblestone_floor_01",
+   "light": "#ff6a3a",
+   "light_power": 6,
+   "doors": [],
+   "ambience": [
+    "drip",
+    "drone"
+   ]
+  },
+  {
+   "id": "yard",
+   "zone": 3,
+   "origin": [
+    60,
+    0
+   ],
+   "size": [
+    9,
+    9
+   ],
+   "h": 6.0,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_wall": "castle_brick_07",
+   "pbr_floor": "forest_ground_06",
+   "light": "#8090ff",
+   "light_power": 6,
+   "doors": [],
+   "ambience": [
+    "wind"
+   ]
+  }
+ ],
+ "spawn": {
+  "pos": [
+   2.6,
+   2.4
+  ],
+  "yaw": 0.6
+ },
+ "speakers": {
+  "GRETEL": {
+   "name": {
+    "ko": "그레텔(나)",
+    "en": "Gretel (me)",
+    "ja": "Gretel (me)",
+    "zh-CN": "Gretel (me)",
+    "es": "Gretel (me)",
+    "fr": "Gretel (me)"
+   },
+   "color": "#ffcf9a",
+   "portrait": "player"
+  },
+  "HANSEL": {
+   "name": {
+    "ko": "헨젤",
+    "en": "Hansel",
+    "ja": "Hansel",
+    "zh-CN": "Hansel",
+    "es": "Hansel",
+    "fr": "Hansel"
+   },
+   "color": "#a6d38a",
+   "portrait": "boy"
+  },
+  "WITCH": {
+   "name": {
+    "ko": "마녀",
+    "en": "The witch",
+    "ja": "The witch",
+    "zh-CN": "The witch",
+    "es": "The witch",
+    "fr": "The witch"
+   },
+   "color": "#c77dff",
+   "portrait": "witch"
+  }
+ },
+ "intro": [
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "생강빵 벽, 설탕 유리창. 달콤한 냄새 아래로 무언가 썩는 냄새가 섞여 있다.",
+    "en": "Gingerbread walls, sugar-glass windows. Beneath the sweetness, something rots.",
+    "ja": "Gingerbread walls, sugar-glass windows. Beneath the sweetness, something rots.",
+    "zh-CN": "Gingerbread walls, sugar-glass windows. Beneath the sweetness, something rots.",
+    "es": "Gingerbread walls, sugar-glass windows. Beneath the sweetness, something rots.",
+    "fr": "Gingerbread walls, sugar-glass windows. Beneath the sweetness, something rots."
+   }
+  },
+  {
+   "who": "WITCH",
+   "text": {
+    "ko": "(코 고는 소리) …흐흐… 통통하게… 살찌워서…",
+    "en": "(snoring) …heh heh… nice and plump… fatten him up…",
+    "ja": "(snoring) …heh heh… nice and plump… fatten him up…",
+    "zh-CN": "(snoring) …heh heh… nice and plump… fatten him up…",
+    "es": "(snoring) …heh heh… nice and plump… fatten him up…",
+    "fr": "(snoring) …heh heh… nice and plump… fatten him up…"
+   }
+  },
+  {
+   "who": "GRETEL",
+   "text": {
+    "ko": "헨젤을 지하에 가둬 놨어. 마녀가 깨기 전에 찾아서 나가야 해.",
+    "en": "She locked Hansel downstairs. I have to find him and get out before she wakes.",
+    "ja": "She locked Hansel downstairs. I have to find him and get out before she wakes.",
+    "zh-CN": "She locked Hansel downstairs. I have to find him and get out before she wakes.",
+    "es": "She locked Hansel downstairs. I have to find him and get out before she wakes.",
+    "fr": "She locked Hansel downstairs. I have to find him and get out before she wakes."
+   }
+  }
+ ],
+ "scenes": {
+  "pantry": {
+   "title": {
+    "ko": "식료품 창고",
+    "en": "The pantry",
+    "ja": "The pantry",
+    "zh-CN": "The pantry",
+    "es": "The pantry",
+    "fr": "The pantry"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "선반마다 이름표가 붙은 유리병. 사탕… 그리고 사탕이 아닌 것들.",
+      "en": "Labeled jars on every shelf. Candy… and things that are not candy.",
+      "ja": "Labeled jars on every shelf. Candy… and things that are not candy.",
+      "zh-CN": "Labeled jars on every shelf. Candy… and things that are not candy.",
+      "es": "Labeled jars on every shelf. Candy… and things that are not candy.",
+      "fr": "Labeled jars on every shelf. Candy… and things that are not candy."
+     }
+    },
+    {
+     "who": "GRETEL",
+     "text": {
+      "ko": "보지 말자. 앞만 보자.",
+      "en": "Don't look. Just keep going.",
+      "ja": "Don't look. Just keep going.",
+      "zh-CN": "Don't look. Just keep going.",
+      "es": "Don't look. Just keep going.",
+      "fr": "Don't look. Just keep going."
+     }
+    }
+   ]
+  },
+  "cage_room": {
+   "title": {
+    "ko": "지하 우리",
+    "en": "The cage cellar",
+    "ja": "The cage cellar",
+    "zh-CN": "The cage cellar",
+    "es": "The cage cellar",
+    "fr": "The cage cellar"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "쇠창살 너머에서 누군가 몸을 웅크린다.",
+      "en": "Someone curls up behind iron bars.",
+      "ja": "Someone curls up behind iron bars.",
+      "zh-CN": "Someone curls up behind iron bars.",
+      "es": "Someone curls up behind iron bars.",
+      "fr": "Someone curls up behind iron bars."
+     }
+    },
+    {
+     "who": "HANSEL",
+     "text": {
+      "ko": "그레텔? 정말 너야? 쉿… 마녀는 매일 내 손가락을 만져 봐. 난 뼈다귀를 대신 내밀고 있어.",
+      "en": "Gretel? Is that really you? Shh… she feels my finger every day. I hold out a bone instead.",
+      "ja": "Gretel? Is that really you? Shh… she feels my finger every day. I hold out a bone instead.",
+      "zh-CN": "Gretel? Is that really you? Shh… she feels my finger every day. I hold out a bone instead.",
+      "es": "Gretel? Is that really you? Shh… she feels my finger every day. I hold out a bone instead.",
+      "fr": "Gretel? Is that really you? Shh… she feels my finger every day. I hold out a bone instead."
+     }
+    }
+   ]
+  },
+  "yard": {
+   "title": {
+    "ko": "어두운 뒤뜰",
+    "en": "The dark back yard",
+    "ja": "The dark back yard",
+    "zh-CN": "The dark back yard",
+    "es": "The dark back yard",
+    "fr": "The dark back yard"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "뒤뜰을 둘러싼 보랏빛 결계가 숲으로 가는 길을 막고 있다.",
+      "en": "A violet barrier around the yard blocks the path into the woods.",
+      "ja": "A violet barrier around the yard blocks the path into the woods.",
+      "zh-CN": "A violet barrier around the yard blocks the path into the woods.",
+      "es": "A violet barrier around the yard blocks the path into the woods.",
+      "fr": "A violet barrier around the yard blocks the path into the woods."
+     }
+    },
+    {
+     "who": "WITCH",
+     "text": {
+      "ko": "(집 안에서) 누구냐아아…! 내 부엌에 들어온 게!",
+      "en": "(from inside) Whooo's been in my kitchen…!",
+      "ja": "(from inside) Whooo's been in my kitchen…!",
+      "zh-CN": "(from inside) Whooo's been in my kitchen…!",
+      "es": "(from inside) Whooo's been in my kitchen…!",
+      "fr": "(from inside) Whooo's been in my kitchen…!"
+     }
+    }
+   ]
+  }
+ },
+ "diaries": {
+  "d_mother": {
+   "title": {
+    "ko": "엄마의 쪽지",
+    "en": "Mother's note",
+    "ja": "Mother's note",
+    "zh-CN": "Mother's note",
+    "es": "Mother's note",
+    "fr": "Mother's note"
+   },
+   "text": {
+    "ko": "'흰 조약돌을 따라오면 언제든 집으로 돌아올 수 있단다.' — 주머니에 넣어 둔, 엄마가 써 준 쪽지.",
+    "en": "'Follow the white pebbles and you can always find your way home.' — the note Mother wrote, kept in your pocket.",
+    "ja": "'Follow the white pebbles and you can always find your way home.' — the note Mother wrote, kept in your pocket.",
+    "zh-CN": "'Follow the white pebbles and you can always find your way home.' — the note Mother wrote, kept in your pocket.",
+    "es": "'Follow the white pebbles and you can always find your way home.' — the note Mother wrote, kept in your pocket.",
+    "fr": "'Follow the white pebbles and you can always find your way home.' — the note Mother wrote, kept in your pocket."
+   }
+  },
+  "d_names": {
+   "title": {
+    "ko": "벽에 새겨진 이름들",
+    "en": "Names carved in the wall",
+    "ja": "Names carved in the wall",
+    "zh-CN": "Names carved in the wall",
+    "es": "Names carved in the wall",
+    "fr": "Names carved in the wall"
+   },
+   "text": {
+    "ko": "창고 벽에 작은 손으로 새긴 이름들. 마지막 이름 옆에는 '나는 도망칠 거야'라고 적혀 있다. 그 아이는 성공했을까.",
+    "en": "Names carved by small hands into the pantry wall. Beside the last: 'I will escape.' Did that child make it?",
+    "ja": "Names carved by small hands into the pantry wall. Beside the last: 'I will escape.' Did that child make it?",
+    "zh-CN": "Names carved by small hands into the pantry wall. Beside the last: 'I will escape.' Did that child make it?",
+    "es": "Names carved by small hands into the pantry wall. Beside the last: 'I will escape.' Did that child make it?",
+    "fr": "Names carved by small hands into the pantry wall. Beside the last: 'I will escape.' Did that child make it?"
+   }
+  },
+  "d_witch": {
+   "title": {
+    "ko": "마녀의 요리책 여백",
+    "en": "The margin of the witch's cookbook",
+    "ja": "The margin of the witch's cookbook",
+    "zh-CN": "The margin of the witch's cookbook",
+    "es": "The margin of the witch's cookbook",
+    "fr": "The margin of the witch's cookbook"
+   },
+   "text": {
+    "ko": "'소금은 나의 결계를 끊는다. 그러니 이 집에는 단 한 톨의 소금도 두지 말 것.' — 그런데 창고에 소금 상자가 있다.",
+    "en": "'Salt breaks my barrier, so keep not one grain in this house.' — yet there's a salt box in the pantry.",
+    "ja": "'Salt breaks my barrier, so keep not one grain in this house.' — yet there's a salt box in the pantry.",
+    "zh-CN": "'Salt breaks my barrier, so keep not one grain in this house.' — yet there's a salt box in the pantry.",
+    "es": "'Salt breaks my barrier, so keep not one grain in this house.' — yet there's a salt box in the pantry.",
+    "fr": "'Salt breaks my barrier, so keep not one grain in this house.' — yet there's a salt box in the pantry."
+   }
+  },
+  "d_ida": {
+   "title": {
+    "ko": "이다의 쪽지",
+    "en": "Ida's note",
+    "ja": "Ida's note",
+    "zh-CN": "Ida's note",
+    "es": "Ida's note",
+    "fr": "Ida's note"
+   },
+   "text": {
+    "ko": "'나는 빠져나갔어. 너도 할 수 있어. 소금, 조약돌, 그리고 절대 사탕을 먹지 말 것. — 이다'",
+    "en": "'I got out. You can too. Salt, pebbles, and never eat the candy. — Ida'",
+    "ja": "'I got out. You can too. Salt, pebbles, and never eat the candy. — Ida'",
+    "zh-CN": "'I got out. You can too. Salt, pebbles, and never eat the candy. — Ida'",
+    "es": "'I got out. You can too. Salt, pebbles, and never eat the candy. — Ida'",
+    "fr": "'I got out. You can too. Salt, pebbles, and never eat the candy. — Ida'"
+   }
+  }
+ },
+ "endings": [
+  {
+   "id": "sweet_tooth",
+   "kind": "bad",
+   "needs": [
+    "ate_candy"
+   ],
+   "title": {
+    "ko": "달콤한 저주",
+    "en": "A sweet curse",
+    "ja": "A sweet curse",
+    "zh-CN": "A sweet curse",
+    "es": "A sweet curse",
+    "fr": "A sweet curse"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "숲길로 뛰어들었지만, 입안의 단맛이 사라지지 않는다.",
+      "en": "You run into the woods, but the sweetness won't leave your mouth.",
+      "ja": "You run into the woods, but the sweetness won't leave your mouth.",
+      "zh-CN": "You run into the woods, but the sweetness won't leave your mouth.",
+      "es": "You run into the woods, but the sweetness won't leave your mouth.",
+      "fr": "You run into the woods, but the sweetness won't leave your mouth."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "며칠 뒤, 길 잃은 아이들은 숲에서 작은 과자집 하나를 발견했다. 문 앞에는 당신이 서 있었다.",
+      "en": "Days later, lost children found a little candy house in the forest. You were standing at its door.",
+      "ja": "Days later, lost children found a little candy house in the forest. You were standing at its door.",
+      "zh-CN": "Days later, lost children found a little candy house in the forest. You were standing at its door.",
+      "es": "Days later, lost children found a little candy house in the forest. You were standing at its door.",
+      "fr": "Days later, lost children found a little candy house in the forest. You were standing at its door."
+     }
+    }
+   ]
+  },
+  {
+   "id": "together",
+   "kind": "true",
+   "needs": [
+    "freed_hansel",
+    "d_mother",
+    "d_names",
+    "d_witch"
+   ],
+   "title": {
+    "ko": "함께 집으로",
+    "en": "Home together",
+    "ja": "Home together",
+    "zh-CN": "Home together",
+    "es": "Home together",
+    "fr": "Home together"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "소금이 결계를 끊자 달빛 아래 흰 조약돌이 길을 따라 빛났다.",
+      "en": "As the salt breaks the barrier, white pebbles shine along the path in the moonlight.",
+      "ja": "As the salt breaks the barrier, white pebbles shine along the path in the moonlight.",
+      "zh-CN": "As the salt breaks the barrier, white pebbles shine along the path in the moonlight.",
+      "es": "As the salt breaks the barrier, white pebbles shine along the path in the moonlight.",
+      "fr": "As the salt breaks the barrier, white pebbles shine along the path in the moonlight."
+     }
+    },
+    {
+     "who": "HANSEL",
+     "text": {
+      "ko": "엄마가 말한 대로야. 조약돌을 따라가면 집이야!",
+      "en": "Just like Mother said. Follow the pebbles and we're home!",
+      "ja": "Just like Mother said. Follow the pebbles and we're home!",
+      "zh-CN": "Just like Mother said. Follow the pebbles and we're home!",
+      "es": "Just like Mother said. Follow the pebbles and we're home!",
+      "fr": "Just like Mother said. Follow the pebbles and we're home!"
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "남매는 손을 꼭 잡고 달렸다. 벽에 이름을 남긴 아이들의 몫까지.",
+      "en": "The siblings ran hand in hand — for all the children who left their names on the wall.",
+      "ja": "The siblings ran hand in hand — for all the children who left their names on the wall.",
+      "zh-CN": "The siblings ran hand in hand — for all the children who left their names on the wall.",
+      "es": "The siblings ran hand in hand — for all the children who left their names on the wall.",
+      "fr": "The siblings ran hand in hand — for all the children who left their names on the wall."
+     }
+    }
+   ]
+  },
+  {
+   "id": "alone",
+   "kind": "normal",
+   "title": {
+    "ko": "홀로 숲으로",
+    "en": "Alone into the woods",
+    "ja": "Alone into the woods",
+    "zh-CN": "Alone into the woods",
+    "es": "Alone into the woods",
+    "fr": "Alone into the woods"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "결계가 갈라지고 숲길이 열렸다.",
+      "en": "The barrier splits and the forest path opens.",
+      "ja": "The barrier splits and the forest path opens.",
+      "zh-CN": "The barrier splits and the forest path opens.",
+      "es": "The barrier splits and the forest path opens.",
+      "fr": "The barrier splits and the forest path opens."
+     }
+    },
+    {
+     "who": "GRETEL",
+     "text": {
+      "ko": "기다려, 헨젤. 꼭 사람들을 데리고 돌아올게.",
+      "en": "Wait for me, Hansel. I'll come back with help, I promise.",
+      "ja": "Wait for me, Hansel. I'll come back with help, I promise.",
+      "zh-CN": "Wait for me, Hansel. I'll come back with help, I promise.",
+      "es": "Wait for me, Hansel. I'll come back with help, I promise.",
+      "fr": "Wait for me, Hansel. I'll come back with help, I promise."
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "bone_key": {
+   "icon": "🦴",
+   "name": {
+    "ko": "뼈 열쇠",
+    "en": "Bone key",
+    "ja": "Bone key",
+    "zh-CN": "Bone key",
+    "es": "Bone key",
+    "fr": "Bone key"
+   },
+   "desc": {
+    "ko": "뼈를 깎아 만든 열쇠. 섬뜩하다.",
+    "en": "A key carved from bone. Unsettling.",
+    "ja": "A key carved from bone. Unsettling.",
+    "zh-CN": "A key carved from bone. Unsettling.",
+    "es": "A key carved from bone. Unsettling.",
+    "fr": "A key carved from bone. Unsettling."
+   }
+  },
+  "salt": {
+   "icon": "🧂",
+   "name": {
+    "ko": "소금 상자",
+    "en": "Salt box",
+    "ja": "Salt box",
+    "zh-CN": "Salt box",
+    "es": "Salt box",
+    "fr": "Salt box"
+   },
+   "desc": {
+    "ko": "마녀가 숨겨 둔 소금.",
+    "en": "Salt the witch kept hidden.",
+    "ja": "Salt the witch kept hidden.",
+    "zh-CN": "Salt the witch kept hidden.",
+    "es": "Salt the witch kept hidden.",
+    "fr": "Salt the witch kept hidden."
+   }
+  },
+  "chicken_bone": {
+   "icon": "🍗",
+   "name": {
+    "ko": "닭 뼈",
+    "en": "Chicken bone",
+    "ja": "Chicken bone",
+    "zh-CN": "Chicken bone",
+    "es": "Chicken bone",
+    "fr": "Chicken bone"
+   },
+   "desc": {
+    "ko": "헨젤이 마녀를 속이던 뼈다귀.",
+    "en": "The bone Hansel used to fool the witch.",
+    "ja": "The bone Hansel used to fool the witch.",
+    "zh-CN": "The bone Hansel used to fool the witch.",
+    "es": "The bone Hansel used to fool the witch.",
+    "fr": "The bone Hansel used to fool the witch."
+   }
+  }
+ },
+ "combos": [],
+ "decor": [
+  {
+   "model": "wooden_barrels_01",
+   "pos": [
+    -3.2,
+    0,
+    2.6
+   ],
+   "fit": 1.0,
+   "radius": 0.7
+  },
+  {
+   "model": "pot_enamel_01",
+   "pos": [
+    1.6,
+    0.8,
+    -1.0
+   ],
+   "fit": 0.25
+  },
+  {
+   "model": "wooden_bowl_01",
+   "pos": [
+    1.1,
+    0.8,
+    -0.8
+   ],
+   "fit": 0.1
+  },
+  {
+   "model": "food_apple_01",
+   "pos": [
+    1.3,
+    0.85,
+    -1.3
+   ],
+   "fit": 0.09
+  },
+  {
+   "model": "carved_wooden_plate",
+   "pos": [
+    2.0,
+    0.8,
+    -0.6
+   ],
+   "fit": 0.04
+  },
+  {
+   "model": "wooden_bucket_01",
+   "pos": [
+    3.4,
+    0,
+    -2.9
+   ],
+   "fit": 0.4,
+   "radius": 0.3
+  },
+  {
+   "model": "wicker_basket_02",
+   "pos": [
+    17.8,
+    0,
+    2.5
+   ],
+   "fit": 0.4,
+   "radius": 0.3
+  },
+  {
+   "model": "wooden_crate_01",
+   "pos": [
+    22.3,
+    0,
+    2.4
+   ],
+   "fit": 0.6,
+   "radius": 0.45
+  },
+  {
+   "model": "wine_bottles_01",
+   "pos": [
+    22.3,
+    0.6,
+    2.4
+   ],
+   "fit": 0.3
+  },
+  {
+   "model": "bull_head",
+   "pos": [
+    40,
+    1.9,
+    -3.9
+   ],
+   "fit": 0.6
+  },
+  {
+   "model": "wooden_crate_02",
+   "pos": [
+    43.3,
+    0,
+    -3.2
+   ],
+   "fit": 0.55,
+   "radius": 0.45
+  },
+  {
+   "model": "rock_moss_set_01",
+   "pos": [
+    62.5,
+    0,
+    3.3
+   ],
+   "fit": 0.6,
+   "radius": 0.8
+  },
+  {
+   "model": "shrub_01",
+   "pos": [
+    57.0,
+    0,
+    -3.3
+   ],
+   "fit": 1.3,
+   "radius": 0.7
+  }
+ ],
+ "objects": [
+  {
+   "id": "witch_sleep",
+   "kind": "witch_sleeping",
+   "room": "kitchen",
+   "pos": [
+    -2.6,
+    0,
+    -2.2
+   ],
+   "rot": 40,
+   "name": {
+    "ko": "잠든 마녀",
+    "en": "The sleeping witch",
+    "ja": "The sleeping witch",
+    "zh-CN": "The sleeping witch",
+    "es": "The sleeping witch",
+    "fr": "The sleeping witch"
+   },
+   "inspect": {
+    "text": {
+     "ko": "흔들의자에서 마녀가 코를 곤다. 목에 건 열쇠는… 없다. 깨우지 않게 조심하자.",
+     "en": "The witch snores in her rocking chair. No key around her neck. Don't wake her.",
+     "ja": "The witch snores in her rocking chair. No key around her neck. Don't wake her.",
+     "zh-CN": "The witch snores in her rocking chair. No key around her neck. Don't wake her.",
+     "es": "The witch snores in her rocking chair. No key around her neck. Don't wake her.",
+     "fr": "The witch snores in her rocking chair. No key around her neck. Don't wake her."
+    }
+   }
+  },
+  {
+   "id": "candy_wall",
+   "kind": "wall_text",
+   "room": "kitchen",
+   "pos": [
+    3.95,
+    1.4,
+    0.6
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "과자 벽",
+    "en": "Candy wall",
+    "ja": "Candy wall",
+    "zh-CN": "Candy wall",
+    "es": "Candy wall",
+    "fr": "Candy wall"
+   },
+   "text": "🍬",
+   "inspect": {
+    "text": {
+     "ko": "벽에 박힌 사탕이 반짝인다. 너무 맛있어 보인다…",
+     "en": "Candies glitter in the wall. They look delicious…",
+     "ja": "Candies glitter in the wall. They look delicious…",
+     "zh-CN": "Candies glitter in the wall. They look delicious…",
+     "es": "Candies glitter in the wall. They look delicious…",
+     "fr": "Candies glitter in the wall. They look delicious…"
+    }
+   },
+   "talk": [
+    {
+     "id": "c1",
+     "who": "NARR",
+     "lines": [
+      {
+       "who": "NARR",
+       "text": {
+        "ko": "배가 고프다. 사탕 하나쯤은 괜찮지 않을까?",
+        "en": "You're starving. Surely one candy wouldn't hurt?",
+        "ja": "You're starving. Surely one candy wouldn't hurt?",
+        "zh-CN": "You're starving. Surely one candy wouldn't hurt?",
+        "es": "You're starving. Surely one candy wouldn't hurt?",
+        "fr": "You're starving. Surely one candy wouldn't hurt?"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "eat",
+       "label": {
+        "ko": "한 입 베어 문다",
+        "en": "Take a bite",
+        "ja": "Take a bite",
+        "zh-CN": "Take a bite",
+        "es": "Take a bite",
+        "fr": "Take a bite"
+       },
+       "effects": [
+        {
+         "flag": "ate_candy"
+        }
+       ],
+       "reply": [
+        {
+         "who": "NARR",
+         "text": {
+          "ko": "혀끝이 저릴 만큼 달다. 어딘가에서 마녀가 웃은 것 같다.",
+          "en": "Sweet enough to sting. Somewhere, the witch seems to laugh.",
+          "ja": "Sweet enough to sting. Somewhere, the witch seems to laugh.",
+          "zh-CN": "Sweet enough to sting. Somewhere, the witch seems to laugh.",
+          "es": "Sweet enough to sting. Somewhere, the witch seems to laugh.",
+          "fr": "Sweet enough to sting. Somewhere, the witch seems to laugh."
+         }
+        }
+       ]
+      },
+      {
+       "id": "no",
+       "label": {
+        "ko": "참는다",
+        "en": "Resist",
+        "ja": "Resist",
+        "zh-CN": "Resist",
+        "es": "Resist",
+        "fr": "Resist"
+       },
+       "reply": [
+        {
+         "who": "GRETEL",
+         "text": {
+          "ko": "안 돼. 이건 미끼야.",
+          "en": "No. It's bait.",
+          "ja": "No. It's bait.",
+          "zh-CN": "No. It's bait.",
+          "es": "No. It's bait.",
+          "fr": "No. It's bait."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cookbook",
+   "kind": "book",
+   "room": "kitchen",
+   "pos": [
+    1.6,
+    0.82,
+    1.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "마녀의 요리책",
+    "en": "The witch's cookbook",
+    "ja": "The witch's cookbook",
+    "zh-CN": "The witch's cookbook",
+    "es": "The witch's cookbook",
+    "fr": "The witch's cookbook"
+   },
+   "diary": "d_witch",
+   "inspect": {
+    "hint_code": "C1",
+    "text": {
+     "ko": "'생강빵 굽는 법: 설탕 3숟갈, 달걀 6개, 자비는 0. 그 숫자대로 화덕을 맞출 것.'",
+     "en": "'Gingerbread: 3 spoons sugar, 6 eggs, 0 mercy. Set the oven to those numbers.'",
+     "ja": "'Gingerbread: 3 spoons sugar, 6 eggs, 0 mercy. Set the oven to those numbers.'",
+     "zh-CN": "'Gingerbread: 3 spoons sugar, 6 eggs, 0 mercy. Set the oven to those numbers.'",
+     "es": "'Gingerbread: 3 spoons sugar, 6 eggs, 0 mercy. Set the oven to those numbers.'",
+     "fr": "'Gingerbread: 3 spoons sugar, 6 eggs, 0 mercy. Set the oven to those numbers.'"
+    }
+   }
+  },
+  {
+   "id": "kitchen_table",
+   "kind": "table",
+   "room": "kitchen",
+   "pos": [
+    1.6,
+    0,
+    1.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "부엌 탁자",
+    "en": "Kitchen table",
+    "ja": "Kitchen table",
+    "zh-CN": "Kitchen table",
+    "es": "Kitchen table",
+    "fr": "Kitchen table"
+   },
+   "model": "WoodenTable_03",
+   "fit": [
+    1.6,
+    0.8,
+    0.9
+   ]
+  },
+  {
+   "id": "work_table",
+   "kind": "table",
+   "room": "kitchen",
+   "pos": [
+    1.6,
+    0,
+    -1.0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "조리대",
+    "en": "Counter",
+    "ja": "Counter",
+    "zh-CN": "Counter",
+    "es": "Counter",
+    "fr": "Counter"
+   },
+   "model": "WoodenTable_01",
+   "fit": [
+    1.6,
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "oven",
+   "kind": "oven",
+   "room": "kitchen",
+   "pos": [
+    0,
+    0,
+    -3.1
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "거대한 화덕",
+    "en": "The great oven",
+    "ja": "The great oven",
+    "zh-CN": "The great oven",
+    "es": "The great oven",
+    "fr": "The great oven"
+   },
+   "inspect": {
+    "hint_code": "C1",
+    "text": {
+     "ko": "어린아이가 들어갈 만큼 큰 화덕. 온도 다이얼은 세 자리.",
+     "en": "An oven big enough for a child. The heat dial has three digits.",
+     "ja": "An oven big enough for a child. The heat dial has three digits.",
+     "zh-CN": "An oven big enough for a child. The heat dial has three digits.",
+     "es": "An oven big enough for a child. The heat dial has three digits.",
+     "fr": "An oven big enough for a child. The heat dial has three digits."
+    },
+    "open_text": {
+     "ko": "화덕 안은 텅 비어 있다.",
+     "en": "The oven is empty.",
+     "ja": "The oven is empty.",
+     "zh-CN": "The oven is empty.",
+     "es": "The oven is empty.",
+     "fr": "The oven is empty."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "360",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "creak",
+       "lights": "flicker",
+       "shake": 0.5
+      }
+     },
+     {
+      "give": "bone_key"
+     },
+     {
+      "msg": {
+       "ko": "재 속에서 뼈로 만든 열쇠를 꺼냈다.",
+       "en": "You pull a bone key from the ashes.",
+       "ja": "You pull a bone key from the ashes.",
+       "zh-CN": "You pull a bone key from the ashes.",
+       "es": "You pull a bone key from the ashes.",
+       "fr": "You pull a bone key from the ashes."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "crumbs",
+   "kind": "crumbs",
+   "room": "kitchen",
+   "pos": [
+    -1.0,
+    0.01,
+    1.4
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "빵 부스러기",
+    "en": "Breadcrumbs",
+    "ja": "Breadcrumbs",
+    "zh-CN": "Breadcrumbs",
+    "es": "Breadcrumbs",
+    "fr": "Breadcrumbs"
+   },
+   "inspect": {
+    "hint_code": "C2",
+    "text": {
+     "ko": "헨젤이 남긴 빵 부스러기가 화살표 모양으로 놓여 있다: ← ← ↑ →",
+     "en": "Hansel's breadcrumbs form arrows: ← ← ↑ →",
+     "ja": "Hansel's breadcrumbs form arrows: ← ← ↑ →",
+     "zh-CN": "Hansel's breadcrumbs form arrows: ← ← ↑ →",
+     "es": "Hansel's breadcrumbs form arrows: ← ← ↑ →",
+     "fr": "Hansel's breadcrumbs form arrows: ← ← ↑ →"
+    }
+   }
+  },
+  {
+   "id": "pantry_door",
+   "kind": "door",
+   "room": "kitchen",
+   "pos": [
+    -3.95,
+    0,
+    0.4
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "창고 문",
+    "en": "Pantry door",
+    "ja": "Pantry door",
+    "zh-CN": "Pantry door",
+    "es": "Pantry door",
+    "fr": "Pantry door"
+   },
+   "inspect": {
+    "hint_code": "C2",
+    "text": {
+     "ko": "방향 자물쇠가 달린 문.",
+     "en": "A door with a direction lock.",
+     "ja": "A door with a direction lock.",
+     "zh-CN": "A door with a direction lock.",
+     "es": "A door with a direction lock.",
+     "fr": "A door with a direction lock."
+    }
+   },
+   "lock": {
+    "type": "direction",
+    "length": 4,
+    "answer": "LLUR",
+    "on_open": [
+     {
+      "scene": "pantry"
+     },
+     {
+      "goto": {
+       "pos": [
+        22.2,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     22.2,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_kitchen",
+   "kind": "door",
+   "room": "pantry",
+   "pos": [
+    22.95,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "부엌으로",
+    "en": "Back to the kitchen",
+    "ja": "Back to the kitchen",
+    "zh-CN": "Back to the kitchen",
+    "es": "Back to the kitchen",
+    "fr": "Back to the kitchen"
+   },
+   "goto": {
+    "pos": [
+     -3.0,
+     0.4
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "names",
+   "kind": "wall_text",
+   "room": "pantry",
+   "pos": [
+    20,
+    1.3,
+    -2.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "새겨진 이름들",
+    "en": "Carved names",
+    "ja": "Carved names",
+    "zh-CN": "Carved names",
+    "es": "Carved names",
+    "fr": "Carved names"
+   },
+   "text": "Ida · Max · Lotte · ...",
+   "diary": "d_names",
+   "inspect": {
+    "text": {
+     "ko": "작은 손으로 새긴 이름들이 빼곡하다.",
+     "en": "Names crowded together, carved by small hands.",
+     "ja": "Names crowded together, carved by small hands.",
+     "zh-CN": "Names crowded together, carved by small hands.",
+     "es": "Names crowded together, carved by small hands.",
+     "fr": "Names crowded together, carved by small hands."
+    }
+   }
+  },
+  {
+   "id": "jars",
+   "kind": "jar_shelf",
+   "room": "pantry",
+   "pos": [
+    17.4,
+    0,
+    -1.0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "유리병 선반",
+    "en": "Jar shelf",
+    "ja": "Jar shelf",
+    "zh-CN": "Jar shelf",
+    "es": "Jar shelf",
+    "fr": "Jar shelf"
+   },
+   "inspect": {
+    "hint_code": "C3",
+    "text": {
+     "ko": "네 병에만 빛나는 글자가 붙어 있다. 위에서부터: S · A · L · T",
+     "en": "Only four jars have glowing letters. From the top: S · A · L · T",
+     "ja": "Only four jars have glowing letters. From the top: S · A · L · T",
+     "zh-CN": "Only four jars have glowing letters. From the top: S · A · L · T",
+     "es": "Only four jars have glowing letters. From the top: S · A · L · T",
+     "fr": "Only four jars have glowing letters. From the top: S · A · L · T"
+    }
+   }
+  },
+  {
+   "id": "cabinet",
+   "kind": "cabinet",
+   "room": "pantry",
+   "pos": [
+    20.0,
+    0,
+    2.6
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "자물쇠 찬장",
+    "en": "Locked cupboard",
+    "ja": "Locked cupboard",
+    "zh-CN": "Locked cupboard",
+    "es": "Locked cupboard",
+    "fr": "Locked cupboard"
+   },
+   "inspect": {
+    "hint_code": "C3",
+    "text": {
+     "ko": "네 글자 알파벳 자물쇠.",
+     "en": "A 4-letter alphabet lock.",
+     "ja": "A 4-letter alphabet lock.",
+     "zh-CN": "A 4-letter alphabet lock.",
+     "es": "A 4-letter alphabet lock.",
+     "fr": "A 4-letter alphabet lock."
+    },
+    "open_text": {
+     "ko": "빈 찬장.",
+     "en": "An empty cupboard.",
+     "ja": "An empty cupboard.",
+     "zh-CN": "An empty cupboard.",
+     "es": "An empty cupboard.",
+     "fr": "An empty cupboard."
+    }
+   },
+   "lock": {
+    "type": "letters",
+    "length": 4,
+    "answer": "SALT",
+    "on_open": [
+     {
+      "give": "salt"
+     },
+     {
+      "msg": {
+       "ko": "찬장 깊숙이 숨겨 둔 소금 상자를 찾았다.",
+       "en": "Deep in the cupboard, you find a hidden box of salt.",
+       "ja": "Deep in the cupboard, you find a hidden box of salt.",
+       "zh-CN": "Deep in the cupboard, you find a hidden box of salt.",
+       "es": "Deep in the cupboard, you find a hidden box of salt.",
+       "fr": "Deep in the cupboard, you find a hidden box of salt."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cellar_hatch",
+   "kind": "door",
+   "room": "pantry",
+   "pos": [
+    20,
+    0,
+    -2.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "지하로 가는 문",
+    "en": "Door to the cellar",
+    "ja": "Door to the cellar",
+    "zh-CN": "Door to the cellar",
+    "es": "Door to the cellar",
+    "fr": "Door to the cellar"
+   },
+   "inspect": {
+    "text": {
+     "ko": "뼈 모양의 열쇠 구멍.",
+     "en": "A keyhole shaped like a bone.",
+     "ja": "A keyhole shaped like a bone.",
+     "zh-CN": "A keyhole shaped like a bone.",
+     "es": "A keyhole shaped like a bone.",
+     "fr": "A keyhole shaped like a bone."
+    }
+   },
+   "use": {
+    "item": "bone_key",
+    "on_use": [
+     {
+      "fx": {
+       "sound": "creak"
+      }
+     },
+     {
+      "scene": "cage_room"
+     },
+     {
+      "goto": {
+       "pos": [
+        40,
+        3.0
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     40,
+     3.0
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_pantry",
+   "kind": "door",
+   "room": "cage_room",
+   "pos": [
+    40,
+    0,
+    3.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "창고로",
+    "en": "Back to the pantry",
+    "ja": "Back to the pantry",
+    "zh-CN": "Back to the pantry",
+    "es": "Back to the pantry",
+    "fr": "Back to the pantry"
+   },
+   "goto": {
+    "pos": [
+     20,
+     -2.2
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "hansel",
+   "kind": "cage",
+   "room": "cage_room",
+   "pos": [
+    42.2,
+    0,
+    -2.0
+   ],
+   "rot": -20,
+   "name": {
+    "ko": "헨젤의 우리",
+    "en": "Hansel's cage",
+    "ja": "Hansel's cage",
+    "zh-CN": "Hansel's cage",
+    "es": "Hansel's cage",
+    "fr": "Hansel's cage"
+   },
+   "inspect": {
+    "hint_code": "C4",
+    "text": {
+     "ko": "쇠창살 우리. 네 자리 숫자 자물쇠.",
+     "en": "An iron cage with a 4-digit lock.",
+     "ja": "An iron cage with a 4-digit lock.",
+     "zh-CN": "An iron cage with a 4-digit lock.",
+     "es": "An iron cage with a 4-digit lock.",
+     "fr": "An iron cage with a 4-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 우리.",
+     "en": "An empty cage.",
+     "ja": "An empty cage.",
+     "zh-CN": "An empty cage.",
+     "es": "An empty cage.",
+     "fr": "An empty cage."
+    }
+   },
+   "talk": [
+    {
+     "id": "h1",
+     "who": "HANSEL",
+     "lines": [
+      {
+       "who": "HANSEL",
+       "text": {
+        "ko": "자물쇠 번호는 마녀가 벽에 그어 놓은 날짜 표시야. 내가 갇힌 날부터 세고 있어.",
+        "en": "The lock code is the tally the witch scratches on the wall. She's counting days since I was caged.",
+        "ja": "The lock code is the tally the witch scratches on the wall. She's counting days since I was caged.",
+        "zh-CN": "The lock code is the tally the witch scratches on the wall. She's counting days since I was caged.",
+        "es": "The lock code is the tally the witch scratches on the wall. She's counting days since I was caged.",
+        "fr": "The lock code is the tally the witch scratches on the wall. She's counting days since I was caged."
+       }
+      },
+      {
+       "who": "HANSEL",
+       "text": {
+        "ko": "나를 두고 가도 괜찮아. 넌 꼭 살아서 나가.",
+        "en": "It's okay if you leave me. Just get out alive.",
+        "ja": "It's okay if you leave me. Just get out alive.",
+        "zh-CN": "It's okay if you leave me. Just get out alive.",
+        "es": "It's okay if you leave me. Just get out alive.",
+        "fr": "It's okay if you leave me. Just get out alive."
+       }
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "who": "HANSEL",
+     "needs": [
+      "freed_hansel"
+     ],
+     "lines": [
+      {
+       "who": "HANSEL",
+       "text": {
+        "ko": "뒤뜰의 결계는 소금으로 끊을 수 있어. 마녀가 잠꼬대로 말했어.",
+        "en": "Salt can break the barrier in the yard. The witch said so in her sleep.",
+        "ja": "Salt can break the barrier in the yard. The witch said so in her sleep.",
+        "zh-CN": "Salt can break the barrier in the yard. The witch said so in her sleep.",
+        "es": "Salt can break the barrier in the yard. The witch said so in her sleep.",
+        "fr": "Salt can break the barrier in the yard. The witch said so in her sleep."
+       }
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "who": "HANSEL",
+     "needs": [
+      "ate_candy"
+     ],
+     "lines": [
+      {
+       "who": "HANSEL",
+       "text": {
+        "ko": "그레텔, 입에서 사탕 냄새가 나! 마녀의 사탕을 먹으면 마녀처럼 변한대!",
+        "en": "Gretel, you smell of candy! They say eating her sweets turns you into a witch!",
+        "ja": "Gretel, you smell of candy! They say eating her sweets turns you into a witch!",
+        "zh-CN": "Gretel, you smell of candy! They say eating her sweets turns you into a witch!",
+        "es": "Gretel, you smell of candy! They say eating her sweets turns you into a witch!",
+        "fr": "Gretel, you smell of candy! They say eating her sweets turns you into a witch!"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "redeem",
+       "label": {
+        "ko": "헨젤의 말대로 침을 뱉고 입을 헹군다",
+        "en": "Spit it out and rinse your mouth like Hansel says",
+        "ja": "Spit it out and rinse your mouth like Hansel says",
+        "zh-CN": "Spit it out and rinse your mouth like Hansel says",
+        "es": "Spit it out and rinse your mouth like Hansel says",
+        "fr": "Spit it out and rinse your mouth like Hansel says"
+       },
+       "effects": [
+        {
+         "unflag": "ate_candy"
+        }
+       ],
+       "reply": [
+        {
+         "who": "HANSEL",
+         "text": {
+          "ko": "됐어. 이제 괜찮을 거야.",
+          "en": "There. You'll be fine now.",
+          "ja": "There. You'll be fine now.",
+          "zh-CN": "There. You'll be fine now.",
+          "es": "There. You'll be fine now.",
+          "fr": "There. You'll be fine now."
+         }
+        }
+       ]
+      },
+      {
+       "id": "not_now",
+       "label": {
+        "ko": "아직은…",
+        "en": "Not yet…",
+        "ja": "Not yet…",
+        "zh-CN": "Not yet…",
+        "es": "Not yet…",
+        "fr": "Not yet…"
+       }
+      }
+     ]
+    }
+   ],
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "1206",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "whisper",
+       "lights": "dim"
+      }
+     },
+     {
+      "flag": "freed_hansel"
+     },
+     {
+      "give": "chicken_bone"
+     },
+     {
+      "msg": {
+       "ko": "우리가 열렸다! 헨젤이 닭 뼈를 건네며 웃는다.",
+       "en": "The cage opens! Hansel grins and hands you the chicken bone.",
+       "ja": "The cage opens! Hansel grins and hands you the chicken bone.",
+       "zh-CN": "The cage opens! Hansel grins and hands you the chicken bone.",
+       "es": "The cage opens! Hansel grins and hands you the chicken bone.",
+       "fr": "The cage opens! Hansel grins and hands you the chicken bone."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tally",
+   "kind": "wall_text",
+   "room": "cage_room",
+   "pos": [
+    37.0,
+    1.5,
+    -3.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "날짜 표시",
+    "en": "Tally marks",
+    "ja": "Tally marks",
+    "zh-CN": "Tally marks",
+    "es": "Tally marks",
+    "fr": "Tally marks"
+   },
+   "text": "12 / 06",
+   "inspect": {
+    "hint_code": "C4",
+    "text": {
+     "ko": "빗금 묶음 옆에 마녀의 글씨: '12월 06일 — 이날 잡아먹는다.'",
+     "en": "Beside the tally, in the witch's hand: '12/06 — feast day.'",
+     "ja": "Beside the tally, in the witch's hand: '12/06 — feast day.'",
+     "zh-CN": "Beside the tally, in the witch's hand: '12/06 — feast day.'",
+     "es": "Beside the tally, in the witch's hand: '12/06 — feast day.'",
+     "fr": "Beside the tally, in the witch's hand: '12/06 — feast day.'"
+    }
+   }
+  },
+  {
+   "id": "mother_note",
+   "kind": "note",
+   "room": "cage_room",
+   "pos": [
+    43.4,
+    0.02,
+    1.8
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "떨어진 쪽지",
+    "en": "A dropped note",
+    "ja": "A dropped note",
+    "zh-CN": "A dropped note",
+    "es": "A dropped note",
+    "fr": "A dropped note"
+   },
+   "diary": "d_mother",
+   "inspect": {
+    "text": {
+     "ko": "헨젤 주머니에서 떨어진 엄마의 쪽지.",
+     "en": "Mother's note, fallen from Hansel's pocket.",
+     "ja": "Mother's note, fallen from Hansel's pocket.",
+     "zh-CN": "Mother's note, fallen from Hansel's pocket.",
+     "es": "Mother's note, fallen from Hansel's pocket.",
+     "fr": "Mother's note, fallen from Hansel's pocket."
+    }
+   }
+  },
+  {
+   "id": "yard_door",
+   "kind": "door",
+   "room": "cage_room",
+   "pos": [
+    44.0,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "뒤뜰로 가는 문",
+    "en": "Door to the yard",
+    "ja": "Door to the yard",
+    "zh-CN": "Door to the yard",
+    "es": "Door to the yard",
+    "fr": "Door to the yard"
+   },
+   "inspect": {
+    "text": {
+     "ko": "빗장만 걸린 낡은 나무 문. 빗장을 들어 올린다.",
+     "en": "An old wooden door held only by a bar. You lift the bar.",
+     "ja": "An old wooden door held only by a bar. You lift the bar.",
+     "zh-CN": "An old wooden door held only by a bar. You lift the bar.",
+     "es": "An old wooden door held only by a bar. You lift the bar.",
+     "fr": "An old wooden door held only by a bar. You lift the bar."
+    },
+    "on_inspect": [
+     {
+      "open": "yard_door"
+     },
+     {
+      "scene": "yard"
+     },
+     {
+      "goto": {
+       "pos": [
+        63.5,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     63.5,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_cage",
+   "kind": "door",
+   "room": "yard",
+   "pos": [
+    64.45,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "지하로",
+    "en": "Back to the cellar",
+    "ja": "Back to the cellar",
+    "zh-CN": "Back to the cellar",
+    "es": "Back to the cellar",
+    "fr": "Back to the cellar"
+   },
+   "goto": {
+    "pos": [
+     43.2,
+     0
+    ],
+    "yaw": -90
+   }
+  },
+  {
+   "id": "rune",
+   "kind": "rune",
+   "room": "yard",
+   "pos": [
+    58.0,
+    0.02,
+    0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "결계의 룬",
+    "en": "Barrier rune",
+    "ja": "Barrier rune",
+    "zh-CN": "Barrier rune",
+    "es": "Barrier rune",
+    "fr": "Barrier rune"
+   },
+   "inspect": {
+    "hint_code": "C5",
+    "text": {
+     "ko": "땅에 새겨진 보랏빛 룬이 결계를 만들고 있다.",
+     "en": "A violet rune carved into the ground powers the barrier.",
+     "ja": "A violet rune carved into the ground powers the barrier.",
+     "zh-CN": "A violet rune carved into the ground powers the barrier.",
+     "es": "A violet rune carved into the ground powers the barrier.",
+     "fr": "A violet rune carved into the ground powers the barrier."
+    }
+   },
+   "use": {
+    "item": "salt",
+    "on_use": [
+     {
+      "escape": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "candy_box",
+   "kind": "puzzle_box",
+   "room": "pantry",
+   "pos": [
+    21.6,
+    0,
+    -1.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "설탕 결정 상자",
+    "en": "Sugar-crystal box",
+    "ja": "Sugar-crystal box",
+    "zh-CN": "Sugar-crystal box",
+    "es": "Sugar-crystal box",
+    "fr": "Sugar-crystal box"
+   },
+   "back_text": {
+    "ko": "옆면 ①: 설탕 화살표 ↓ ↑ ↓   옆면 ②: '잔치가 열리는 달'   밑면 ③: '빛나는 병의 수'",
+    "en": "Side ①: sugar arrows ↓ ↑ ↓   Side ②: 'the month of the feast'   Bottom ③: 'how many jars glow'",
+    "ja": "Side ①: sugar arrows ↓ ↑ ↓   Side ②: 'the month of the feast'   Bottom ③: 'how many jars glow'",
+    "zh-CN": "Side ①: sugar arrows ↓ ↑ ↓   Side ②: 'the month of the feast'   Bottom ③: 'how many jars glow'",
+    "es": "Side ①: sugar arrows ↓ ↑ ↓   Side ②: 'the month of the feast'   Bottom ③: 'how many jars glow'",
+    "fr": "Side ①: sugar arrows ↓ ↑ ↓   Side ②: 'the month of the feast'   Bottom ③: 'how many jars glow'"
+   },
+   "diary_after": "d_ida",
+   "inspect": {
+    "text": {
+     "ko": "여러 겹의 장치가 맞물린 상자. 옆면과 밑면에 무언가 새겨져 있다. 돌려 보자.",
+     "en": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "ja": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "zh-CN": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "es": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "fr": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around."
+    },
+    "open_text": {
+     "ko": "비어 있는 상자. 장치들이 모두 풀려 있다.",
+     "en": "An empty box, every mechanism released.",
+     "ja": "An empty box, every mechanism released.",
+     "zh-CN": "An empty box, every mechanism released.",
+     "es": "An empty box, every mechanism released.",
+     "fr": "An empty box, every mechanism released."
+    }
+   },
+   "lock": {
+    "stages": [
+     {
+      "type": "direction",
+      "length": 3,
+      "answer": "DUD",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "12",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 1,
+      "answer": "4",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     }
+    ],
+    "on_open": [
+     {
+      "reveal": "d_ida_note"
+     },
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "msg": {
+       "ko": "마지막 고리가 맞물리자 뚜껑이 스르르 열렸다. 안에 쪽지가 있다!",
+       "en": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "ja": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "zh-CN": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "es": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "fr": "The last ring clicks into place and the lid glides open. There's a note inside!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d_ida_note",
+   "kind": "note",
+   "room": "pantry",
+   "pos": [
+    21.6,
+    0.33,
+    -1.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "상자 속 쪽지",
+    "en": "Note from the box",
+    "ja": "Note from the box",
+    "zh-CN": "Note from the box",
+    "es": "Note from the box",
+    "fr": "Note from the box"
+   },
+   "hidden": true,
+   "diary": "d_ida",
+   "inspect": {
+    "text": {
+     "ko": "상자 깊숙이 접혀 있던 쪽지.",
+     "en": "A note folded deep inside the box.",
+     "ja": "A note folded deep inside the box.",
+     "zh-CN": "A note folded deep inside the box.",
+     "es": "A note folded deep inside the box.",
+     "fr": "A note folded deep inside the box."
+    }
+   }
+  }
+ ],
+ "hints": {
+  "C1": [
+   {
+    "ko": "요리책의 숫자를 순서대로.",
+    "en": "The cookbook's numbers, in order.",
+    "ja": "The cookbook's numbers, in order.",
+    "zh-CN": "The cookbook's numbers, in order.",
+    "es": "The cookbook's numbers, in order.",
+    "fr": "The cookbook's numbers, in order."
+   },
+   {
+    "ko": "3·6·0 → 화덕 360",
+    "en": "3·6·0 → oven 360",
+    "ja": "3·6·0 → oven 360",
+    "zh-CN": "3·6·0 → oven 360",
+    "es": "3·6·0 → oven 360",
+    "fr": "3·6·0 → oven 360"
+   }
+  ],
+  "C2": [
+   {
+    "ko": "빵 부스러기 화살표.",
+    "en": "The breadcrumb arrows.",
+    "ja": "The breadcrumb arrows.",
+    "zh-CN": "The breadcrumb arrows.",
+    "es": "The breadcrumb arrows.",
+    "fr": "The breadcrumb arrows."
+   },
+   {
+    "ko": "창고 문 ←←↑→",
+    "en": "Pantry door ←←↑→",
+    "ja": "Pantry door ←←↑→",
+    "zh-CN": "Pantry door ←←↑→",
+    "es": "Pantry door ←←↑→",
+    "fr": "Pantry door ←←↑→"
+   }
+  ],
+  "C3": [
+   {
+    "ko": "빛나는 글자의 병만 보자.",
+    "en": "Only the jars with glowing letters.",
+    "ja": "Only the jars with glowing letters.",
+    "zh-CN": "Only the jars with glowing letters.",
+    "es": "Only the jars with glowing letters.",
+    "fr": "Only the jars with glowing letters."
+   },
+   {
+    "ko": "SALT → 찬장",
+    "en": "SALT → cupboard",
+    "ja": "SALT → cupboard",
+    "zh-CN": "SALT → cupboard",
+    "es": "SALT → cupboard",
+    "fr": "SALT → cupboard"
+   }
+  ],
+  "C4": [
+   {
+    "ko": "마녀가 정한 날짜.",
+    "en": "The date the witch chose.",
+    "ja": "The date the witch chose.",
+    "zh-CN": "The date the witch chose.",
+    "es": "The date the witch chose.",
+    "fr": "The date the witch chose."
+   },
+   {
+    "ko": "12/06 → 우리 1206",
+    "en": "12/06 → cage 1206",
+    "ja": "12/06 → cage 1206",
+    "zh-CN": "12/06 → cage 1206",
+    "es": "12/06 → cage 1206",
+    "fr": "12/06 → cage 1206"
+   }
+  ],
+  "C5": [
+   {
+    "ko": "요리책 여백에 결계를 끊는 방법이 있다.",
+    "en": "The cookbook margin says how to break the barrier.",
+    "ja": "The cookbook margin says how to break the barrier.",
+    "zh-CN": "The cookbook margin says how to break the barrier.",
+    "es": "The cookbook margin says how to break the barrier.",
+    "fr": "The cookbook margin says how to break the barrier."
+   },
+   {
+    "ko": "소금을 룬에 사용",
+    "en": "Use the salt on the rune",
+    "ja": "Use the salt on the rune",
+    "zh-CN": "Use the salt on the rune",
+    "es": "Use the salt on the rune",
+    "fr": "Use the salt on the rune"
+   }
+  ]
+ },
+ "solution": [
+  [
+   "inspect",
+   "cookbook"
+  ],
+  [
+   "talk",
+   "candy_wall"
+  ],
+  [
+   "choose",
+   "candy_wall",
+   "c1",
+   "no"
+  ],
+  [
+   "unlock",
+   "oven",
+   "360"
+  ],
+  [
+   "inspect",
+   "crumbs"
+  ],
+  [
+   "unlock",
+   "pantry_door",
+   "LLUR"
+  ],
+  [
+   "inspect",
+   "names"
+  ],
+  [
+   "unlock",
+   "cabinet",
+   "SALT"
+  ],
+  [
+   "use",
+   "bone_key",
+   "cellar_hatch"
+  ],
+  [
+   "inspect",
+   "tally"
+  ],
+  [
+   "talk",
+   "hansel"
+  ],
+  [
+   "unlock",
+   "hansel",
+   "1206"
+  ],
+  [
+   "inspect",
+   "mother_note"
+  ],
+  [
+   "unlock",
+   "candy_box",
+   "DUD"
+  ],
+  [
+   "unlock",
+   "candy_box",
+   "12"
+  ],
+  [
+   "unlock",
+   "candy_box",
+   "4"
+  ],
+  [
+   "inspect",
+   "d_ida_note"
+  ],
+  [
+   "use",
+   "salt",
+   "rune"
+  ]
+ ],
+ "expect_ending": "together"
+}
