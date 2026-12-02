@@ -12,6 +12,8 @@ A first-person 3D escape room in your browser — and a hands-on Kubernetes proj
 
 [▶ Play in your browser](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [Downloads](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [Documentation](docs/README.md) · [Changelog](CHANGELOG/CHANGELOG.md) · [Report a problem](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
+[![Play in browser](https://img.shields.io/badge/▶_Play_in_browser-no_install-e8c77a?style=for-the-badge)](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) [![Download for Windows](https://img.shields.io/badge/⬇_Windows_.exe-Play_v0.1.0-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) [![Kubernetes edition](https://img.shields.io/badge/☸_Kubernetes_zip-k8s_v0.1.0-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/k8s-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip)
+
 <img src="docs/images/title.jpg" width="880" alt="Title screen">
 
 </div>
@@ -40,21 +42,23 @@ A first-person 3D escape room in your browser — and a hands-on Kubernetes proj
 | I want to… | Use | Needs |
 |---|---|---|
 | **Just play, right now** | [▶ Web edition](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) | A browser. Nothing to install |
-| Play offline on Windows | `OnceUponAnEscape-v0.1.0.exe` from **Play v0.1.0** | Windows 10/11 |
-| Play with friends on the same Wi-Fi | `…-standalone.zip` from **Play v0.1.0** | Python 3.10+ **or** Docker |
-| Learn Kubernetes with a real workload | `…-k8s.zip` from **Kubernetes v0.1.0** | A kubeadm cluster (guide included) |
+| Play on Windows, just double-click | [⬇ `OnceUponAnEscape-v0.1.0.exe`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) | Windows 10/11 (64-bit) |
+| Play with friends on the same Wi-Fi | the Windows app, or [⬇ `…-standalone.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip) | Windows app, Python 3.10+ **or** Docker |
+| Learn Kubernetes with a real workload | [⬇ `…-k8s.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/k8s-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip) | A kubeadm cluster (guide included) |
 
-The story, puzzles, endings and achievements are the same everywhere. Only *where the rooms run* changes.
+The story, puzzles, endings and achievements are the same everywhere. Only *where the rooms run* changes. Every edition needs an internet connection in the browser (three.js and fonts come from a CDN).
+
+All files and checksums: [🎮 Play v0.1.0](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/tag/play-v0.1.0) · [☸️ Kubernetes v0.1.0](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/tag/k8s-v0.1.0)
 
 ## 🎮 Just play the game
 
 **1. Web edition (recommended)** — open **https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/** and click *Enter*.
 Your progress is saved in that browser. Co-op is not available in the web edition.
 
-**2. Windows app** — download `OnceUponAnEscape-v0.1.0.exe` from the [Play v0.1.0 release](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) and double-click it.
+**2. Windows app** — [download `OnceUponAnEscape-v0.1.0.exe`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) and double-click it. No Python, no Docker, no install — one file.
 The first start downloads the 3D assets (a few minutes), then your browser opens by itself. Windows may show *"Windows protected your PC"* because the file is not code-signed: click **More info → Run anyway**.
 
-**3. Standalone (co-op on your LAN)** — unzip `ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip`, then
+**3. Standalone (Linux / macOS / Docker)** — unzip [`ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip), then
 
 ```bash
 start.bat                         # Windows (double-click)
@@ -65,7 +69,7 @@ docker compose up -d --build      # or with Docker / Podman
 Friends open `http://<your-PC-IP>:8080/`, and type the **4-letter join code** shown at the top right of your room.
 
 Controls: `WASD` move · `Shift` run · `E`/click inspect · `1–8` hold item · `Tab` combine · `H` hint phone · `J` journal · `F1` help · `Esc` pause.
-Full guide: [docs/01-Play](docs/01-Play/README.md) · Spoiler-free hints: [docs/05-Game-Guide](docs/05-Game-Guide/README.md)
+Full guide: [docs/02-How-to-Play](docs/02-How-to-Play/README.md) · Spoiler-free hints: [docs/03-Game-Guide](docs/03-Game-Guide/README.md)
 
 ## ☸️ Run it on Kubernetes / Docker
 
@@ -73,7 +77,7 @@ Every time a player books a theme, the lobby asks Kubernetes for a **private roo
 
 ```bash
 # on the control-plane node (kube-cp), as root
-unzip ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip && cd once-upon-an-escape
+unzip ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip && cd once-upon-an-escape     # download: k8s-v0.1.0 release
 sed -i 's/\r$//' scripts/*.sh                 # only if the files passed through Windows
 ./scripts/build-and-deploy.sh                  # DISTRIBUTE=0 keeps all rooms on kube-cp
 # → open http://192.168.126.100/
@@ -81,13 +85,14 @@ sed -i 's/\r$//' scripts/*.sh                 # only if the files passed through
 
 | Step | Guide |
 |---|---|
-| 1. Build a 3-node kubeadm cluster on VMware (Debian 13, Calico, MetalLB) | [01-Cluster-Setup](docs/02-Configuration/01-Cluster-Setup/README.md) |
-| 2. Build the image and deploy the game | [02-Deploy-Game](docs/02-Configuration/02-Deploy-Game/README.md) |
-| 3. Room Pods on workers, co-op, limits, custom themes | [03-Rooms-and-Scaling](docs/02-Configuration/03-Rooms-and-Scaling/README.md) |
-| How sessions and room Pods work | [03-Sessions](docs/03-Sessions/README.md) |
+| 0. New to containers or Kubernetes? Start with the easy theory | [04 · Concepts](docs/04-Concepts/README.md) · [05 · Architecture](docs/05-Architecture/README.md) |
+| 1. Build a 3-node kubeadm cluster on VMware (Debian 13, Calico, MetalLB) | [01-Cluster-Setup](docs/06-Configuration/01-Cluster-Setup/README.md) |
+| 2. Build the image and deploy the game | [02-Deploy-Game](docs/06-Configuration/02-Deploy-Game/README.md) |
+| 3. Room Pods on workers, co-op, limits, custom themes | [03-Rooms-and-Scaling](docs/06-Configuration/03-Rooms-and-Scaling/README.md) |
+| How sessions and room Pods work | [07-Sessions](docs/07-Sessions/README.md) |
 
 > [!IMPORTANT]
-> `192.168.126.0/24` (and `192.168.126.100` for the game) is **the author's VMware NAT subnet**. Yours is probably different — see [01-Cluster-Setup](docs/02-Configuration/01-Cluster-Setup/README.md#check-your-subnet-first).
+> `192.168.126.0/24` (and `192.168.126.100` for the game) is **the author's VMware NAT subnet**. Yours is probably different — see [01-Cluster-Setup](docs/06-Configuration/01-Cluster-Setup/README.md#check-your-subnet-first).
 
 ## What is inside
 
@@ -123,17 +128,21 @@ flowchart LR
 |---|---|
 | <img src="docs/images/lobby-themes.jpg" width="430"> | <img src="docs/images/intro-portraits.jpg" width="430"> |
 
-More in [docs/01-Play](docs/01-Play/README.md).
+More in [docs/02-How-to-Play](docs/02-How-to-Play/README.md).
 
 ## Documentation
 
 | | |
 |---|---|
-| [01-Play](docs/01-Play/README.md) | Web, Windows app, standalone, controls, co-op, saves |
-| [02-Configuration](docs/02-Configuration/README.md) | Cluster setup → game deploy → rooms, workers and custom themes |
-| [03-Sessions](docs/03-Sessions/README.md) | Booking, room Pod lifecycle, co-op sync, API |
-| [04-Troubleshooting](docs/04-Troubleshooting/README.md) | Real problems met while building this, with screenshots |
-| [05-Game-Guide](docs/05-Game-Guide/README.md) | Themes, mechanics, spoiler-free hints, achievements |
+| [01 · Get Started](docs/01-Get-Started/README.md) | Pick an edition, install, LAN co-op, saves |
+| [02 · How to Play](docs/02-How-to-Play/README.md) | Controls, items, locks, hints, dialogue, endings, co-op, lobby |
+| [03 · Game Guide](docs/03-Game-Guide/README.md) | Themes, characters, endings, achievements, hints, walkthroughs |
+| [04 · Concepts](docs/04-Concepts/README.md) | Easy theory: containers, images, Kubernetes objects, CNI, LoadBalancer |
+| [05 · Architecture](docs/05-Architecture/README.md) | Lobby and room Pods, request flow, co-op sync, offline engine |
+| [06 · Configuration](docs/06-Configuration/README.md) | Cluster setup → game deploy → scaling → Docker → custom themes → settings |
+| [07 · Sessions](docs/07-Sessions/README.md) | A game session from booking to clean-up, and the development log |
+| [08 · Troubleshooting](docs/08-Troubleshooting/README.md) | Real problems met while building this, with screenshots |
+| [09 · Reference](docs/09-Reference/README.md) | Scripts and files, HTTP API, theme JSON, release files |
 
 ## Project structure
 
@@ -157,7 +166,7 @@ Kubernetes-ONCE-UPON-AN-ESCAPE/
 ## How to report a problem
 
 1. Read the [issue guide](.github/issue-guide/ISSUE_GUIDE.md) (2 minutes, 6 languages).
-2. Check [04-Troubleshooting](docs/04-Troubleshooting/README.md) and [existing issues](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues).
+2. Check [08-Troubleshooting](docs/08-Troubleshooting/README.md) and [existing issues](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues).
 3. Click **[New issue](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)** and pick a form:
 
 | If… | Form |
