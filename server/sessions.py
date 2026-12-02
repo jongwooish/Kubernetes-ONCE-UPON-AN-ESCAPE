@@ -165,7 +165,7 @@ def action(pid, name, body):
     return s["run"].dispatch(name, body)
 
 
-def end_session(pid, record=True, lang="ko"):
+def end_session(pid, record=True, lang="en"):
     s = SESSIONS.get(pid)
     if not s:
         return {"ok": False, "reason": "no_session"}

@@ -5,7 +5,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THEMES_DIR = os.path.join(ROOT, "data", "themes")
-LANGS = ["ko", "en", "ja", "zh-CN", "es", "fr"]
+LANGS = ["en", "ko", "ja", "zh-CN", "es", "fr"]
 _cache = {}
 
 
