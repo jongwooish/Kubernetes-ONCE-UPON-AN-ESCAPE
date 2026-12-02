@@ -1,0 +1,2881 @@
+{
+ "id": "tower",
+ "order": 1,
+ "poster": "tower",
+ "genre": {
+  "ko": "동화 · 입문",
+  "en": "Fairy tale · Beginner",
+  "ja": "Fairy tale · Beginner",
+  "zh-CN": "Fairy tale · Beginner",
+  "es": "Fairy tale · Beginner",
+  "fr": "Fairy tale · Beginner"
+ },
+ "difficulty": 2,
+ "fear": 0,
+ "activity": 3,
+ "minutes": 40,
+ "unlock": null,
+ "ticket_price": 0,
+ "title": {
+  "ko": "높은 탑의 소녀",
+  "en": "The Girl in the High Tower",
+  "ja": "The Girl in the High Tower",
+  "zh-CN": "The Girl in the High Tower",
+  "es": "The Girl in the High Tower",
+  "fr": "The Girl in the High Tower"
+ },
+ "tagline": {
+  "ko": "마녀가 돌아오기 전에, 탑을 내려가라",
+  "en": "Get down the tower before the witch returns",
+  "ja": "Get down the tower before the witch returns",
+  "zh-CN": "Get down the tower before the witch returns",
+  "es": "Get down the tower before the witch returns",
+  "fr": "Get down the tower before the witch returns"
+ },
+ "story": {
+  "ko": "문도 계단도 없다고 믿었던 탑. 열여덟 번째 생일 밤, 마녀가 숲으로 약초를 캐러 간 사이 당신은 처음으로 이 탑의 비밀을 파헤치기로 한다. 꼭대기 방, 나선 계단, 지하 창고, 그리고 성벽 너머의 정원까지.",
+  "en": "A tower you believed had no door and no stairs. On the night of your eighteenth birthday, while the witch gathers herbs in the forest, you finally set out to uncover its secrets — the top room, the spiral stairs, the cellar, and the walled garden beyond.",
+  "ja": "A tower you believed had no door and no stairs. On the night of your eighteenth birthday, while the witch gathers herbs in the forest, you finally set out to uncover its secrets — the top room, the spiral stairs, the cellar, and the walled garden beyond.",
+  "zh-CN": "A tower you believed had no door and no stairs. On the night of your eighteenth birthday, while the witch gathers herbs in the forest, you finally set out to uncover its secrets — the top room, the spiral stairs, the cellar, and the walled garden beyond.",
+  "es": "A tower you believed had no door and no stairs. On the night of your eighteenth birthday, while the witch gathers herbs in the forest, you finally set out to uncover its secrets — the top room, the spiral stairs, the cellar, and the walled garden beyond.",
+  "fr": "A tower you believed had no door and no stairs. On the night of your eighteenth birthday, while the witch gathers herbs in the forest, you finally set out to uncover its secrets — the top room, the spiral stairs, the cellar, and the walled garden beyond."
+ },
+ "zones": [
+  {
+   "ko": "꼭대기 방",
+   "en": "Top room",
+   "ja": "Top room",
+   "zh-CN": "Top room",
+   "es": "Top room",
+   "fr": "Top room"
+  },
+  {
+   "ko": "나선 계단",
+   "en": "Spiral stairs",
+   "ja": "Spiral stairs",
+   "zh-CN": "Spiral stairs",
+   "es": "Spiral stairs",
+   "fr": "Spiral stairs"
+  },
+  {
+   "ko": "지하 창고",
+   "en": "Cellar",
+   "ja": "Cellar",
+   "zh-CN": "Cellar",
+   "es": "Cellar",
+   "fr": "Cellar"
+  },
+  {
+   "ko": "성벽 정원",
+   "en": "Walled garden",
+   "ja": "Walled garden",
+   "zh-CN": "Walled garden",
+   "es": "Walled garden",
+   "fr": "Walled garden"
+  }
+ ],
+ "palette": {
+  "wall": "stone",
+  "floor": "wood",
+  "light": "#ffb46b",
+  "ambient": "#2b3a5c",
+  "fog": "#0b1020",
+  "sky": "night",
+  "hdri": "castle_zavelstein_cellar",
+  "env": 0.28
+ },
+ "rooms": [
+  {
+   "id": "top",
+   "zone": 0,
+   "origin": [
+    0,
+    0
+   ],
+   "size": [
+    7,
+    7
+   ],
+   "h": 4.2,
+   "wall": "stone",
+   "floor": "wood",
+   "doors": [],
+   "ambience": [
+    "wind",
+    "clock"
+   ]
+  },
+  {
+   "id": "stairs",
+   "zone": 1,
+   "origin": [
+    20,
+    0
+   ],
+   "size": [
+    6,
+    6
+   ],
+   "h": 5.5,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_wall": "medieval_blocks_02",
+   "light": "#ffa860",
+   "doors": [],
+   "ambience": [
+    "wind",
+    "drip"
+   ]
+  },
+  {
+   "id": "cellar",
+   "zone": 2,
+   "origin": [
+    40,
+    0
+   ],
+   "size": [
+    9,
+    7
+   ],
+   "h": 3.2,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_wall": "castle_wall_slates",
+   "pbr_floor": "cobblestone_floor_01",
+   "light": "#d99a5a",
+   "light_power": 7,
+   "doors": [],
+   "ambience": [
+    "drip",
+    "drone"
+   ]
+  },
+  {
+   "id": "garden",
+   "zone": 3,
+   "origin": [
+    60,
+    0
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "h": 6.0,
+   "wall": "stone",
+   "floor": "stone",
+   "pbr_floor": "forest_ground_06",
+   "pbr_wall": "castle_brick_07",
+   "light": "#9fb8ff",
+   "light_power": 9,
+   "doors": [],
+   "ambience": [
+    "wind",
+    "birds"
+   ]
+  }
+ ],
+ "spawn": {
+  "pos": [
+   0,
+   2.2
+  ],
+  "yaw": 0
+ },
+ "speakers": {
+  "GIRL": {
+   "name": {
+    "ko": "나",
+    "en": "Me",
+    "ja": "Me",
+    "zh-CN": "Me",
+    "es": "Me",
+    "fr": "Me"
+   },
+   "color": "#ffd28a",
+   "portrait": "player"
+  },
+  "RAVEN": {
+   "name": {
+    "ko": "까마귀 코르보",
+    "en": "Corvo the raven",
+    "ja": "Corvo the raven",
+    "zh-CN": "Corvo the raven",
+    "es": "Corvo the raven",
+    "fr": "Corvo the raven"
+   },
+   "color": "#9fb6d8",
+   "portrait": "raven"
+  },
+  "PRINCE": {
+   "name": {
+    "ko": "성벽 너머의 목소리",
+    "en": "A voice beyond the wall",
+    "ja": "A voice beyond the wall",
+    "zh-CN": "A voice beyond the wall",
+    "es": "A voice beyond the wall",
+    "fr": "A voice beyond the wall"
+   },
+   "color": "#a8e0b0",
+   "portrait": "prince"
+  }
+ },
+ "intro": [
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "탑 꼭대기, 둥근 창으로 별빛이 들어온다.",
+    "en": "Starlight spills through the round window at the top of the tower.",
+    "ja": "Starlight spills through the round window at the top of the tower.",
+    "zh-CN": "Starlight spills through the round window at the top of the tower.",
+    "es": "Starlight spills through the round window at the top of the tower.",
+    "fr": "Starlight spills through the round window at the top of the tower."
+   }
+  },
+  {
+   "who": "NARR",
+   "text": {
+    "ko": "마녀의 빗자루 소리가 숲 너머로 멀어졌다.",
+    "en": "The sound of the witch's broom fades beyond the forest.",
+    "ja": "The sound of the witch's broom fades beyond the forest.",
+    "zh-CN": "The sound of the witch's broom fades beyond the forest.",
+    "es": "The sound of the witch's broom fades beyond the forest.",
+    "fr": "The sound of the witch's broom fades beyond the forest."
+   }
+  },
+  {
+   "who": "GIRL",
+   "text": {
+    "ko": "열여덟 번째 생일이야. 오늘 밤에도 하늘에 등불이 오르겠지.",
+    "en": "It's my eighteenth birthday. The lanterns will rise in the sky again tonight.",
+    "ja": "It's my eighteenth birthday. The lanterns will rise in the sky again tonight.",
+    "zh-CN": "It's my eighteenth birthday. The lanterns will rise in the sky again tonight.",
+    "es": "It's my eighteenth birthday. The lanterns will rise in the sky again tonight.",
+    "fr": "It's my eighteenth birthday. The lanterns will rise in the sky again tonight."
+   }
+  },
+  {
+   "who": "RAVEN",
+   "text": {
+    "ko": "까악. 오늘이야, 아가씨. 마녀는 자정 전에 돌아와.",
+    "en": "Caw. Tonight's the night, miss. The witch is back before midnight.",
+    "ja": "Caw. Tonight's the night, miss. The witch is back before midnight.",
+    "zh-CN": "Caw. Tonight's the night, miss. The witch is back before midnight.",
+    "es": "Caw. Tonight's the night, miss. The witch is back before midnight.",
+    "fr": "Caw. Tonight's the night, miss. The witch is back before midnight."
+   }
+  },
+  {
+   "who": "GIRL",
+   "text": {
+    "ko": "이 탑엔 분명 아래로 가는 길이 있어. 마녀가 숨겨 뒀을 뿐이야.",
+    "en": "There must be a way down. The witch has only hidden it.",
+    "ja": "There must be a way down. The witch has only hidden it.",
+    "zh-CN": "There must be a way down. The witch has only hidden it.",
+    "es": "There must be a way down. The witch has only hidden it.",
+    "fr": "There must be a way down. The witch has only hidden it."
+   }
+  }
+ ],
+ "scenes": {
+  "stairs": {
+   "title": {
+    "ko": "나선 계단",
+    "en": "The spiral stairs",
+    "ja": "The spiral stairs",
+    "zh-CN": "The spiral stairs",
+    "es": "The spiral stairs",
+    "fr": "The spiral stairs"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "양탄자 무늬대로 바닥 문이 열리자, 돌계단이 어둠 속으로 휘감겨 내려간다.",
+      "en": "The trapdoor opens and stone steps spiral down into the dark.",
+      "ja": "The trapdoor opens and stone steps spiral down into the dark.",
+      "zh-CN": "The trapdoor opens and stone steps spiral down into the dark.",
+      "es": "The trapdoor opens and stone steps spiral down into the dark.",
+      "fr": "The trapdoor opens and stone steps spiral down into the dark."
+     }
+    },
+    {
+     "who": "GIRL",
+     "text": {
+      "ko": "18년 동안… 계단이 바로 발밑에 있었다니.",
+      "en": "Eighteen years… and the stairs were right under my feet.",
+      "ja": "Eighteen years… and the stairs were right under my feet.",
+      "zh-CN": "Eighteen years… and the stairs were right under my feet.",
+      "es": "Eighteen years… and the stairs were right under my feet.",
+      "fr": "Eighteen years… and the stairs were right under my feet."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "벽에는 마녀의 초상화와, 누군가 남긴 편지들이 걸려 있다.",
+      "en": "Portraits of the witch hang on the walls, among letters someone left behind.",
+      "ja": "Portraits of the witch hang on the walls, among letters someone left behind.",
+      "zh-CN": "Portraits of the witch hang on the walls, among letters someone left behind.",
+      "es": "Portraits of the witch hang on the walls, among letters someone left behind.",
+      "fr": "Portraits of the witch hang on the walls, among letters someone left behind."
+     }
+    }
+   ]
+  },
+  "cellar": {
+   "title": {
+    "ko": "지하 창고",
+    "en": "The cellar",
+    "ja": "The cellar",
+    "zh-CN": "The cellar",
+    "es": "The cellar",
+    "fr": "The cellar"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "축축한 공기. 약초 냄새와 오래된 포도주 냄새가 뒤섞여 있다.",
+      "en": "Damp air. The smell of herbs mixes with old wine.",
+      "ja": "Damp air. The smell of herbs mixes with old wine.",
+      "zh-CN": "Damp air. The smell of herbs mixes with old wine.",
+      "es": "Damp air. The smell of herbs mixes with old wine.",
+      "fr": "Damp air. The smell of herbs mixes with old wine."
+     }
+    },
+    {
+     "who": "GIRL",
+     "text": {
+      "ko": "마녀가 약을 만드는 곳이구나. 여기 어딘가에 밖으로 나가는 문이…",
+      "en": "This is where she brews her potions. Somewhere there's a door outside…",
+      "ja": "This is where she brews her potions. Somewhere there's a door outside…",
+      "zh-CN": "This is where she brews her potions. Somewhere there's a door outside…",
+      "es": "This is where she brews her potions. Somewhere there's a door outside…",
+      "fr": "This is where she brews her potions. Somewhere there's a door outside…"
+     }
+    }
+   ]
+  },
+  "garden": {
+   "title": {
+    "ko": "성벽 정원",
+    "en": "The walled garden",
+    "ja": "The walled garden",
+    "zh-CN": "The walled garden",
+    "es": "The walled garden",
+    "fr": "The walled garden"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "처음 맡아 보는 밤공기. 높은 성벽에 둘러싸인 정원에 라푼첼 풀이 가득 피어 있다.",
+      "en": "Night air, for the first time. A garden of rampion blooms inside high stone walls.",
+      "ja": "Night air, for the first time. A garden of rampion blooms inside high stone walls.",
+      "zh-CN": "Night air, for the first time. A garden of rampion blooms inside high stone walls.",
+      "es": "Night air, for the first time. A garden of rampion blooms inside high stone walls.",
+      "fr": "Night air, for the first time. A garden of rampion blooms inside high stone walls."
+     }
+    },
+    {
+     "who": "PRINCE",
+     "text": {
+      "ko": "…거기 누구 있어요? 매일 밤 이 성벽 아래서 노래를 들었어요.",
+      "en": "…Is someone there? Every night I've heard singing from this tower.",
+      "ja": "…Is someone there? Every night I've heard singing from this tower.",
+      "zh-CN": "…Is someone there? Every night I've heard singing from this tower.",
+      "es": "…Is someone there? Every night I've heard singing from this tower.",
+      "fr": "…Is someone there? Every night I've heard singing from this tower."
+     }
+    },
+    {
+     "who": "GIRL",
+     "text": {
+      "ko": "성벽만 넘으면 돼. 튼튼한 밧줄과 갈고리가 있다면.",
+      "en": "I just need to get over the wall. A strong rope and a hook would do.",
+      "ja": "I just need to get over the wall. A strong rope and a hook would do.",
+      "zh-CN": "I just need to get over the wall. A strong rope and a hook would do.",
+      "es": "I just need to get over the wall. A strong rope and a hook would do.",
+      "fr": "I just need to get over the wall. A strong rope and a hook would do."
+     }
+    }
+   ]
+  }
+ },
+ "diaries": {
+  "d_birthday": {
+   "title": {
+    "ko": "나의 일기 — 열여덟 번째 생일",
+    "en": "My diary — eighteenth birthday",
+    "ja": "My diary — eighteenth birthday",
+    "zh-CN": "My diary — eighteenth birthday",
+    "es": "My diary — eighteenth birthday",
+    "fr": "My diary — eighteenth birthday"
+   },
+   "text": {
+    "ko": "해마다 내 생일 밤이면 하늘에 수천 개의 등불이 떠오른다. 코르보는 그게 잃어버린 공주를 기다리는 왕국의 등불이라고 했다. 마녀는 그저 별똥별일 뿐이라고 했지만.",
+    "en": "Every year on my birthday, thousands of lanterns rise into the sky. Corvo says the kingdom lights them for a lost princess. The witch says they're only shooting stars.",
+    "ja": "Every year on my birthday, thousands of lanterns rise into the sky. Corvo says the kingdom lights them for a lost princess. The witch says they're only shooting stars.",
+    "zh-CN": "Every year on my birthday, thousands of lanterns rise into the sky. Corvo says the kingdom lights them for a lost princess. The witch says they're only shooting stars.",
+    "es": "Every year on my birthday, thousands of lanterns rise into the sky. Corvo says the kingdom lights them for a lost princess. The witch says they're only shooting stars.",
+    "fr": "Every year on my birthday, thousands of lanterns rise into the sky. Corvo says the kingdom lights them for a lost princess. The witch says they're only shooting stars."
+   }
+  },
+  "d_witch": {
+   "title": {
+    "ko": "마녀의 편지",
+    "en": "The witch's letter",
+    "ja": "The witch's letter",
+    "zh-CN": "The witch's letter",
+    "es": "The witch's letter",
+    "fr": "The witch's letter"
+   },
+   "text": {
+    "ko": "'3월 27일 밤, 왕비가 내 정원의 라푼첼 풀을 훔쳤다. 그 대가로 아이를 받았다. 공정한 거래였다. 아이는 탑에서 나를 어머니라 부르며 자라리라.'",
+    "en": "'On the night of March 27, the queen stole rampion from my garden. I took the child as payment. A fair bargain. The girl will grow up in the tower and call me mother.'",
+    "ja": "'On the night of March 27, the queen stole rampion from my garden. I took the child as payment. A fair bargain. The girl will grow up in the tower and call me mother.'",
+    "zh-CN": "'On the night of March 27, the queen stole rampion from my garden. I took the child as payment. A fair bargain. The girl will grow up in the tower and call me mother.'",
+    "es": "'On the night of March 27, the queen stole rampion from my garden. I took the child as payment. A fair bargain. The girl will grow up in the tower and call me mother.'",
+    "fr": "'On the night of March 27, the queen stole rampion from my garden. I took the child as payment. A fair bargain. The girl will grow up in the tower and call me mother.'"
+   }
+  },
+  "d_prince": {
+   "title": {
+    "ko": "성벽 너머에서 온 편지",
+    "en": "A letter from beyond the wall",
+    "ja": "A letter from beyond the wall",
+    "zh-CN": "A letter from beyond the wall",
+    "es": "A letter from beyond the wall",
+    "fr": "A letter from beyond the wall"
+   },
+   "text": {
+    "ko": "'탑의 노래하는 분께. 매년 등불이 오르는 밤, 저는 정원 문 앞에서 기다리겠습니다. 당신이 누구든, 왕국은 당신을 잊지 않았습니다.'",
+    "en": "'To the one who sings in the tower: every night the lanterns rise, I will wait at the garden gate. Whoever you are, the kingdom has not forgotten you.'",
+    "ja": "'To the one who sings in the tower: every night the lanterns rise, I will wait at the garden gate. Whoever you are, the kingdom has not forgotten you.'",
+    "zh-CN": "'To the one who sings in the tower: every night the lanterns rise, I will wait at the garden gate. Whoever you are, the kingdom has not forgotten you.'",
+    "es": "'To the one who sings in the tower: every night the lanterns rise, I will wait at the garden gate. Whoever you are, the kingdom has not forgotten you.'",
+    "fr": "'To the one who sings in the tower: every night the lanterns rise, I will wait at the garden gate. Whoever you are, the kingdom has not forgotten you.'"
+   }
+  },
+  "d_lullaby": {
+   "title": {
+    "ko": "숨겨진 자장가",
+    "en": "A hidden lullaby",
+    "ja": "A hidden lullaby",
+    "zh-CN": "A hidden lullaby",
+    "es": "A hidden lullaby",
+    "fr": "A hidden lullaby"
+   },
+   "text": {
+    "ko": "'잘 자라 우리 아가, 탑 위의 별아. 언젠가 등불이 너를 데리러 오리니.' — 마녀의 글씨가 아니다. 왕비의 글씨다.",
+    "en": "'Sleep, my little star atop the tower; one day the lanterns will come for you.' — not the witch's handwriting. The queen's.",
+    "ja": "'Sleep, my little star atop the tower; one day the lanterns will come for you.' — not the witch's handwriting. The queen's.",
+    "zh-CN": "'Sleep, my little star atop the tower; one day the lanterns will come for you.' — not the witch's handwriting. The queen's.",
+    "es": "'Sleep, my little star atop the tower; one day the lanterns will come for you.' — not the witch's handwriting. The queen's.",
+    "fr": "'Sleep, my little star atop the tower; one day the lanterns will come for you.' — not the witch's handwriting. The queen's."
+   }
+  }
+ },
+ "endings": [
+  {
+   "id": "heir",
+   "kind": "bad",
+   "needs": [
+    "took_grimoire"
+   ],
+   "title": {
+    "ko": "마녀의 후계자",
+    "en": "The witch's heir",
+    "ja": "The witch's heir",
+    "zh-CN": "The witch's heir",
+    "es": "The witch's heir",
+    "fr": "The witch's heir"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "성벽을 넘는 순간, 품속의 마법서가 차갑게 빛났다.",
+      "en": "As you climb over the wall, the grimoire in your arms glows cold.",
+      "ja": "As you climb over the wall, the grimoire in your arms glows cold.",
+      "zh-CN": "As you climb over the wall, the grimoire in your arms glows cold.",
+      "es": "As you climb over the wall, the grimoire in your arms glows cold.",
+      "fr": "As you climb over the wall, the grimoire in your arms glows cold."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "자유를 얻었지만, 당신의 머리카락은 서서히 마녀의 은빛으로 물들어 간다.",
+      "en": "You are free — yet your hair slowly turns the witch's silver.",
+      "ja": "You are free — yet your hair slowly turns the witch's silver.",
+      "zh-CN": "You are free — yet your hair slowly turns the witch's silver.",
+      "es": "You are free — yet your hair slowly turns the witch's silver.",
+      "fr": "You are free — yet your hair slowly turns the witch's silver."
+     }
+    },
+    {
+     "who": "GIRL",
+     "text": {
+      "ko": "…이젠 내가 이 탑의 주인이야.",
+      "en": "…Now this tower is mine.",
+      "ja": "…Now this tower is mine.",
+      "zh-CN": "…Now this tower is mine.",
+      "es": "…Now this tower is mine.",
+      "fr": "…Now this tower is mine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "princess",
+   "kind": "true",
+   "needs": [
+    "freed_raven",
+    "d_birthday",
+    "d_witch",
+    "d_prince"
+   ],
+   "title": {
+    "ko": "돌아온 공주",
+    "en": "The princess returns",
+    "ja": "The princess returns",
+    "zh-CN": "The princess returns",
+    "es": "The princess returns",
+    "fr": "The princess returns"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "성벽 너머에서 기다리던 청년이 등불 하나를 건넨다.",
+      "en": "The young man waiting beyond the wall hands you a lantern.",
+      "ja": "The young man waiting beyond the wall hands you a lantern.",
+      "zh-CN": "The young man waiting beyond the wall hands you a lantern.",
+      "es": "The young man waiting beyond the wall hands you a lantern.",
+      "fr": "The young man waiting beyond the wall hands you a lantern."
+     }
+    },
+    {
+     "who": "RAVEN",
+     "text": {
+      "ko": "까악! 봐, 내가 말했지. 왕국의 등불은 너를 위한 거라고.",
+      "en": "Caw! Told you. The kingdom's lanterns were always for you.",
+      "ja": "Caw! Told you. The kingdom's lanterns were always for you.",
+      "zh-CN": "Caw! Told you. The kingdom's lanterns were always for you.",
+      "es": "Caw! Told you. The kingdom's lanterns were always for you.",
+      "fr": "Caw! Told you. The kingdom's lanterns were always for you."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "그날 밤, 왕궁의 창문마다 불이 켜졌다. 18년 만에 돌아온 공주를 맞이하기 위해.",
+      "en": "That night every window of the palace lit up, to welcome a princess home after eighteen years.",
+      "ja": "That night every window of the palace lit up, to welcome a princess home after eighteen years.",
+      "zh-CN": "That night every window of the palace lit up, to welcome a princess home after eighteen years.",
+      "es": "That night every window of the palace lit up, to welcome a princess home after eighteen years.",
+      "fr": "That night every window of the palace lit up, to welcome a princess home after eighteen years."
+     }
+    }
+   ]
+  },
+  {
+   "id": "free",
+   "kind": "normal",
+   "title": {
+    "ko": "첫 번째 자유",
+    "en": "First freedom",
+    "ja": "First freedom",
+    "zh-CN": "First freedom",
+    "es": "First freedom",
+    "fr": "First freedom"
+   },
+   "lines": [
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "갈고리가 성벽 꼭대기에 단단히 걸렸다. 밧줄을 타고 반대편으로 내려간다.",
+      "en": "The hook catches the top of the wall. You climb down the other side.",
+      "ja": "The hook catches the top of the wall. You climb down the other side.",
+      "zh-CN": "The hook catches the top of the wall. You climb down the other side.",
+      "es": "The hook catches the top of the wall. You climb down the other side.",
+      "fr": "The hook catches the top of the wall. You climb down the other side."
+     }
+    },
+    {
+     "who": "NARR",
+     "text": {
+      "ko": "발끝에 처음으로 바깥의 풀이 닿았다. 멀리서 빗자루 소리가 다가온다.",
+      "en": "For the first time, your toes touch grass outside. A broom whooshes in the distance.",
+      "ja": "For the first time, your toes touch grass outside. A broom whooshes in the distance.",
+      "zh-CN": "For the first time, your toes touch grass outside. A broom whooshes in the distance.",
+      "es": "For the first time, your toes touch grass outside. A broom whooshes in the distance.",
+      "fr": "For the first time, your toes touch grass outside. A broom whooshes in the distance."
+     }
+    },
+    {
+     "who": "GIRL",
+     "text": {
+      "ko": "늦었어, 마녀님. 난 이제 자유야.",
+      "en": "Too late, witch. I'm free now.",
+      "ja": "Too late, witch. I'm free now.",
+      "zh-CN": "Too late, witch. I'm free now.",
+      "es": "Too late, witch. I'm free now.",
+      "fr": "Too late, witch. I'm free now."
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "brass_key": {
+   "icon": "🗝",
+   "name": {
+    "ko": "놋쇠 열쇠",
+    "en": "Brass key",
+    "ja": "Brass key",
+    "zh-CN": "Brass key",
+    "es": "Brass key",
+    "fr": "Brass key"
+   },
+   "desc": {
+    "ko": "작고 낡은 열쇠. 옷장 자물쇠 모양과 비슷하다.",
+    "en": "A small old key. It looks like it fits the wardrobe.",
+    "ja": "A small old key. It looks like it fits the wardrobe.",
+    "zh-CN": "A small old key. It looks like it fits the wardrobe.",
+    "es": "A small old key. It looks like it fits the wardrobe.",
+    "fr": "A small old key. It looks like it fits the wardrobe."
+   }
+  },
+  "silk_ribbon": {
+   "icon": "🎀",
+   "name": {
+    "ko": "비단 리본",
+    "en": "Silk ribbon",
+    "ja": "Silk ribbon",
+    "zh-CN": "Silk ribbon",
+    "es": "Silk ribbon",
+    "fr": "Silk ribbon"
+   },
+   "desc": {
+    "ko": "길고 질긴 비단 리본.",
+    "en": "A long, tough silk ribbon.",
+    "ja": "A long, tough silk ribbon.",
+    "zh-CN": "A long, tough silk ribbon.",
+    "es": "A long, tough silk ribbon.",
+    "fr": "A long, tough silk ribbon."
+   }
+  },
+  "bedsheet": {
+   "icon": "🧺",
+   "name": {
+    "ko": "침대 시트",
+    "en": "Bedsheet",
+    "ja": "Bedsheet",
+    "zh-CN": "Bedsheet",
+    "es": "Bedsheet",
+    "fr": "Bedsheet"
+   },
+   "desc": {
+    "ko": "꼬아서 밧줄로 쓸 수 있을 것 같다.",
+    "en": "Twisted up, it could work as a rope.",
+    "ja": "Twisted up, it could work as a rope.",
+    "zh-CN": "Twisted up, it could work as a rope.",
+    "es": "Twisted up, it could work as a rope.",
+    "fr": "Twisted up, it could work as a rope."
+   }
+  },
+  "iron_hook": {
+   "icon": "🪝",
+   "name": {
+    "ko": "쇠 갈고리",
+    "en": "Iron hook",
+    "ja": "Iron hook",
+    "zh-CN": "Iron hook",
+    "es": "Iron hook",
+    "fr": "Iron hook"
+   },
+   "desc": {
+    "ko": "무언가에 걸 수 있는 튼튼한 갈고리.",
+    "en": "A sturdy hook that could catch on something.",
+    "ja": "A sturdy hook that could catch on something.",
+    "zh-CN": "A sturdy hook that could catch on something.",
+    "es": "A sturdy hook that could catch on something.",
+    "fr": "A sturdy hook that could catch on something."
+   }
+  },
+  "long_rope": {
+   "icon": "🪢",
+   "name": {
+    "ko": "긴 밧줄",
+    "en": "Long rope",
+    "ja": "Long rope",
+    "zh-CN": "Long rope",
+    "es": "Long rope",
+    "fr": "Long rope"
+   },
+   "desc": {
+    "ko": "시트와 리본을 엮은 밧줄. 걸 곳이 없다.",
+    "en": "Sheet and ribbon tied together. Nothing to anchor it.",
+    "ja": "Sheet and ribbon tied together. Nothing to anchor it.",
+    "zh-CN": "Sheet and ribbon tied together. Nothing to anchor it.",
+    "es": "Sheet and ribbon tied together. Nothing to anchor it.",
+    "fr": "Sheet and ribbon tied together. Nothing to anchor it."
+   }
+  },
+  "rope_hook": {
+   "icon": "⚓",
+   "name": {
+    "ko": "갈고리 밧줄",
+    "en": "Hooked rope",
+    "ja": "Hooked rope",
+    "zh-CN": "Hooked rope",
+    "es": "Hooked rope",
+    "fr": "Hooked rope"
+   },
+   "desc": {
+    "ko": "이제 높은 곳에 걸 수 있다.",
+    "en": "Now it can catch on something high.",
+    "ja": "Now it can catch on something high.",
+    "zh-CN": "Now it can catch on something high.",
+    "es": "Now it can catch on something high.",
+    "fr": "Now it can catch on something high."
+   }
+  },
+  "oil_flask": {
+   "icon": "🧴",
+   "name": {
+    "ko": "등잔 기름",
+    "en": "Lamp oil",
+    "ja": "Lamp oil",
+    "zh-CN": "Lamp oil",
+    "es": "Lamp oil",
+    "fr": "Lamp oil"
+   },
+   "desc": {
+    "ko": "촛대에 부으면 불을 밝힐 수 있다.",
+    "en": "Pour it into a lamp to light it.",
+    "ja": "Pour it into a lamp to light it.",
+    "zh-CN": "Pour it into a lamp to light it.",
+    "es": "Pour it into a lamp to light it.",
+    "fr": "Pour it into a lamp to light it."
+   }
+  }
+ },
+ "combos": [
+  {
+   "a": "bedsheet",
+   "b": "silk_ribbon",
+   "result": "long_rope"
+  },
+  {
+   "a": "long_rope",
+   "b": "iron_hook",
+   "result": "rope_hook"
+  }
+ ],
+ "decor": [
+  {
+   "model": "GothicCommode_01",
+   "pos": [
+    -2.9,
+    0,
+    -0.6
+   ],
+   "rot": 90,
+   "fit": 1.0,
+   "radius": 0.55
+  },
+  {
+   "model": "potted_plant_01",
+   "pos": [
+    2.9,
+    0,
+    2.9
+   ],
+   "fit": 0.9,
+   "radius": 0.3
+  },
+  {
+   "model": "fancy_picture_frame_01",
+   "pos": [
+    -3.42,
+    1.7,
+    1.4
+   ],
+   "rot": 90,
+   "fit": 0.7
+  },
+  {
+   "model": "wooden_candlestick",
+   "pos": [
+    0.55,
+    0.8,
+    -3.15
+   ],
+   "fit": 0.25
+  },
+  {
+   "model": "book_encyclopedia_set_01",
+   "pos": [
+    -0.45,
+    0.8,
+    -3.2
+   ],
+   "fit": 0.22
+  },
+  {
+   "model": "hanging_picture_frame_01",
+   "pos": [
+    22.95,
+    1.8,
+    1.2
+   ],
+   "rot": -90,
+   "fit": 0.8
+  },
+  {
+   "model": "WoodenChair_01",
+   "pos": [
+    22.0,
+    0,
+    2.2
+   ],
+   "rot": 200,
+   "fit": 0.95,
+   "radius": 0.35
+  },
+  {
+   "model": "wooden_barrels_01",
+   "pos": [
+    43.4,
+    0,
+    2.7
+   ],
+   "rot": 20,
+   "fit": 1.1,
+   "radius": 0.8
+  },
+  {
+   "model": "wine_barrel_01",
+   "pos": [
+    43.8,
+    0,
+    -2.8
+   ],
+   "rot": 90,
+   "fit": 0.9,
+   "radius": 0.6
+  },
+  {
+   "model": "wooden_crate_01",
+   "pos": [
+    37.2,
+    0,
+    2.8
+   ],
+   "fit": 0.6,
+   "radius": 0.45
+  },
+  {
+   "model": "wooden_crate_02",
+   "pos": [
+    37.2,
+    0.6,
+    2.8
+   ],
+   "rot": 30,
+   "fit": 0.45
+  },
+  {
+   "model": "wooden_bookshelf_worn",
+   "pos": [
+    39.2,
+    0,
+    -3.25
+   ],
+   "fit": 1.9,
+   "radius": 0.5
+  },
+  {
+   "model": "wicker_basket_01",
+   "pos": [
+    42.0,
+    0,
+    3.0
+   ],
+   "fit": 0.35,
+   "radius": 0.3
+  },
+  {
+   "model": "pot_enamel_01",
+   "pos": [
+    39.0,
+    0.79,
+    2.0
+   ],
+   "fit": 0.18
+  },
+  {
+   "model": "shrub_01",
+   "pos": [
+    62.5,
+    0,
+    3.5
+   ],
+   "fit": 1.2,
+   "radius": 0.7
+  },
+  {
+   "model": "shrub_01",
+   "pos": [
+    57.5,
+    0,
+    -3.8
+   ],
+   "rot": 70,
+   "fit": 1.4,
+   "radius": 0.8
+  },
+  {
+   "model": "rock_moss_set_01",
+   "pos": [
+    63.5,
+    0,
+    -3.8
+   ],
+   "fit": 0.6,
+   "radius": 0.8
+  },
+  {
+   "model": "potted_plant_01",
+   "pos": [
+    58.0,
+    0,
+    4.0
+   ],
+   "fit": 1.0,
+   "radius": 0.4
+  }
+ ],
+ "objects": [
+  {
+   "id": "telescope",
+   "kind": "telescope",
+   "room": "top",
+   "pos": [
+    -2.4,
+    0,
+    -1.6
+   ],
+   "rot": 40,
+   "name": {
+    "ko": "망원경",
+    "en": "Telescope",
+    "ja": "Telescope",
+    "zh-CN": "Telescope",
+    "es": "Telescope",
+    "fr": "Telescope"
+   },
+   "inspect": {
+    "hint_code": "T1",
+    "text": {
+     "ko": "망원경으로 창밖을 본다. 왼쪽부터 별자리 세 개: 별 3개, 별 5개, 별 1개.",
+     "en": "You look through the telescope. Three constellations from left: 3 stars, 5 stars, 1 star.",
+     "ja": "You look through the telescope. Three constellations from left: 3 stars, 5 stars, 1 star.",
+     "zh-CN": "You look through the telescope. Three constellations from left: 3 stars, 5 stars, 1 star.",
+     "es": "You look through the telescope. Three constellations from left: 3 stars, 5 stars, 1 star.",
+     "fr": "You look through the telescope. Three constellations from left: 3 stars, 5 stars, 1 star."
+    }
+   }
+  },
+  {
+   "id": "diary_top",
+   "kind": "book",
+   "room": "top",
+   "pos": [
+    0.4,
+    0.82,
+    -3.0
+   ],
+   "rot": 15,
+   "name": {
+    "ko": "손때 묻은 일기장",
+    "en": "A well-worn diary",
+    "ja": "A well-worn diary",
+    "zh-CN": "A well-worn diary",
+    "es": "A well-worn diary",
+    "fr": "A well-worn diary"
+   },
+   "diary": "d_birthday",
+   "inspect": {
+    "hint_code": "T1",
+    "text": {
+     "ko": "내 일기장. 마지막 장 귀퉁이에 마녀의 글씨가 있다. '서랍 번호는 창밖 하늘에. 별을 왼쪽부터.'",
+     "en": "My diary. In the corner of the last page, the witch's handwriting: 'The drawer number is in the sky. Count the stars from the left.'",
+     "ja": "My diary. In the corner of the last page, the witch's handwriting: 'The drawer number is in the sky. Count the stars from the left.'",
+     "zh-CN": "My diary. In the corner of the last page, the witch's handwriting: 'The drawer number is in the sky. Count the stars from the left.'",
+     "es": "My diary. In the corner of the last page, the witch's handwriting: 'The drawer number is in the sky. Count the stars from the left.'",
+     "fr": "My diary. In the corner of the last page, the witch's handwriting: 'The drawer number is in the sky. Count the stars from the left.'"
+    }
+   }
+  },
+  {
+   "id": "desk",
+   "kind": "desk",
+   "room": "top",
+   "pos": [
+    0,
+    0,
+    -3.0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "책상",
+    "en": "Desk",
+    "ja": "Desk",
+    "zh-CN": "Desk",
+    "es": "Desk",
+    "fr": "Desk"
+   },
+   "inspect": {
+    "text": {
+     "ko": "낡은 책상. 서랍에 세 자리 숫자 자물쇠가 달려 있다.",
+     "en": "An old desk. The drawer has a 3-digit lock.",
+     "ja": "An old desk. The drawer has a 3-digit lock.",
+     "zh-CN": "An old desk. The drawer has a 3-digit lock.",
+     "es": "An old desk. The drawer has a 3-digit lock.",
+     "fr": "An old desk. The drawer has a 3-digit lock."
+    }
+   }
+  },
+  {
+   "id": "desk_drawer",
+   "kind": "drawer",
+   "room": "top",
+   "pos": [
+    0,
+    0.6,
+    -2.72
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "책상 서랍",
+    "en": "Desk drawer",
+    "ja": "Desk drawer",
+    "zh-CN": "Desk drawer",
+    "es": "Desk drawer",
+    "fr": "Desk drawer"
+   },
+   "inspect": {
+    "hint_code": "T1",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠.",
+     "en": "A 3-digit lock.",
+     "ja": "A 3-digit lock.",
+     "zh-CN": "A 3-digit lock.",
+     "es": "A 3-digit lock.",
+     "fr": "A 3-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 서랍.",
+     "en": "An empty drawer.",
+     "ja": "An empty drawer.",
+     "zh-CN": "An empty drawer.",
+     "es": "An empty drawer.",
+     "fr": "An empty drawer."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "351",
+    "on_open": [
+     {
+      "give": "brass_key"
+     },
+     {
+      "msg": {
+       "ko": "서랍 안에서 놋쇠 열쇠를 찾았다.",
+       "en": "You find a brass key in the drawer.",
+       "ja": "You find a brass key in the drawer.",
+       "zh-CN": "You find a brass key in the drawer.",
+       "es": "You find a brass key in the drawer.",
+       "fr": "You find a brass key in the drawer."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "raven",
+   "kind": "cage",
+   "room": "top",
+   "pos": [
+    -2.6,
+    0,
+    2.2
+   ],
+   "rot": 30,
+   "name": {
+    "ko": "까마귀 새장",
+    "en": "Raven's cage",
+    "ja": "Raven's cage",
+    "zh-CN": "Raven's cage",
+    "es": "Raven's cage",
+    "fr": "Raven's cage"
+   },
+   "inspect": {
+    "text": {
+     "ko": "새장 안의 까마귀가 고개를 갸웃한다. 말을 걸어 볼까?",
+     "en": "The raven in the cage tilts its head. Maybe talk to it?",
+     "ja": "The raven in the cage tilts its head. Maybe talk to it?",
+     "zh-CN": "The raven in the cage tilts its head. Maybe talk to it?",
+     "es": "The raven in the cage tilts its head. Maybe talk to it?",
+     "fr": "The raven in the cage tilts its head. Maybe talk to it?"
+    }
+   },
+   "talk": [
+    {
+     "id": "r1",
+     "who": "RAVEN",
+     "lines": [
+      {
+       "who": "RAVEN",
+       "text": {
+        "ko": "까악. 18년째 같은 새장이야. 너처럼.",
+        "en": "Caw. Eighteen years in this cage. Just like you.",
+        "ja": "Caw. Eighteen years in this cage. Just like you.",
+        "zh-CN": "Caw. Eighteen years in this cage. Just like you.",
+        "es": "Caw. Eighteen years in this cage. Just like you.",
+        "fr": "Caw. Eighteen years in this cage. Just like you."
+       }
+      },
+      {
+       "who": "RAVEN",
+       "text": {
+        "ko": "문을 열어 주면 마녀의 비밀 하나를 알려 주지.",
+        "en": "Open my door and I'll tell you one of the witch's secrets.",
+        "ja": "Open my door and I'll tell you one of the witch's secrets.",
+        "zh-CN": "Open my door and I'll tell you one of the witch's secrets.",
+        "es": "Open my door and I'll tell you one of the witch's secrets.",
+        "fr": "Open my door and I'll tell you one of the witch's secrets."
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "free",
+       "label": {
+        "ko": "새장 문을 열어 준다",
+        "en": "Open the cage",
+        "ja": "Open the cage",
+        "zh-CN": "Open the cage",
+        "es": "Open the cage",
+        "fr": "Open the cage"
+       },
+       "effects": [
+        {
+         "flag": "freed_raven"
+        },
+        {
+         "anim": "raven"
+        }
+       ],
+       "reply": [
+        {
+         "who": "RAVEN",
+         "text": {
+          "ko": "고마워, 아가씨! 비밀은 양탄자에 있어. 마녀는 바닥 무늬대로 발을 구르지.",
+          "en": "Thank you, miss! The secret is in the rug. The witch stamps out its pattern on the floor.",
+          "ja": "Thank you, miss! The secret is in the rug. The witch stamps out its pattern on the floor.",
+          "zh-CN": "Thank you, miss! The secret is in the rug. The witch stamps out its pattern on the floor.",
+          "es": "Thank you, miss! The secret is in the rug. The witch stamps out its pattern on the floor.",
+          "fr": "Thank you, miss! The secret is in the rug. The witch stamps out its pattern on the floor."
+         }
+        }
+       ]
+      },
+      {
+       "id": "later",
+       "label": {
+        "ko": "나중에",
+        "en": "Not now",
+        "ja": "Not now",
+        "zh-CN": "Not now",
+        "es": "Not now",
+        "fr": "Not now"
+       },
+       "reply": [
+        {
+         "who": "RAVEN",
+         "text": {
+          "ko": "흥. 너도 마녀랑 다를 게 없군.",
+          "en": "Hmph. You're no better than the witch.",
+          "ja": "Hmph. You're no better than the witch.",
+          "zh-CN": "Hmph. You're no better than the witch.",
+          "es": "Hmph. You're no better than the witch.",
+          "fr": "Hmph. You're no better than the witch."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "who": "RAVEN",
+     "needs": [
+      "freed_raven"
+     ],
+     "lines": [
+      {
+       "who": "RAVEN",
+       "text": {
+        "ko": "양탄자 무늬를 따라 북쪽 바닥 문을 열어. 그리고 일기와 편지를 모두 모아 둬. 네가 누군지 알게 될 거야.",
+        "en": "Follow the rug's pattern to open the north trapdoor. And collect every diary and letter — you'll learn who you really are.",
+        "ja": "Follow the rug's pattern to open the north trapdoor. And collect every diary and letter — you'll learn who you really are.",
+        "zh-CN": "Follow the rug's pattern to open the north trapdoor. And collect every diary and letter — you'll learn who you really are.",
+        "es": "Follow the rug's pattern to open the north trapdoor. And collect every diary and letter — you'll learn who you really are.",
+        "fr": "Follow the rug's pattern to open the north trapdoor. And collect every diary and letter — you'll learn who you really are."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wardrobe",
+   "kind": "wardrobe",
+   "room": "top",
+   "pos": [
+    3.05,
+    0,
+    0.8
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "옷장",
+    "en": "Wardrobe",
+    "ja": "Wardrobe",
+    "zh-CN": "Wardrobe",
+    "es": "Wardrobe",
+    "fr": "Wardrobe"
+   },
+   "inspect": {
+    "hint_code": "T2",
+    "text": {
+     "ko": "잠긴 옷장. 작은 놋쇠 열쇠 구멍.",
+     "en": "A locked wardrobe with a small brass keyhole.",
+     "ja": "A locked wardrobe with a small brass keyhole.",
+     "zh-CN": "A locked wardrobe with a small brass keyhole.",
+     "es": "A locked wardrobe with a small brass keyhole.",
+     "fr": "A locked wardrobe with a small brass keyhole."
+    },
+    "open_text": {
+     "ko": "옷장 안쪽에 쪽지: '마녀는 시계가 멈춘 그 시각에 돌아온다.'",
+     "en": "A note inside: 'The witch returns at the hour the clock stopped.'",
+     "ja": "A note inside: 'The witch returns at the hour the clock stopped.'",
+     "zh-CN": "A note inside: 'The witch returns at the hour the clock stopped.'",
+     "es": "A note inside: 'The witch returns at the hour the clock stopped.'",
+     "fr": "A note inside: 'The witch returns at the hour the clock stopped.'"
+    }
+   },
+   "use": {
+    "item": "brass_key",
+    "on_use": [
+     {
+      "give": "silk_ribbon"
+     },
+     {
+      "msg": {
+       "ko": "옷장이 열렸다. 비단 리본과 쪽지 한 장.",
+       "en": "The wardrobe opens: a silk ribbon and a note.",
+       "ja": "The wardrobe opens: a silk ribbon and a note.",
+       "zh-CN": "The wardrobe opens: a silk ribbon and a note.",
+       "es": "The wardrobe opens: a silk ribbon and a note.",
+       "fr": "The wardrobe opens: a silk ribbon and a note."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bed",
+   "kind": "bed",
+   "room": "top",
+   "pos": [
+    2.2,
+    0,
+    -2.3
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "침대",
+    "en": "Bed",
+    "ja": "Bed",
+    "zh-CN": "Bed",
+    "es": "Bed",
+    "fr": "Bed"
+   },
+   "model": "GothicBed_01",
+   "fit": [
+    1.5,
+    1.6,
+    2.1
+   ],
+   "inspect": {
+    "text": {
+     "ko": "작은 침대. 시트를 벗겨 낼 수 있을 것 같다.",
+     "en": "A small bed. You could pull the sheet off.",
+     "ja": "A small bed. You could pull the sheet off.",
+     "zh-CN": "A small bed. You could pull the sheet off.",
+     "es": "A small bed. You could pull the sheet off.",
+     "fr": "A small bed. You could pull the sheet off."
+    }
+   }
+  },
+  {
+   "id": "sheet",
+   "kind": "pickup",
+   "room": "top",
+   "pos": [
+    2.2,
+    0.62,
+    -2.1
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "침대 시트",
+    "en": "Bedsheet",
+    "ja": "Bedsheet",
+    "zh-CN": "Bedsheet",
+    "es": "Bedsheet",
+    "fr": "Bedsheet"
+   },
+   "model_kind": "cloth",
+   "inspect": {
+    "text": {
+     "ko": "길고 얇은 시트.",
+     "en": "A long, thin sheet.",
+     "ja": "A long, thin sheet.",
+     "zh-CN": "A long, thin sheet.",
+     "es": "A long, thin sheet.",
+     "fr": "A long, thin sheet."
+    }
+   },
+   "pickup": {
+    "item": "bedsheet"
+   }
+  },
+  {
+   "id": "rug",
+   "kind": "rug",
+   "room": "top",
+   "pos": [
+    0,
+    0,
+    0.2
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "양탄자",
+    "en": "Rug",
+    "ja": "Rug",
+    "zh-CN": "Rug",
+    "es": "Rug",
+    "fr": "Rug"
+   },
+   "inspect": {
+    "hint_code": "T2",
+    "text": {
+     "ko": "화살표 무늬가 수놓인 양탄자: ↑ ↑ → ↓",
+     "en": "A rug embroidered with arrows: ↑ ↑ → ↓",
+     "ja": "A rug embroidered with arrows: ↑ ↑ → ↓",
+     "zh-CN": "A rug embroidered with arrows: ↑ ↑ → ↓",
+     "es": "A rug embroidered with arrows: ↑ ↑ → ↓",
+     "fr": "A rug embroidered with arrows: ↑ ↑ → ↓"
+    }
+   }
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "room": "top",
+   "pos": [
+    0,
+    2.0,
+    3.45
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "둥근 창",
+    "en": "Round window",
+    "ja": "Round window",
+    "zh-CN": "Round window",
+    "es": "Round window",
+    "fr": "Round window"
+   },
+   "inspect": {
+    "text": {
+     "ko": "너무 높다. 여기서 뛰어내릴 순 없다. 아래로 가는 다른 길을 찾자.",
+     "en": "Far too high to jump. Find another way down.",
+     "ja": "Far too high to jump. Find another way down.",
+     "zh-CN": "Far too high to jump. Find another way down.",
+     "es": "Far too high to jump. Find another way down.",
+     "fr": "Far too high to jump. Find another way down."
+    }
+   }
+  },
+  {
+   "id": "trapdoor",
+   "kind": "door",
+   "room": "top",
+   "pos": [
+    -1.5,
+    0,
+    -3.45
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "북쪽 바닥 문",
+    "en": "North trapdoor",
+    "ja": "North trapdoor",
+    "zh-CN": "North trapdoor",
+    "es": "North trapdoor",
+    "fr": "North trapdoor"
+   },
+   "inspect": {
+    "hint_code": "T2",
+    "text": {
+     "ko": "벽 아래 숨겨진 낮은 문. 방향 자물쇠가 달려 있다.",
+     "en": "A low hidden door at the base of the wall, with a direction lock.",
+     "ja": "A low hidden door at the base of the wall, with a direction lock.",
+     "zh-CN": "A low hidden door at the base of the wall, with a direction lock.",
+     "es": "A low hidden door at the base of the wall, with a direction lock.",
+     "fr": "A low hidden door at the base of the wall, with a direction lock."
+    }
+   },
+   "lock": {
+    "type": "direction",
+    "length": 4,
+    "answer": "UURD",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "thunder",
+       "lights": "flash",
+       "shake": 0.6
+      }
+     },
+     {
+      "scene": "stairs"
+     },
+     {
+      "goto": {
+       "pos": [
+        20,
+        2.0
+       ],
+       "yaw": 0
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     20,
+     2.0
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "back_up",
+   "kind": "door",
+   "room": "stairs",
+   "pos": [
+    20,
+    0,
+    2.95
+   ],
+   "rot": 180,
+   "name": {
+    "ko": "꼭대기 방으로",
+    "en": "Back to the top room",
+    "ja": "Back to the top room",
+    "zh-CN": "Back to the top room",
+    "es": "Back to the top room",
+    "fr": "Back to the top room"
+   },
+   "goto": {
+    "pos": [
+     -1.5,
+     -2.2
+    ],
+    "yaw": 180
+   },
+   "inspect": {
+    "text": {
+     "ko": "꼭대기 방으로 돌아가는 계단.",
+     "en": "Stairs back up to the top room.",
+     "ja": "Stairs back up to the top room.",
+     "zh-CN": "Stairs back up to the top room.",
+     "es": "Stairs back up to the top room.",
+     "fr": "Stairs back up to the top room."
+    }
+   }
+  },
+  {
+   "id": "clock",
+   "kind": "grandfather_clock",
+   "room": "stairs",
+   "pos": [
+    18.0,
+    0,
+    -2.75
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "괘종시계",
+    "en": "Grandfather clock",
+    "ja": "Grandfather clock",
+    "zh-CN": "Grandfather clock",
+    "es": "Grandfather clock",
+    "fr": "Grandfather clock"
+   },
+   "model": "vintage_grandfather_clock_01",
+   "fit": [
+    0.6,
+    2.1,
+    0.45
+   ],
+   "inspect": {
+    "hint_code": "T3",
+    "text": {
+     "ko": "멈춘 시계. 바늘이 8시 20분을 가리킨다.",
+     "en": "A stopped clock. The hands point to 8:20.",
+     "ja": "A stopped clock. The hands point to 8:20.",
+     "zh-CN": "A stopped clock. The hands point to 8:20.",
+     "es": "A stopped clock. The hands point to 8:20.",
+     "fr": "A stopped clock. The hands point to 8:20."
+    }
+   },
+   "clock": "08:20"
+  },
+  {
+   "id": "chest",
+   "kind": "chest",
+   "room": "stairs",
+   "pos": [
+    22.2,
+    0,
+    -2.2
+   ],
+   "rot": 200,
+   "name": {
+    "ko": "궤짝",
+    "en": "Chest",
+    "ja": "Chest",
+    "zh-CN": "Chest",
+    "es": "Chest",
+    "fr": "Chest"
+   },
+   "inspect": {
+    "hint_code": "T3",
+    "text": {
+     "ko": "무거운 궤짝. 네 자리 숫자 자물쇠.",
+     "en": "A heavy chest with a 4-digit lock.",
+     "ja": "A heavy chest with a 4-digit lock.",
+     "zh-CN": "A heavy chest with a 4-digit lock.",
+     "es": "A heavy chest with a 4-digit lock.",
+     "fr": "A heavy chest with a 4-digit lock."
+    },
+    "open_text": {
+     "ko": "빈 궤짝.",
+     "en": "An empty chest.",
+     "ja": "An empty chest.",
+     "zh-CN": "An empty chest.",
+     "es": "An empty chest.",
+     "fr": "An empty chest."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "0820",
+    "on_open": [
+     {
+      "give": "iron_hook"
+     },
+     {
+      "msg": {
+       "ko": "궤짝 안에 쇠 갈고리가 있다.",
+       "en": "Inside the chest is an iron hook.",
+       "ja": "Inside the chest is an iron hook.",
+       "zh-CN": "Inside the chest is an iron hook.",
+       "es": "Inside the chest is an iron hook.",
+       "fr": "Inside the chest is an iron hook."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "portrait",
+   "kind": "painting",
+   "room": "stairs",
+   "pos": [
+    20,
+    1.7,
+    -2.95
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "마녀의 초상화",
+    "en": "Portrait of the witch",
+    "ja": "Portrait of the witch",
+    "zh-CN": "Portrait of the witch",
+    "es": "Portrait of the witch",
+    "fr": "Portrait of the witch"
+   },
+   "inspect": {
+    "hint_code": "T4",
+    "text": {
+     "ko": "액자 아래 금박 글씨: '모든 것은 그날 밤, 한 줌의 풀에서 시작되었다.' 그 밤이 언제였는지는 편지에 적혀 있을 것 같다.",
+     "en": "Gold letters under the frame: 'It all began that night, with a handful of herbs.' The letter might say which night.",
+     "ja": "Gold letters under the frame: 'It all began that night, with a handful of herbs.' The letter might say which night.",
+     "zh-CN": "Gold letters under the frame: 'It all began that night, with a handful of herbs.' The letter might say which night.",
+     "es": "Gold letters under the frame: 'It all began that night, with a handful of herbs.' The letter might say which night.",
+     "fr": "Gold letters under the frame: 'It all began that night, with a handful of herbs.' The letter might say which night."
+    }
+   }
+  },
+  {
+   "id": "witch_letter",
+   "kind": "note",
+   "room": "stairs",
+   "pos": [
+    22.4,
+    0.78,
+    1.0
+   ],
+   "rot": 20,
+   "name": {
+    "ko": "봉인된 편지",
+    "en": "A sealed letter",
+    "ja": "A sealed letter",
+    "zh-CN": "A sealed letter",
+    "es": "A sealed letter",
+    "fr": "A sealed letter"
+   },
+   "diary": "d_witch",
+   "inspect": {
+    "hint_code": "T4",
+    "text": {
+     "ko": "마녀의 봉인이 깨진 편지다.",
+     "en": "A letter with the witch's seal broken.",
+     "ja": "A letter with the witch's seal broken.",
+     "zh-CN": "A letter with the witch's seal broken.",
+     "es": "A letter with the witch's seal broken.",
+     "fr": "A letter with the witch's seal broken."
+    }
+   }
+  },
+  {
+   "id": "seed_table",
+   "kind": "table",
+   "room": "stairs",
+   "pos": [
+    22.2,
+    0,
+    1.0
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "작은 탁자",
+    "en": "Small table",
+    "ja": "Small table",
+    "zh-CN": "Small table",
+    "es": "Small table",
+    "fr": "Small table"
+   },
+   "model": "round_wooden_table_01",
+   "fit": [
+    0.9,
+    0.78,
+    0.9
+   ],
+   "inspect": {
+    "text": {
+     "ko": "탁자 위에 씨앗 봉투가 있다. 'RAMPION'이라고 적혀 있다.",
+     "en": "A seed packet lies on the table, labeled 'RAMPION'.",
+     "ja": "A seed packet lies on the table, labeled 'RAMPION'.",
+     "zh-CN": "A seed packet lies on the table, labeled 'RAMPION'.",
+     "es": "A seed packet lies on the table, labeled 'RAMPION'.",
+     "fr": "A seed packet lies on the table, labeled 'RAMPION'."
+    }
+   }
+  },
+  {
+   "id": "cellar_door",
+   "kind": "door",
+   "room": "stairs",
+   "pos": [
+    17.05,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "지하로 가는 문",
+    "en": "Door to the cellar",
+    "ja": "Door to the cellar",
+    "zh-CN": "Door to the cellar",
+    "es": "Door to the cellar",
+    "fr": "Door to the cellar"
+   },
+   "inspect": {
+    "hint_code": "T4",
+    "text": {
+     "ko": "철문에 네 자리 숫자 자물쇠: [월 월 일 일]",
+     "en": "An iron door with a 4-digit lock: [M M D D]",
+     "ja": "An iron door with a 4-digit lock: [M M D D]",
+     "zh-CN": "An iron door with a 4-digit lock: [M M D D]",
+     "es": "An iron door with a 4-digit lock: [M M D D]",
+     "fr": "An iron door with a 4-digit lock: [M M D D]"
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 4,
+    "answer": "0327",
+    "on_open": [
+     {
+      "scene": "cellar"
+     },
+     {
+      "goto": {
+       "pos": [
+        43.2,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     43.2,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_stairs",
+   "kind": "door",
+   "room": "cellar",
+   "pos": [
+    44.45,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "계단으로",
+    "en": "Back to the stairs",
+    "ja": "Back to the stairs",
+    "zh-CN": "Back to the stairs",
+    "es": "Back to the stairs",
+    "fr": "Back to the stairs"
+   },
+   "goto": {
+    "pos": [
+     18.2,
+     0
+    ],
+    "yaw": -90
+   },
+   "inspect": {
+    "text": {
+     "ko": "나선 계단으로 올라가는 문.",
+     "en": "The door back up to the spiral stairs.",
+     "ja": "The door back up to the spiral stairs.",
+     "zh-CN": "The door back up to the spiral stairs.",
+     "es": "The door back up to the spiral stairs.",
+     "fr": "The door back up to the spiral stairs."
+    }
+   }
+  },
+  {
+   "id": "herb_book",
+   "kind": "book",
+   "room": "cellar",
+   "pos": [
+    39.2,
+    0.8,
+    1.9
+   ],
+   "rot": -20,
+   "name": {
+    "ko": "약초 처방집",
+    "en": "Herbal recipe book",
+    "ja": "Herbal recipe book",
+    "zh-CN": "Herbal recipe book",
+    "es": "Herbal recipe book",
+    "fr": "Herbal recipe book"
+   },
+   "inspect": {
+    "hint_code": "T5",
+    "text": {
+     "ko": "'달빛풀 2잎, 햇살풀 4잎, 별꽃 7송이. 이 순서로 넣을 것.'",
+     "en": "'Moonleaf ×2, sunleaf ×4, starflower ×7. Add them in that order.'",
+     "ja": "'Moonleaf ×2, sunleaf ×4, starflower ×7. Add them in that order.'",
+     "zh-CN": "'Moonleaf ×2, sunleaf ×4, starflower ×7. Add them in that order.'",
+     "es": "'Moonleaf ×2, sunleaf ×4, starflower ×7. Add them in that order.'",
+     "fr": "'Moonleaf ×2, sunleaf ×4, starflower ×7. Add them in that order.'"
+    }
+   }
+  },
+  {
+   "id": "herb_table",
+   "kind": "table",
+   "room": "cellar",
+   "pos": [
+    39.2,
+    0,
+    1.9
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "작업대",
+    "en": "Workbench",
+    "ja": "Workbench",
+    "zh-CN": "Workbench",
+    "es": "Workbench",
+    "fr": "Workbench"
+   },
+   "model": "WoodenTable_03",
+   "fit": [
+    1.6,
+    0.8,
+    0.9
+   ],
+   "inspect": {
+    "text": {
+     "ko": "약초를 손질하던 작업대.",
+     "en": "A workbench for preparing herbs.",
+     "ja": "A workbench for preparing herbs.",
+     "zh-CN": "A workbench for preparing herbs.",
+     "es": "A workbench for preparing herbs.",
+     "fr": "A workbench for preparing herbs."
+    }
+   }
+  },
+  {
+   "id": "herb_cabinet",
+   "kind": "cabinet",
+   "room": "cellar",
+   "pos": [
+    41.6,
+    0,
+    -3.1
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "약초장",
+    "en": "Herb cabinet",
+    "ja": "Herb cabinet",
+    "zh-CN": "Herb cabinet",
+    "es": "Herb cabinet",
+    "fr": "Herb cabinet"
+   },
+   "inspect": {
+    "hint_code": "T5",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠가 달린 약초장.",
+     "en": "An herb cabinet with a 3-digit lock.",
+     "ja": "An herb cabinet with a 3-digit lock.",
+     "zh-CN": "An herb cabinet with a 3-digit lock.",
+     "es": "An herb cabinet with a 3-digit lock.",
+     "fr": "An herb cabinet with a 3-digit lock."
+    },
+    "open_text": {
+     "ko": "약병들이 늘어서 있다.",
+     "en": "Rows of potion bottles.",
+     "ja": "Rows of potion bottles.",
+     "zh-CN": "Rows of potion bottles.",
+     "es": "Rows of potion bottles.",
+     "fr": "Rows of potion bottles."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "247",
+    "on_open": [
+     {
+      "give": "oil_flask"
+     },
+     {
+      "msg": {
+       "ko": "약초장 안에서 등잔 기름을 찾았다.",
+       "en": "You find a flask of lamp oil in the cabinet.",
+       "ja": "You find a flask of lamp oil in the cabinet.",
+       "zh-CN": "You find a flask of lamp oil in the cabinet.",
+       "es": "You find a flask of lamp oil in the cabinet.",
+       "fr": "You find a flask of lamp oil in the cabinet."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "candelabra",
+   "kind": "candelabra",
+   "room": "cellar",
+   "pos": [
+    38.0,
+    0,
+    -2.9
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "꺼진 촛대",
+    "en": "Unlit candelabra",
+    "ja": "Unlit candelabra",
+    "zh-CN": "Unlit candelabra",
+    "es": "Unlit candelabra",
+    "fr": "Unlit candelabra"
+   },
+   "inspect": {
+    "hint_code": "T6",
+    "text": {
+     "ko": "기름이 말라 버린 큰 촛대.",
+     "en": "A large candelabra, its oil long dried up.",
+     "ja": "A large candelabra, its oil long dried up.",
+     "zh-CN": "A large candelabra, its oil long dried up.",
+     "es": "A large candelabra, its oil long dried up.",
+     "fr": "A large candelabra, its oil long dried up."
+    }
+   },
+   "use": {
+    "item": "oil_flask",
+    "on_use": [
+     {
+      "fx": {
+       "sound": "whisper"
+      }
+     },
+     {
+      "reveal": "wall_marks"
+     },
+     {
+      "reveal": "old_barrel"
+     },
+     {
+      "flag": "cellar_lit"
+     },
+     {
+      "msg": {
+       "ko": "촛대에 불이 붙자 벽에 긁힌 숫자와, 구석의 낡은 통이 드러났다.",
+       "en": "As the candelabra flares up, scratched numbers appear on the wall — and an old barrel in the corner.",
+       "ja": "As the candelabra flares up, scratched numbers appear on the wall — and an old barrel in the corner.",
+       "zh-CN": "As the candelabra flares up, scratched numbers appear on the wall — and an old barrel in the corner.",
+       "es": "As the candelabra flares up, scratched numbers appear on the wall — and an old barrel in the corner.",
+       "fr": "As the candelabra flares up, scratched numbers appear on the wall — and an old barrel in the corner."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "wall_marks",
+   "kind": "wall_text",
+   "room": "cellar",
+   "pos": [
+    40.5,
+    1.6,
+    -3.45
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "긁힌 자국",
+    "en": "Scratch marks",
+    "ja": "Scratch marks",
+    "zh-CN": "Scratch marks",
+    "es": "Scratch marks",
+    "fr": "Scratch marks"
+   },
+   "hidden": true,
+   "text": "4 · 1 · 9",
+   "inspect": {
+    "hint_code": "T6",
+    "text": {
+     "ko": "손톱으로 긁은 듯한 숫자: 4 · 1 · 9 — 그 아래 작게 '정원'.",
+     "en": "Numbers scratched as if by fingernails: 4 · 1 · 9 — below, small: 'garden'.",
+     "ja": "Numbers scratched as if by fingernails: 4 · 1 · 9 — below, small: 'garden'.",
+     "zh-CN": "Numbers scratched as if by fingernails: 4 · 1 · 9 — below, small: 'garden'.",
+     "es": "Numbers scratched as if by fingernails: 4 · 1 · 9 — below, small: 'garden'.",
+     "fr": "Numbers scratched as if by fingernails: 4 · 1 · 9 — below, small: 'garden'."
+    }
+   }
+  },
+  {
+   "id": "old_barrel",
+   "kind": "barrel",
+   "room": "cellar",
+   "pos": [
+    36.3,
+    0,
+    2.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "낡은 통",
+    "en": "Old barrel",
+    "ja": "Old barrel",
+    "zh-CN": "Old barrel",
+    "es": "Old barrel",
+    "fr": "Old barrel"
+   },
+   "hidden": true,
+   "model": "Barrel_01",
+   "fit": [
+    0.7,
+    0.95,
+    0.7
+   ],
+   "inspect": {
+    "text": {
+     "ko": "뚜껑 틈에 편지 한 장이 끼어 있다.",
+     "en": "A letter is wedged under the lid.",
+     "ja": "A letter is wedged under the lid.",
+     "zh-CN": "A letter is wedged under the lid.",
+     "es": "A letter is wedged under the lid.",
+     "fr": "A letter is wedged under the lid."
+    },
+    "on_inspect": [
+     {
+      "reveal": "prince_letter"
+     }
+    ]
+   }
+  },
+  {
+   "id": "prince_letter",
+   "kind": "note",
+   "room": "cellar",
+   "pos": [
+    36.3,
+    0.98,
+    2.6
+   ],
+   "rot": 40,
+   "name": {
+    "ko": "구겨진 편지",
+    "en": "A crumpled letter",
+    "ja": "A crumpled letter",
+    "zh-CN": "A crumpled letter",
+    "es": "A crumpled letter",
+    "fr": "A crumpled letter"
+   },
+   "hidden": true,
+   "diary": "d_prince",
+   "inspect": {
+    "text": {
+     "ko": "누군가 성벽 너머에서 던져 넣은 편지다.",
+     "en": "A letter someone threw over the wall.",
+     "ja": "A letter someone threw over the wall.",
+     "zh-CN": "A letter someone threw over the wall.",
+     "es": "A letter someone threw over the wall.",
+     "fr": "A letter someone threw over the wall."
+    }
+   }
+  },
+  {
+   "id": "garden_door",
+   "kind": "door",
+   "room": "cellar",
+   "pos": [
+    35.55,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "정원으로 가는 문",
+    "en": "Door to the garden",
+    "ja": "Door to the garden",
+    "zh-CN": "Door to the garden",
+    "es": "Door to the garden",
+    "fr": "Door to the garden"
+   },
+   "inspect": {
+    "hint_code": "T6",
+    "text": {
+     "ko": "세 자리 숫자 자물쇠.",
+     "en": "A 3-digit lock.",
+     "ja": "A 3-digit lock.",
+     "zh-CN": "A 3-digit lock.",
+     "es": "A 3-digit lock.",
+     "fr": "A 3-digit lock."
+    }
+   },
+   "lock": {
+    "type": "digits",
+    "length": 3,
+    "answer": "419",
+    "on_open": [
+     {
+      "fx": {
+       "sound": "creak"
+      }
+     },
+     {
+      "scene": "garden"
+     },
+     {
+      "goto": {
+       "pos": [
+        64,
+        0
+       ],
+       "yaw": 90
+      }
+     }
+    ]
+   },
+   "goto": {
+    "pos": [
+     64,
+     0
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "back_cellar",
+   "kind": "door",
+   "room": "garden",
+   "pos": [
+    64.95,
+    0,
+    0
+   ],
+   "rot": -90,
+   "name": {
+    "ko": "지하 창고로",
+    "en": "Back to the cellar",
+    "ja": "Back to the cellar",
+    "zh-CN": "Back to the cellar",
+    "es": "Back to the cellar",
+    "fr": "Back to the cellar"
+   },
+   "goto": {
+    "pos": [
+     36.6,
+     0
+    ],
+    "yaw": -90
+   },
+   "inspect": {
+    "text": {
+     "ko": "지하 창고로 내려가는 문.",
+     "en": "The door down to the cellar.",
+     "ja": "The door down to the cellar.",
+     "zh-CN": "The door down to the cellar.",
+     "es": "The door down to the cellar.",
+     "fr": "The door down to the cellar."
+    }
+   }
+  },
+  {
+   "id": "grimoire",
+   "kind": "book",
+   "room": "garden",
+   "pos": [
+    60,
+    1.05,
+    -3.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "마녀의 마법서",
+    "en": "The witch's grimoire",
+    "ja": "The witch's grimoire",
+    "zh-CN": "The witch's grimoire",
+    "es": "The witch's grimoire",
+    "fr": "The witch's grimoire"
+   },
+   "inspect": {
+    "text": {
+     "ko": "제단 위에 놓인 검은 마법서. 손을 대면 따뜻한 힘이 느껴진다.",
+     "en": "A black grimoire on the altar. A warm power hums when you touch it.",
+     "ja": "A black grimoire on the altar. A warm power hums when you touch it.",
+     "zh-CN": "A black grimoire on the altar. A warm power hums when you touch it.",
+     "es": "A black grimoire on the altar. A warm power hums when you touch it.",
+     "fr": "A black grimoire on the altar. A warm power hums when you touch it."
+    }
+   },
+   "talk": [
+    {
+     "id": "g1",
+     "who": "NARR",
+     "lines": [
+      {
+       "who": "NARR",
+       "text": {
+        "ko": "마법서가 속삭인다. '나를 데려가. 그러면 다시는 누구에게도 갇히지 않을 거야.'",
+        "en": "The grimoire whispers: 'Take me, and no one will ever lock you away again.'",
+        "ja": "The grimoire whispers: 'Take me, and no one will ever lock you away again.'",
+        "zh-CN": "The grimoire whispers: 'Take me, and no one will ever lock you away again.'",
+        "es": "The grimoire whispers: 'Take me, and no one will ever lock you away again.'",
+        "fr": "The grimoire whispers: 'Take me, and no one will ever lock you away again.'"
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "take",
+       "label": {
+        "ko": "마법서를 챙긴다",
+        "en": "Take the grimoire",
+        "ja": "Take the grimoire",
+        "zh-CN": "Take the grimoire",
+        "es": "Take the grimoire",
+        "fr": "Take the grimoire"
+       },
+       "effects": [
+        {
+         "flag": "took_grimoire"
+        },
+        {
+         "remove": "grimoire"
+        }
+       ],
+       "reply": [
+        {
+         "who": "NARR",
+         "text": {
+          "ko": "마법서를 품에 안자 손끝이 서늘해진다.",
+          "en": "You hold it close. Your fingertips turn cold.",
+          "ja": "You hold it close. Your fingertips turn cold.",
+          "zh-CN": "You hold it close. Your fingertips turn cold.",
+          "es": "You hold it close. Your fingertips turn cold.",
+          "fr": "You hold it close. Your fingertips turn cold."
+         }
+        }
+       ]
+      },
+      {
+       "id": "leave",
+       "label": {
+        "ko": "그대로 둔다",
+        "en": "Leave it",
+        "ja": "Leave it",
+        "zh-CN": "Leave it",
+        "es": "Leave it",
+        "fr": "Leave it"
+       },
+       "reply": [
+        {
+         "who": "GIRL",
+         "text": {
+          "ko": "필요 없어. 난 마녀처럼 살지 않을 거야.",
+          "en": "I don't need it. I won't live like her.",
+          "ja": "I don't need it. I won't live like her.",
+          "zh-CN": "I don't need it. I won't live like her.",
+          "es": "I don't need it. I won't live like her.",
+          "fr": "I don't need it. I won't live like her."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "altar",
+   "kind": "altar",
+   "room": "garden",
+   "pos": [
+    60,
+    0,
+    -3.6
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "돌 제단",
+    "en": "Stone altar",
+    "ja": "Stone altar",
+    "zh-CN": "Stone altar",
+    "es": "Stone altar",
+    "fr": "Stone altar"
+   },
+   "inspect": {
+    "text": {
+     "ko": "이끼 낀 돌 제단.",
+     "en": "A mossy stone altar.",
+     "ja": "A mossy stone altar.",
+     "zh-CN": "A mossy stone altar.",
+     "es": "A mossy stone altar.",
+     "fr": "A mossy stone altar."
+    }
+   },
+   "talk": [
+    {
+     "id": "g_back",
+     "who": "NARR",
+     "needs": [
+      "took_grimoire"
+     ],
+     "lines": [
+      {
+       "who": "NARR",
+       "text": {
+        "ko": "품속의 마법서가 점점 무거워진다. 제단의 빈자리가 눈에 밟힌다.",
+        "en": "The grimoire grows heavier in your arms. The empty altar keeps catching your eye.",
+        "ja": "The grimoire grows heavier in your arms. The empty altar keeps catching your eye.",
+        "zh-CN": "The grimoire grows heavier in your arms. The empty altar keeps catching your eye.",
+        "es": "The grimoire grows heavier in your arms. The empty altar keeps catching your eye.",
+        "fr": "The grimoire grows heavier in your arms. The empty altar keeps catching your eye."
+       }
+      }
+     ],
+     "choices": [
+      {
+       "id": "redeem",
+       "label": {
+        "ko": "마법서를 제단에 돌려놓는다",
+        "en": "Return the grimoire to the altar",
+        "ja": "Return the grimoire to the altar",
+        "zh-CN": "Return the grimoire to the altar",
+        "es": "Return the grimoire to the altar",
+        "fr": "Return the grimoire to the altar"
+       },
+       "effects": [
+        {
+         "unflag": "took_grimoire"
+        }
+       ],
+       "reply": [
+        {
+         "who": "GIRL",
+         "text": {
+          "ko": "필요 없어. 난 내 힘으로 나갈 거야.",
+          "en": "I don't need it. I'll get out on my own.",
+          "ja": "I don't need it. I'll get out on my own.",
+          "zh-CN": "I don't need it. I'll get out on my own.",
+          "es": "I don't need it. I'll get out on my own.",
+          "fr": "I don't need it. I'll get out on my own."
+         }
+        }
+       ]
+      },
+      {
+       "id": "not_now",
+       "label": {
+        "ko": "아직은…",
+        "en": "Not yet…",
+        "ja": "Not yet…",
+        "zh-CN": "Not yet…",
+        "es": "Not yet…",
+        "fr": "Not yet…"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rampion_bed",
+   "kind": "petals",
+   "room": "garden",
+   "pos": [
+    61.5,
+    0.02,
+    1.5
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "라푼첼 풀밭",
+    "en": "Rampion bed",
+    "ja": "Rampion bed",
+    "zh-CN": "Rampion bed",
+    "es": "Rampion bed",
+    "fr": "Rampion bed"
+   },
+   "inspect": {
+    "text": {
+     "ko": "보랏빛 라푼첼 풀이 가득하다. 모든 이야기가 이 풀에서 시작되었다.",
+     "en": "Purple rampion everywhere. The whole story began with this herb.",
+     "ja": "Purple rampion everywhere. The whole story began with this herb.",
+     "zh-CN": "Purple rampion everywhere. The whole story began with this herb.",
+     "es": "Purple rampion everywhere. The whole story began with this herb.",
+     "fr": "Purple rampion everywhere. The whole story began with this herb."
+    }
+   }
+  },
+  {
+   "id": "garden_gate",
+   "kind": "bars",
+   "room": "garden",
+   "pos": [
+    55.1,
+    0,
+    0
+   ],
+   "rot": 90,
+   "name": {
+    "ko": "성벽 문",
+    "en": "Garden gate",
+    "ja": "Garden gate",
+    "zh-CN": "Garden gate",
+    "es": "Garden gate",
+    "fr": "Garden gate"
+   },
+   "inspect": {
+    "hint_code": "T7",
+    "text": {
+     "ko": "녹슨 쇠창살 문은 꿈쩍도 않는다. 하지만 성벽 위쪽엔 무언가 걸 만한 돌출부가 있다.",
+     "en": "The rusted gate won't budge — but there's a ledge at the top of the wall to hook onto.",
+     "ja": "The rusted gate won't budge — but there's a ledge at the top of the wall to hook onto.",
+     "zh-CN": "The rusted gate won't budge — but there's a ledge at the top of the wall to hook onto.",
+     "es": "The rusted gate won't budge — but there's a ledge at the top of the wall to hook onto.",
+     "fr": "The rusted gate won't budge — but there's a ledge at the top of the wall to hook onto."
+    }
+   },
+   "talk": [
+    {
+     "id": "p1",
+     "who": "PRINCE",
+     "lines": [
+      {
+       "who": "PRINCE",
+       "text": {
+        "ko": "성벽 위로 밧줄을 걸 수 있다면, 반대편에서 내가 잡아 줄게요.",
+        "en": "If you can hook a rope over the wall, I'll catch it on this side.",
+        "ja": "If you can hook a rope over the wall, I'll catch it on this side.",
+        "zh-CN": "If you can hook a rope over the wall, I'll catch it on this side.",
+        "es": "If you can hook a rope over the wall, I'll catch it on this side.",
+        "fr": "If you can hook a rope over the wall, I'll catch it on this side."
+       }
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "who": "PRINCE",
+     "needs": [
+      "d_prince"
+     ],
+     "lines": [
+      {
+       "who": "PRINCE",
+       "text": {
+        "ko": "제 편지를… 읽었군요. 오늘 밤에도 왕국은 등불을 띄웠어요. 당신을 위해서.",
+        "en": "You… read my letter. The kingdom lit its lanterns again tonight. For you.",
+        "ja": "You… read my letter. The kingdom lit its lanterns again tonight. For you.",
+        "zh-CN": "You… read my letter. The kingdom lit its lanterns again tonight. For you.",
+        "es": "You… read my letter. The kingdom lit its lanterns again tonight. For you.",
+        "fr": "You… read my letter. The kingdom lit its lanterns again tonight. For you."
+       }
+      }
+     ]
+    }
+   ],
+   "use": {
+    "item": "rope_hook",
+    "on_use": [
+     {
+      "escape": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "tower_box",
+   "kind": "puzzle_box",
+   "room": "stairs",
+   "pos": [
+    18.3,
+    0,
+    2.3
+   ],
+   "rot": 30,
+   "name": {
+    "ko": "놋쇠 고리 상자",
+    "en": "Brass-ring box",
+    "ja": "Brass-ring box",
+    "zh-CN": "Brass-ring box",
+    "es": "Brass-ring box",
+    "fr": "Brass-ring box"
+   },
+   "back_text": {
+    "ko": "옆면 ①: ← → ←   옆면 ②: '탑에서 맞은 생일의 수'   밑면 ③: '멈춘 시계가 가리킨 분'",
+    "en": "Side ①: ← → ←   Side ②: 'birthdays spent in the tower'   Bottom ③: 'the minute the stopped clock shows'",
+    "ja": "Side ①: ← → ←   Side ②: 'birthdays spent in the tower'   Bottom ③: 'the minute the stopped clock shows'",
+    "zh-CN": "Side ①: ← → ←   Side ②: 'birthdays spent in the tower'   Bottom ③: 'the minute the stopped clock shows'",
+    "es": "Side ①: ← → ←   Side ②: 'birthdays spent in the tower'   Bottom ③: 'the minute the stopped clock shows'",
+    "fr": "Side ①: ← → ←   Side ②: 'birthdays spent in the tower'   Bottom ③: 'the minute the stopped clock shows'"
+   },
+   "diary_after": "d_lullaby",
+   "inspect": {
+    "text": {
+     "ko": "여러 겹의 장치가 맞물린 상자. 옆면과 밑면에 무언가 새겨져 있다. 돌려 보자.",
+     "en": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "ja": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "zh-CN": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "es": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around.",
+     "fr": "A box of interlocking mechanisms. Something is engraved on its sides and bottom — turn it around."
+    },
+    "open_text": {
+     "ko": "비어 있는 상자. 장치들이 모두 풀려 있다.",
+     "en": "An empty box, every mechanism released.",
+     "ja": "An empty box, every mechanism released.",
+     "zh-CN": "An empty box, every mechanism released.",
+     "es": "An empty box, every mechanism released.",
+     "fr": "An empty box, every mechanism released."
+    }
+   },
+   "lock": {
+    "stages": [
+     {
+      "type": "direction",
+      "length": 3,
+      "answer": "LRL",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "18",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     },
+     {
+      "type": "digits",
+      "length": 2,
+      "answer": "20",
+      "on_stage": [
+       {
+        "fx": {
+         "sound": "chime"
+        }
+       }
+      ]
+     }
+    ],
+    "on_open": [
+     {
+      "reveal": "d_lullaby_note"
+     },
+     {
+      "fx": {
+       "sound": "chime",
+       "lights": "flash"
+      }
+     },
+     {
+      "msg": {
+       "ko": "마지막 고리가 맞물리자 뚜껑이 스르르 열렸다. 안에 쪽지가 있다!",
+       "en": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "ja": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "zh-CN": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "es": "The last ring clicks into place and the lid glides open. There's a note inside!",
+       "fr": "The last ring clicks into place and the lid glides open. There's a note inside!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d_lullaby_note",
+   "kind": "note",
+   "room": "stairs",
+   "pos": [
+    18.3,
+    0.33,
+    2.3
+   ],
+   "rot": 0,
+   "name": {
+    "ko": "상자 속 쪽지",
+    "en": "Note from the box",
+    "ja": "Note from the box",
+    "zh-CN": "Note from the box",
+    "es": "Note from the box",
+    "fr": "Note from the box"
+   },
+   "hidden": true,
+   "diary": "d_lullaby",
+   "inspect": {
+    "text": {
+     "ko": "상자 깊숙이 접혀 있던 쪽지.",
+     "en": "A note folded deep inside the box.",
+     "ja": "A note folded deep inside the box.",
+     "zh-CN": "A note folded deep inside the box.",
+     "es": "A note folded deep inside the box.",
+     "fr": "A note folded deep inside the box."
+    }
+   }
+  }
+ ],
+ "hints": {
+  "T1": [
+   {
+    "ko": "하늘의 별자리는 무엇을 세는 걸까?",
+    "en": "What could the constellations be counting?",
+    "ja": "What could the constellations be counting?",
+    "zh-CN": "What could the constellations be counting?",
+    "es": "What could the constellations be counting?",
+    "fr": "What could the constellations be counting?"
+   },
+   {
+    "ko": "왼쪽부터 3·5·1 → 서랍 351",
+    "en": "From the left 3·5·1 → drawer 351",
+    "ja": "From the left 3·5·1 → drawer 351",
+    "zh-CN": "From the left 3·5·1 → drawer 351",
+    "es": "From the left 3·5·1 → drawer 351",
+    "fr": "From the left 3·5·1 → drawer 351"
+   }
+  ],
+  "T2": [
+   {
+    "ko": "양탄자 무늬는 방향 자물쇠에 쓰인다.",
+    "en": "The rug pattern is for a direction lock.",
+    "ja": "The rug pattern is for a direction lock.",
+    "zh-CN": "The rug pattern is for a direction lock.",
+    "es": "The rug pattern is for a direction lock.",
+    "fr": "The rug pattern is for a direction lock."
+   },
+   {
+    "ko": "북쪽 바닥 문에 ↑↑→↓",
+    "en": "North trapdoor: ↑↑→↓",
+    "ja": "North trapdoor: ↑↑→↓",
+    "zh-CN": "North trapdoor: ↑↑→↓",
+    "es": "North trapdoor: ↑↑→↓",
+    "fr": "North trapdoor: ↑↑→↓"
+   }
+  ],
+  "T3": [
+   {
+    "ko": "옷장 쪽지와 멈춘 시계를 연결해 보자.",
+    "en": "Connect the wardrobe note with the stopped clock.",
+    "ja": "Connect the wardrobe note with the stopped clock.",
+    "zh-CN": "Connect the wardrobe note with the stopped clock.",
+    "es": "Connect the wardrobe note with the stopped clock.",
+    "fr": "Connect the wardrobe note with the stopped clock."
+   },
+   {
+    "ko": "8시 20분 → 궤짝 0820",
+    "en": "8:20 → chest 0820",
+    "ja": "8:20 → chest 0820",
+    "zh-CN": "8:20 → chest 0820",
+    "es": "8:20 → chest 0820",
+    "fr": "8:20 → chest 0820"
+   }
+  ],
+  "T4": [
+   {
+    "ko": "초상화가 말하는 '그날 밤'은 마녀의 편지에 적혀 있다.",
+    "en": "The witch's letter names 'that night' from the portrait.",
+    "ja": "The witch's letter names 'that night' from the portrait.",
+    "zh-CN": "The witch's letter names 'that night' from the portrait.",
+    "es": "The witch's letter names 'that night' from the portrait.",
+    "fr": "The witch's letter names 'that night' from the portrait."
+   },
+   {
+    "ko": "3월 27일 → 철문 0327",
+    "en": "March 27 → iron door 0327",
+    "ja": "March 27 → iron door 0327",
+    "zh-CN": "March 27 → iron door 0327",
+    "es": "March 27 → iron door 0327",
+    "fr": "March 27 → iron door 0327"
+   }
+  ],
+  "T5": [
+   {
+    "ko": "처방집의 잎과 꽃 개수를 순서대로.",
+    "en": "Count the leaves and flowers in order.",
+    "ja": "Count the leaves and flowers in order.",
+    "zh-CN": "Count the leaves and flowers in order.",
+    "es": "Count the leaves and flowers in order.",
+    "fr": "Count the leaves and flowers in order."
+   },
+   {
+    "ko": "2·4·7 → 약초장 247",
+    "en": "2·4·7 → herb cabinet 247",
+    "ja": "2·4·7 → herb cabinet 247",
+    "zh-CN": "2·4·7 → herb cabinet 247",
+    "es": "2·4·7 → herb cabinet 247",
+    "fr": "2·4·7 → herb cabinet 247"
+   }
+  ],
+  "T6": [
+   {
+    "ko": "어두운 창고를 밝혀야 보이는 것이 있다.",
+    "en": "Some things only show in the light.",
+    "ja": "Some things only show in the light.",
+    "zh-CN": "Some things only show in the light.",
+    "es": "Some things only show in the light.",
+    "fr": "Some things only show in the light."
+   },
+   {
+    "ko": "기름을 촛대에 → 벽의 숫자 419가 정원 문",
+    "en": "Oil into the candelabra → the wall shows 419 for the garden door",
+    "ja": "Oil into the candelabra → the wall shows 419 for the garden door",
+    "zh-CN": "Oil into the candelabra → the wall shows 419 for the garden door",
+    "es": "Oil into the candelabra → the wall shows 419 for the garden door",
+    "fr": "Oil into the candelabra → the wall shows 419 for the garden door"
+   }
+  ],
+  "T7": [
+   {
+    "ko": "탑 꼭대기에서 모은 것들로 밧줄을 만들 수 있다.",
+    "en": "You can make a rope from things in the top room.",
+    "ja": "You can make a rope from things in the top room.",
+    "zh-CN": "You can make a rope from things in the top room.",
+    "es": "You can make a rope from things in the top room.",
+    "fr": "You can make a rope from things in the top room."
+   },
+   {
+    "ko": "시트+리본 → 밧줄, +갈고리 → 성벽 문에 사용",
+    "en": "Sheet+ribbon → rope, +hook → use on the gate",
+    "ja": "Sheet+ribbon → rope, +hook → use on the gate",
+    "zh-CN": "Sheet+ribbon → rope, +hook → use on the gate",
+    "es": "Sheet+ribbon → rope, +hook → use on the gate",
+    "fr": "Sheet+ribbon → rope, +hook → use on the gate"
+   }
+  ]
+ },
+ "solution": [
+  [
+   "inspect",
+   "telescope"
+  ],
+  [
+   "inspect",
+   "diary_top"
+  ],
+  [
+   "unlock",
+   "desk_drawer",
+   "351"
+  ],
+  [
+   "use",
+   "brass_key",
+   "wardrobe"
+  ],
+  [
+   "take",
+   "sheet"
+  ],
+  [
+   "talk",
+   "raven"
+  ],
+  [
+   "choose",
+   "raven",
+   "r1",
+   "free"
+  ],
+  [
+   "unlock",
+   "trapdoor",
+   "UURD"
+  ],
+  [
+   "unlock",
+   "chest",
+   "0820"
+  ],
+  [
+   "inspect",
+   "witch_letter"
+  ],
+  [
+   "unlock",
+   "tower_box",
+   "LRL"
+  ],
+  [
+   "unlock",
+   "tower_box",
+   "18"
+  ],
+  [
+   "unlock",
+   "tower_box",
+   "20"
+  ],
+  [
+   "inspect",
+   "d_lullaby_note"
+  ],
+  [
+   "unlock",
+   "cellar_door",
+   "0327"
+  ],
+  [
+   "unlock",
+   "herb_cabinet",
+   "247"
+  ],
+  [
+   "use",
+   "oil_flask",
+   "candelabra"
+  ],
+  [
+   "inspect",
+   "old_barrel"
+  ],
+  [
+   "inspect",
+   "prince_letter"
+  ],
+  [
+   "unlock",
+   "garden_door",
+   "419"
+  ],
+  [
+   "combine",
+   "bedsheet",
+   "silk_ribbon"
+  ],
+  [
+   "combine",
+   "long_rope",
+   "iron_hook"
+  ],
+  [
+   "use",
+   "rope_hook",
+   "garden_gate"
+  ]
+ ],
+ "expect_ending": "princess"
+}
