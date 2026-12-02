@@ -264,7 +264,7 @@ Change skin tone, hair style and colour, eye colour, outfit, gloves, lantern and
 | Auto-skip seen scenes | Skips cutscenes you have already watched |
 | Sound effects | On / off (room ambience, locks, doors) |
 | **Lock assist** | After a wrong code, shows how many positions are right |
-| **Graphics quality** | Low / Medium / High. High adds ambient occlusion, soft shadows and SMAA |
+| **Graphics quality** | Low / Medium / High. Medium adds the gold outline and SMAA; High adds ambient occlusion and soft shadows |
 | Mouse sensitivity | Camera speed |
 | Language | English, 한국어, 日本語, 简体中文, Español, Français |
 | Reset progress | Deletes this nickname's coins, records and achievements |
