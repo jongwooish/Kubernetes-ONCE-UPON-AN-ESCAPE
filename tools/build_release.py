@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""릴리즈 zip 2개 만들기: python3 tools/build_release.py dist
-  ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip        (최상위 폴더 once-upon-an-escape/)
-  ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip (최상위 폴더 once-upon-an-escape-standalone/)
+"""Build the two release zips: python3 tools/build_release.py dist
+  ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip        (one top folder: once-upon-an-escape/)
+  ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip (one top folder: once-upon-an-escape-standalone/)
+Release notes come from release/v<version>/RELEASE_NOTES_K8S.md and RELEASE_NOTES_PLAY.md.
 """
 import os
 import shutil
@@ -10,6 +11,8 @@ import zipfile
 
 V = "0.1.0"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NOTES_K8S = os.path.join(ROOT, "release", f"v{V}", "RELEASE_NOTES_K8S.md")
+NOTES_PLAY = os.path.join(ROOT, "release", f"v{V}", "RELEASE_NOTES_PLAY.md")
 DIST = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "dist")
 SKIP = {"__pycache__", ".save", "save", "ph", ".git", ".github", "dist", "_site", "build"}
 
@@ -27,16 +30,19 @@ def add_tree(z, src, arc):
 os.makedirs(DIST, exist_ok=True)
 k8s = os.path.join(DIST, f"ONCE-UPON-AN-ESCAPE-v{V}-k8s.zip")
 with zipfile.ZipFile(k8s, "w", zipfile.ZIP_DEFLATED) as z:
-    for item in ("server", "web", "data", "k8s", "scripts", "Dockerfile", ".dockerignore", "README.md", "RELEASE_NOTES_v0.1.0.md"):
+    for item in ("server", "web", "data", "k8s", "cluster", "scripts", "Dockerfile", ".dockerignore", "README.md"):
         p = os.path.join(ROOT, item)
         (add_tree(z, p, f"once-upon-an-escape/{item}") if os.path.isdir(p) else z.write(p, f"once-upon-an-escape/{item}"))
+    if os.path.isfile(NOTES_K8S):
+        z.write(NOTES_K8S, "once-upon-an-escape/RELEASE_NOTES.md")
 sa = os.path.join(DIST, f"ONCE-UPON-AN-ESCAPE-v{V}-standalone.zip")
 with zipfile.ZipFile(sa, "w", zipfile.ZIP_DEFLATED) as z:
     top = "once-upon-an-escape-standalone"
     for item in ("server", "web", "data"):
         add_tree(z, os.path.join(ROOT, item), f"{top}/{item}")
     z.write(os.path.join(ROOT, "scripts", "fetch_assets.py"), f"{top}/scripts/fetch_assets.py")
-    z.write(os.path.join(ROOT, "RELEASE_NOTES_v0.1.0.md"), f"{top}/RELEASE_NOTES_v0.1.0.md")
+    if os.path.isfile(NOTES_PLAY):
+        z.write(NOTES_PLAY, f"{top}/RELEASE_NOTES.md")
     for f in os.listdir(os.path.join(ROOT, "standalone")):
         info = zipfile.ZipInfo(f"{top}/{f}")
         if f.endswith(".sh"):
