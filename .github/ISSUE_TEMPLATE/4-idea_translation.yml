@@ -1,0 +1,50 @@
+name: 💡 Idea or translation / 아이디어·번역
+description: New themes, features, better wording, or help with translation / 새 테마, 기능, 더 나은 문장, 번역 돕기
+title: '[idea] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: |
+      Any of the six languages is fine. / 6개 언어 중 아무 언어로 써도 괜찮아요.
+
+      **Read first / 먼저 읽어 주세요**: [Issue guide / 이슈 작성 가이드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/issue-guide/ISSUE_GUIDE.md)
+- type: dropdown
+  id: kind
+  attributes:
+    label: What is it about? / 무엇에 관한 건가요?
+    options:
+    - A new theme or puzzle idea / 새 테마나 퍼즐 아이디어
+    - Game feature / 게임 기능
+    - Kubernetes / Docker feature / 쿠버네티스·Docker 기능
+    - Documentation / 문서
+    - Translation / 번역
+    - Other / 기타
+  validations:
+    required: true
+- type: dropdown
+  id: language
+  attributes:
+    label: Language (for translations) / 언어 (번역일 때)
+    options:
+    - Not a translation / 번역 아님
+    - 日本語
+    - 简体中文
+    - Español
+    - Français
+    - 한국어
+    - English
+    - Another language / 다른 언어
+- type: textarea
+  id: idea
+  attributes:
+    label: Your idea / 아이디어
+    description: What would you like, and why? / 무엇을 바라고, 왜인가요?
+  validations:
+    required: true
+- type: textarea
+  id: extra
+  attributes:
+    label: Anything else / 그 밖에
+    description: Sketches, references, links to other games. / 스케치, 참고 자료, 다른 게임 링크.
