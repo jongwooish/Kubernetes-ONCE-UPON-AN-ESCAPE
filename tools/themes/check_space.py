@@ -1,7 +1,8 @@
 """공간 검사: 순간이동 도착 지점이 벽·가구 충돌 안에 있지 않은지, 문 앞이 막혀 있지 않은지"""
 import json, math, os, re, sys
-SRC = sys.argv[1] if len(sys.argv) > 1 else "/tmp/v2themes"
-js = open("/home/claude/escape/web/js/props.js").read()
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "data", "themes")
+js = open(os.path.join(ROOT, "web", "js", "props.js")).read()
 R = {k: float(v) for k, v in re.findall(r"(\w+): ([0-9.]+)", js[js.index("const RADIUS"):js.index("};", js.index("const RADIUS"))])}
 bad = 0
 for tid in sorted(os.listdir(SRC)):

@@ -1,4 +1,6 @@
-"""python3 gen.py <out_dir> [--strings strings.json] : 테마 v2 생성 (+번역 채우기)"""
+"""python3 tools/themes/gen.py data/themes [--strings strings.json] : 테마 생성 (+번역 채우기)
+
+생성 뒤 확인: python3 tools/themes/test_v2.py && python3 tools/themes/check_space.py"""
 import json
 import sys
 sys.path.insert(0, __import__("os").path.dirname(__file__))

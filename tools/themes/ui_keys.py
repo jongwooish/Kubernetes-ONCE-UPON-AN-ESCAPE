@@ -159,4 +159,5 @@ def merge(web_i18n):
 
 
 if __name__ == "__main__":
-    merge("/home/claude/escape/web/i18n")
+    import os
+    merge(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "web", "i18n"))

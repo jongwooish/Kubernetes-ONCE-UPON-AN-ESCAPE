@@ -3,8 +3,9 @@ import os
 import shutil
 import sys
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else "/tmp/v2themes"
-sys.path.insert(0, "/home/claude/escape")
+ROOT = __import__("os").path.abspath(__import__("os").path.join(__import__("os").path.dirname(__file__), "..", ".."))
+SRC = sys.argv[1] if len(sys.argv) > 1 else __import__("os").path.join(ROOT, "data", "themes")
+sys.path.insert(0, ROOT)
 from server import themes  # noqa: E402
 themes.THEMES_DIR = SRC
 from server.run import Run  # noqa: E402
