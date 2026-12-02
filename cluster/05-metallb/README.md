@@ -1,20 +1,23 @@
-# Part 5. MetalLB (LoadBalancer)
+# Part 5 · MetalLB (LoadBalancer)
 
-**실행 위치:** kube-cp · **필요:** Part 4 완료 (노드 모두 Ready), 인터넷 연결
+**Run on:** kube-cp · **Needs:** Part 4 (all nodes Ready), internet · Full guide: [01-Cluster-Setup](../../docs/06-Configuration/01-Cluster-Setup/README.md#part-5--metallb)
 
-| 파일 | 내용 |
+| File | Purpose |
 |---|---|
-| `metallb-pool.yaml` | IP 풀 `192.168.126.100-120` + L2 광고 |
+| `metallb-pool.yaml` | address pool `192.168.126.100-120` + L2 advertisement. **Change it to free addresses in your subnet** |
 
-## 실행 (kube-cp)
+## Run (kube-cp)
+
 ```bash
 kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.14.8/config/manifests/metallb-native.yaml
 kubectl wait -n metallb-system --for=condition=Ready pod --all --timeout=180s
 kubectl apply -f metallb-pool.yaml
 ```
-> 풀을 너무 빨리 적용하면 webhook 오류가 날 수 있습니다. 30초 기다렸다가 다시 apply 하면 됩니다.
 
-## 확인
+> If the pool is applied too early you may get a webhook error. Wait 30 seconds and apply again.
+
+## Check
+
 ```bash
 kubectl get pods -n metallb-system       # controller 1, speaker 3 Running
 kubectl get ipaddresspool -n metallb-system

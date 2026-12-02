@@ -1,4 +1,5 @@
-# MetalLB 가 LoadBalancer 서비스에 나눠 줄 IP 대역 (L2 모드)
+# Addresses MetalLB hands out to LoadBalancer Services (L2 mode)
+# ⚠ host-dependent: use free addresses from YOUR VMnet8 subnet
 apiVersion: metallb.io/v1beta1
 kind: IPAddressPool
 metadata:
