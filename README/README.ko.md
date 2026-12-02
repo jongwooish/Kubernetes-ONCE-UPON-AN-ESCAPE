@@ -12,6 +12,8 @@
 
 [▶ 브라우저에서 바로 플레이](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) · [다운로드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases) · [문서](../docs/README/README.ko.md) · [변경 기록](../CHANGELOG/CHANGELOG.ko.md) · [문제 신고](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)
 
+[![브라우저에서 플레이](https://img.shields.io/badge/▶_브라우저에서_플레이-설치_없음-e8c77a?style=for-the-badge)](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) [![Windows용 다운로드](https://img.shields.io/badge/⬇_Windows_.exe-Play_v0.1.0-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) [![쿠버네티스판](https://img.shields.io/badge/☸_Kubernetes_zip-k8s_v0.1.0-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/k8s-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip)
+
 <img src="../docs/images/title.jpg" width="880" alt="타이틀 화면">
 
 </div>
@@ -40,21 +42,23 @@
 | 이런 분은… | 이걸 쓰세요 | 필요한 것 |
 |---|---|---|
 | **지금 바로 플레이하고 싶다** | [▶ 웹판](https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/) | 브라우저만. 설치 없음 |
-| Windows에서 오프라인으로 | **Play v0.1.0**의 `OnceUponAnEscape-v0.1.0.exe` | Windows 10/11 |
-| 같은 와이파이의 친구와 협동 | **Play v0.1.0**의 `…-standalone.zip` | Python 3.10 이상 **또는** Docker |
-| 실제 워크로드로 쿠버네티스 공부 | **Kubernetes v0.1.0**의 `…-k8s.zip` | kubeadm 클러스터 (구축 가이드 포함) |
+| Windows에서 더블클릭 한 번으로 | [⬇ `OnceUponAnEscape-v0.1.0.exe`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) | Windows 10/11 (64비트) |
+| 같은 와이파이의 친구와 협동 | Windows 앱, 또는 [⬇ `…-standalone.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip) | Windows 앱, Python 3.10 이상 **또는** Docker |
+| 실제 워크로드로 쿠버네티스 공부 | [⬇ `…-k8s.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/k8s-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip) | kubeadm 클러스터 (구축 가이드 포함) |
 
-스토리, 퍼즐, 엔딩, 업적은 어느 판이든 같습니다. *방이 어디서 돌아가는지*만 다릅니다.
+스토리, 퍼즐, 엔딩, 업적은 어느 판이든 같습니다. *방이 어디서 돌아가는지*만 다릅니다. 어느 판이든 브라우저는 인터넷에 연결돼 있어야 해요(three.js와 글꼴을 CDN에서 불러와요).
+
+모든 파일과 체크섬: [🎮 Play v0.1.0](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/tag/play-v0.1.0) · [☸️ Kubernetes v0.1.0](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/tag/k8s-v0.1.0)
 
 ## 🎮 게임만 즐기기
 
 **1. 웹판 (추천)** — **https://jongwooish.github.io/Kubernetes-ONCE-UPON-AN-ESCAPE/** 에 접속해 *입장하기*를 누르세요.
 진행 기록은 그 브라우저에 저장됩니다. 웹판에서는 협동 모드를 쓸 수 없어요.
 
-**2. Windows 앱** — [Play v0.1.0 릴리즈](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases)에서 `OnceUponAnEscape-v0.1.0.exe`를 받아 더블클릭하세요.
+**2. Windows 앱** — [`OnceUponAnEscape-v0.1.0.exe`를 받아](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/OnceUponAnEscape-v0.1.0.exe) 더블클릭하세요. Python도 Docker도 설치도 필요 없는 파일 하나예요.
 첫 실행 때 3D 에셋을 내려받고(몇 분), 브라우저가 자동으로 열립니다. 코드 서명이 없어서 *"Windows의 PC 보호"* 창이 뜨면 **추가 정보 → 실행**을 누르세요.
 
-**3. 단독 실행판 (같은 네트워크에서 협동)** — `ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip`을 풀고
+**3. 단독 실행판 (Linux / macOS / Docker)** — [`ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip`](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/releases/download/play-v0.1.0/ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip)을 풀고
 
 ```bash
 start.bat                         # Windows (더블클릭)
@@ -65,7 +69,7 @@ docker compose up -d --build      # 또는 Docker / Podman
 친구는 `http://<내 PC IP>:8080/`에 접속해서, 내 방 화면 오른쪽 위의 **참가 코드 4자리**를 입력합니다.
 
 조작: `WASD` 이동 · `Shift` 달리기 · `E`/클릭 조사 · `1~8` 아이템 들기 · `Tab` 조합 · `H` 힌트폰 · `J` 수첩 · `F1` 도움말 · `Esc` 일시정지.
-자세한 안내: [docs/01-Play](../docs/01-Play/README/README.ko.md) · 스포일러 없는 힌트: [docs/05-Game-Guide](../docs/05-Game-Guide/README/README.ko.md)
+자세한 안내: [docs/02-How-to-Play](../docs/02-How-to-Play/README/README.ko.md) · 스포일러 없는 힌트: [docs/03-Game-Guide](../docs/03-Game-Guide/README/README.ko.md)
 
 ## ☸️ 쿠버네티스 / 도커로 실행하기
 
@@ -81,13 +85,14 @@ sed -i 's/\r$//' scripts/*.sh                 # 파일이 Windows 를 거쳐 왔
 
 | 단계 | 안내 |
 |---|---|
-| 1. VMware에 3노드 kubeadm 클러스터 만들기 (Debian 13, Calico, MetalLB) | [01-Cluster-Setup](../docs/02-Configuration/01-Cluster-Setup/README/README.ko.md) |
-| 2. 이미지 빌드와 게임 배포 | [02-Deploy-Game](../docs/02-Configuration/02-Deploy-Game/README/README.ko.md) |
-| 3. 워커의 방 Pod, 협동, 한도, 사용자 테마 | [03-Rooms-and-Scaling](../docs/02-Configuration/03-Rooms-and-Scaling/README/README.ko.md) |
-| 세션과 방 Pod의 동작 원리 | [03-Sessions](../docs/03-Sessions/README/README.ko.md) |
+| 0. 컨테이너나 쿠버네티스가 처음이라면 쉬운 이론부터 | [04 · 개념](../docs/04-Concepts/README/README.ko.md) · [05 · 구조](../docs/05-Architecture/README/README.ko.md) |
+| 1. VMware에 3노드 kubeadm 클러스터 만들기 (Debian 13, Calico, MetalLB) | [01-Cluster-Setup](../docs/06-Configuration/01-Cluster-Setup/README/README.ko.md) |
+| 2. 이미지 빌드와 게임 배포 | [02-Deploy-Game](../docs/06-Configuration/02-Deploy-Game/README/README.ko.md) |
+| 3. 워커의 방 Pod, 협동, 한도, 사용자 테마 | [03-Rooms-and-Scaling](../docs/06-Configuration/03-Rooms-and-Scaling/README/README.ko.md) |
+| 세션과 방 Pod의 동작 원리 | [07-Sessions](../docs/07-Sessions/README/README.ko.md) |
 
 > [!IMPORTANT]
-> `192.168.126.0/24`(게임 주소 `192.168.126.100`)는 **제작자 PC의 VMware NAT 대역**입니다. 여러분의 대역은 다를 가능성이 높아요. [01-Cluster-Setup](../docs/02-Configuration/01-Cluster-Setup/README/README.ko.md#먼저-대역-확인하기)을 먼저 보세요.
+> `192.168.126.0/24`(게임 주소 `192.168.126.100`)는 **제작자 PC의 VMware NAT 대역**입니다. 여러분의 대역은 다를 가능성이 높아요. [01-Cluster-Setup](../docs/06-Configuration/01-Cluster-Setup/README/README.ko.md#먼저-대역-확인하기)을 먼저 보세요.
 
 ## 들어 있는 것
 
@@ -123,17 +128,21 @@ flowchart LR
 |---|---|
 | <img src="../docs/images/lobby-themes.jpg" width="430"> | <img src="../docs/images/intro-portraits.jpg" width="430"> |
 
-더 많은 화면은 [docs/01-Play](../docs/01-Play/README/README.ko.md)에 있어요.
+더 많은 화면은 [docs/02-How-to-Play](../docs/02-How-to-Play/README/README.ko.md)에 있어요.
 
 ## 문서
 
 | | |
 |---|---|
-| [01-Play](../docs/01-Play/README/README.ko.md) | 웹판, Windows 앱, 단독판, 조작, 협동, 저장 |
-| [02-Configuration](../docs/02-Configuration/README/README.ko.md) | 클러스터 구축 → 게임 배포 → 방·워커·사용자 테마 |
-| [03-Sessions](../docs/03-Sessions/README/README.ko.md) | 예약, 방 Pod 수명, 협동 동기화, API |
-| [04-Troubleshooting](../docs/04-Troubleshooting/README/README.ko.md) | 만들면서 실제로 겪은 문제와 해결 (스크린샷 포함) |
-| [05-Game-Guide](../docs/05-Game-Guide/README/README.ko.md) | 테마, 장치, 스포일러 없는 힌트, 업적 |
+| [01 · 시작하기](../docs/01-Get-Started/README/README.ko.md) | 판 고르기, 설치, 같은 네트워크 협동, 저장 |
+| [02 · 플레이 방법](../docs/02-How-to-Play/README/README.ko.md) | 조작, 아이템, 자물쇠, 힌트, 대화, 엔딩, 협동, 로비 |
+| [03 · 게임 가이드](../docs/03-Game-Guide/README/README.ko.md) | 테마, 등장인물, 엔딩, 업적, 힌트, 공략 |
+| [04 · 개념](../docs/04-Concepts/README/README.ko.md) | 쉬운 이론: 컨테이너, 이미지, 쿠버네티스 오브젝트, CNI, LoadBalancer |
+| [05 · 구조](../docs/05-Architecture/README/README.ko.md) | 로비와 방 Pod, 요청 흐름, 협동 동기화, 오프라인 엔진 |
+| [06 · 구성](../docs/06-Configuration/README/README.ko.md) | 클러스터 구축 → 게임 배포 → 확장 → Docker → 사용자 테마 → 설정값 |
+| [07 · 세션](../docs/07-Sessions/README/README.ko.md) | 예약부터 정리까지 게임 세션, 그리고 개발 기록 |
+| [08 · 문제 해결](../docs/08-Troubleshooting/README/README.ko.md) | 만들면서 실제로 겪은 문제, 스크린샷 포함 |
+| [09 · 참고 자료](../docs/09-Reference/README/README.ko.md) | 스크립트와 파일, HTTP API, 테마 JSON, 릴리즈 파일 |
 
 ## 프로젝트 구성
 
@@ -157,7 +166,7 @@ Kubernetes-ONCE-UPON-AN-ESCAPE/
 ## 문제 신고 방법
 
 1. [이슈 작성 가이드](../.github/issue-guide/ISSUE_GUIDE.ko.md)를 읽어 주세요 (2분, 6개 언어).
-2. [04-Troubleshooting](../docs/04-Troubleshooting/README/README.ko.md)과 [기존 이슈](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues)를 먼저 확인하세요.
+2. [08-Troubleshooting](../docs/08-Troubleshooting/README/README.ko.md)과 [기존 이슈](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues)를 먼저 확인하세요.
 3. **[New issue](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/issues/new/choose)** 를 눌러 양식을 고르세요.
 
 | 이런 경우 | 양식 |
