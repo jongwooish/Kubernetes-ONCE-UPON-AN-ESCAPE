@@ -30,7 +30,7 @@ def add_tree(z, src, arc):
 os.makedirs(DIST, exist_ok=True)
 k8s = os.path.join(DIST, f"ONCE-UPON-AN-ESCAPE-v{V}-k8s.zip")
 with zipfile.ZipFile(k8s, "w", zipfile.ZIP_DEFLATED) as z:
-    for item in ("server", "web", "data", "k8s", "cluster", "scripts", "examples", "Dockerfile", ".dockerignore", "README.md"):
+    for item in ("server", "web", "data", "k8s", "cluster", "scripts", "examples", "Dockerfile", ".dockerignore", "README.md", "LICENSE"):
         p = os.path.join(ROOT, item)
         (add_tree(z, p, f"once-upon-an-escape/{item}") if os.path.isdir(p) else z.write(p, f"once-upon-an-escape/{item}"))
     if os.path.isfile(NOTES_K8S):
@@ -41,6 +41,7 @@ with zipfile.ZipFile(sa, "w", zipfile.ZIP_DEFLATED) as z:
     for item in ("server", "web", "data"):
         add_tree(z, os.path.join(ROOT, item), f"{top}/{item}")
     z.write(os.path.join(ROOT, "scripts", "fetch_assets.py"), f"{top}/scripts/fetch_assets.py")
+    z.write(os.path.join(ROOT, "LICENSE"), f"{top}/LICENSE")
     if os.path.isfile(NOTES_PLAY):
         z.write(NOTES_PLAY, f"{top}/RELEASE_NOTES.md")
     for f in os.listdir(os.path.join(ROOT, "standalone")):
