@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+- name: '📌 Read first: Issue guide / 먼저 읽기: 이슈 작성 가이드'
+  url: https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/issue-guide/ISSUE_GUIDE.md
+  about: How to write a report that gets fixed fast (6 languages) / 빨리 해결되는 이슈 쓰는 법 (6개 언어)
+- name: '🛠️ Troubleshooting with screenshots / 스크린샷이 있는 문제 해결'
+  url: https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/docs/08-Troubleshooting/README.md
+  about: Most install and cluster problems are already solved here. / 설치·클러스터 문제 대부분이 여기 있어요.
+- name: '📖 Game guide and walkthroughs / 게임 가이드와 공략'
+  url: https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/docs/03-Game-Guide/README.md
+  about: Stuck on a puzzle? Nudges first, full answers folded. / 퍼즐에서 막혔나요? 살짝 힌트부터, 정답은 접혀 있어요.
+- name: '🔒 Security problem / 보안 문제'
+  url: https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/SECURITY.md
+  about: Do not open a public issue. Report privately. / 공개 이슈 대신 비공개로 신고하세요.
