@@ -57,6 +57,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: bash -n
         run: |
-          for f in install.sh lib/*.sh modules/*.sh; do
+          set -e
+          for f in cluster/*/*.sh scripts/*.sh standalone/*.sh; do
             bash -n "$f" && echo "ok  $f"
           done
