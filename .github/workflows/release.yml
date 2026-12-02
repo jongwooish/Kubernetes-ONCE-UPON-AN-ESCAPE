@@ -1,15 +1,29 @@
 # Release — two editions, each with its own tag
 #   play-v*  → Windows .exe + standalone zip  (release notes: release/<version>/RELEASE_NOTES_PLAY.md)
 #   k8s-v*   → Kubernetes / Docker zip         (release notes: release/<version>/RELEASE_NOTES_K8S.md)
+# Start it by pushing a tag, or from the Actions tab: Release → Run workflow → edition + version
+# (the workflow then creates the tag itself).
 name: Release
 on:
   push:
     tags: ["play-v*", "k8s-v*"]
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Which release"
+        type: choice
+        options: ["play", "k8s"]
+        default: "play"
+      version:
+        description: "Version (with v)"
+        default: "v0.1.0"
 permissions:
   contents: write
+env:
+  TAG: ${{ github.event_name == 'workflow_dispatch' && format('{0}-{1}', inputs.edition, inputs.version) || github.ref_name }}
 jobs:
   windows-exe:
-    if: startsWith(github.ref_name, 'play-v')
+    if: startsWith(github.event_name == 'workflow_dispatch' && format('{0}-{1}', inputs.edition, inputs.version) || github.ref_name, 'play-v')
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -50,9 +64,10 @@ jobs:
       - name: Pick files and notes for this edition
         id: pick
         run: |
-          ver="${GITHUB_REF_NAME#*-}"                     # play-v0.1.0 → v0.1.0
+          ver="${TAG#*-}"                                 # play-v0.1.0 → v0.1.0
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           mkdir -p upload
-          if [[ "$GITHUB_REF_NAME" == play-* ]]; then
+          if [[ "$TAG" == play-* ]]; then
             cp out/*.exe out/*standalone.zip upload/
             echo "notes=release/${ver}/RELEASE_NOTES_PLAY.md" >> "$GITHUB_OUTPUT"
             echo "name=🎮 Play ${ver}" >> "$GITHUB_OUTPUT"
@@ -66,6 +81,8 @@ jobs:
           (cd upload && sha256sum * > SHA256SUMS.txt)
       - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ steps.pick.outputs.tag }}
+          target_commitish: ${{ github.sha }}
           name: ${{ steps.pick.outputs.name }}
           body_path: ${{ steps.pick.outputs.notes }}
           make_latest: ${{ steps.pick.outputs.latest }}
