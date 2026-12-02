@@ -89,7 +89,8 @@ Press `E` on an object to open its window. Depending on the object, you can:
 
 - **Read** a description. Numbers, colours, shapes and order often matter.
 - **Take** it (`Take` button) — it flies into your inventory.
-- **Rotate** it (`Rotate` button) — a 3D viewer opens. *Drag to turn it — there may be a clue on the back!*
+- **Look at it in 3D** — small objects (boxes, books, photos …) appear in a viewer inside the window. *Drag to turn it — there may be a clue on the back!*
+- **Turn** it (`↻ Rotate` button) — for mechanisms such as turning mirrors. Each press turns it one step.
 - **Try the lock** if it has one.
 - **Talk** if it is a character (or something that can talk).
 
