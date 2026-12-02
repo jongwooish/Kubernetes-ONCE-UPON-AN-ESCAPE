@@ -1,5 +1,6 @@
-# Kubernetes: ONCE UPON AN ESCAPE — kubeadm 클러스터 설정
-# install-node.sh 가 __K8S_VERSION__ 과 API 버전을 배포자료 kubeadm 에 맞춰 채워 넣는다.
+# Kubernetes: ONCE UPON AN ESCAPE — kubeadm cluster configuration
+# install-kubernetes.sh replaces __K8S_VERSION__ with the installed kubeadm version.
+# ⚠ host-dependent: advertiseAddress must be kube-cp's IP on YOUR subnet
 apiVersion: kubeadm.k8s.io/v1beta4
 kind: InitConfiguration
 localAPIEndpoint:
@@ -16,7 +17,7 @@ kubernetesVersion: __K8S_VERSION__
 controlPlaneEndpoint: kube-cp:6443
 imageRepository: registry.k8s.io
 networking:
-  podSubnet: 10.244.0.0/16      # 노드 대역(192.168.126.0/24)과 겹치지 않게 Calico 기본값 대신 사용
+  podSubnet: 10.244.0.0/16      # instead of Calico's default, so it does not overlap the node subnet 192.168.126.0/24
   serviceSubnet: 10.96.0.0/12
 ---
 apiVersion: kubelet.config.k8s.io/v1beta1

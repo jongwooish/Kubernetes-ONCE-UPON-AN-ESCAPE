@@ -1,40 +1,45 @@
-# Part 3. 쿠버네티스 설치와 클러스터 생성
+# Part 3 · Kubernetes and the cluster
 
-**필요:** Part 2 완료, 인터넷 연결
+**Needs:** Part 2, internet · Full guide: [01-Cluster-Setup](../../docs/06-Configuration/01-Cluster-Setup/README.md#part-3--kubernetes-and-kubeadm)
 
-| 파일 | 내용 |
+| File | Purpose |
 |---|---|
-| `install-kubernetes.sh` | 공식 저장소(pkgs.k8s.io)에서 kubeadm·kubelet·kubectl 설치, 버전 고정, pause 이미지 맞춤, 컨트롤 플레인 이미지 미리 받기 |
-| `kubeadm-config.yaml` | 클러스터 설정 템플릿 → `/root/kubeadm-config.yaml` 로 버전을 채워 생성 |
+| `install-kubernetes.sh` | adds pkgs.k8s.io, installs and holds kubeadm / kubelet / kubectl, matches the pause image, pre-pulls control-plane images, writes `/root/kubeadm-config.yaml` |
+| `kubeadm-config.yaml` | template: API address, Pod CIDR `10.244.0.0/16`, Service CIDR `10.96.0.0/12`, systemd cgroups |
 
-기본 버전은 쿠버네티스 **1.34** 입니다. 바꾸려면 `K8S_MINOR=1.33 bash install-kubernetes.sh`
+Default version: Kubernetes **1.34**. Another minor version: `K8S_MINOR=1.33 bash install-kubernetes.sh`.
 
-## 3-1. 세 노드 모두
+## 3-1 · All three nodes
+
 ```bash
 bash install-kubernetes.sh
 ```
 
-## 3-2. kube-cp
+## 3-2 · kube-cp
+
 ```bash
 kubeadm init --config /root/kubeadm-config.yaml
 mkdir -p ~/.kube && cp /etc/kubernetes/admin.conf ~/.kube/config
 ```
-출력 마지막의 `kubeadm join ...` 명령을 복사해 둡니다.
-(잃어버리면 `kubeadm token create --print-join-command`)
 
-## 3-3. kube-w1, kube-w2
+Copy the `kubeadm join …` line at the end of the output. Lost it? `kubeadm token create --print-join-command`.
+
+## 3-3 · kube-w1, kube-w2
+
 ```bash
 kubeadm join kube-cp:6443 --token ... --discovery-token-ca-cert-hash sha256:...
 ```
 
-## 확인 (kube-cp)
+## Check (kube-cp)
+
 ```bash
-kubectl get nodes      # 3대, CNI 전이라 NotReady 가 정상
+kubectl get nodes      # 3 nodes, NotReady is normal before the CNI
 ```
 
-## 문제 해결
-| 증상 | 해결 |
+## Problems
+
+| Symptom | Fix |
 |---|---|
-| `waiting for the kubelet` 에서 멈춤 | `journalctl -u kubelet -f`, Part 2 의 SystemdCgroup 확인 |
-| 이미지 pull 실패 | `ping registry.k8s.io`, `/etc/resolv.conf` 의 nameserver 확인 |
-| 다시 처음부터 | `kubeadm reset -f` 후 `/etc/cni/net.d` 와 `~/.kube` 삭제 |
+| stuck at `waiting for the kubelet` | `journalctl -u kubelet -f`; check `SystemdCgroup` from Part 2 |
+| image pull fails | `ping registry.k8s.io`; check the nameserver in `/etc/resolv.conf` |
+| start over | `kubeadm reset -f`, then delete `/etc/cni/net.d` and `~/.kube` |
