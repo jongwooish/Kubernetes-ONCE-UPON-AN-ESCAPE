@@ -1,9 +1,9 @@
-# ONCE UPON AN ESCAPE — 로비 서버와 방(Room) Pod 가 같은 이미지를 씁니다 (ESCAPE_MODE 로 구분)
+# ONCE UPON AN ESCAPE — the lobby server and the room Pods use the same image (ESCAPE_MODE decides the role)
 FROM docker.io/library/python:3.13-slim
 
 ARG KUBECTL_VERSION=v1.34.13
 ARG TARGETARCH=amd64
-# 로비가 방 Pod 를 만들고 지울 때 쓰는 kubectl (파이썬으로 내려받아 curl 설치 불필요)
+# kubectl, used by the lobby to create and delete room Pods (downloaded with Python, so curl is not needed)
 RUN python3 -c "import urllib.request; urllib.request.urlretrieve('https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/${TARGETARCH}/kubectl', '/usr/local/bin/kubectl')" \
  && chmod 755 /usr/local/bin/kubectl \
  && /usr/local/bin/kubectl version --client
@@ -13,8 +13,8 @@ COPY server/ /app/server/
 COPY data/ /app/data/
 COPY scripts/fetch_assets.py /app/scripts/fetch_assets.py
 COPY web/assets/manifest.json /app/web/assets/manifest.json
-# 실사 에셋 (Poly Haven, CC0) — 빌드할 때 내려받는다. 이 층은 manifest 가 바뀌지 않으면 캐시로 재사용됨
-# 실패한 에셋은 건너뛰고, 게임은 해당 물건을 내장 모델로 대신 그린다
+# Photo-scanned assets (Poly Haven, CC0) are downloaded at build time. This layer is cached until the manifest changes
+# Failed assets are skipped; the game draws a built-in model for those objects instead
 RUN python3 scripts/fetch_assets.py
 COPY web/ /app/web/
 RUN python3 -c "import json;d=json.load(open('/app/web/assets/index.json'));print('assets in image:',{k:len(v) for k,v in d.items()})"
