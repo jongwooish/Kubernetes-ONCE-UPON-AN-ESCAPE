@@ -1,0 +1,35 @@
+# 클러스터 동작 확인용 "신호등" — Deployment + LoadBalancer Service
+# 적용 후 EXTERNAL-IP(192.168.126.100~)로 브라우저 접속이 되면 Calico + MetalLB 정상
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: escape-beacon
+  labels:
+    app: escape-beacon
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: escape-beacon
+  template:
+    metadata:
+      labels:
+        app: escape-beacon
+    spec:
+      containers:
+        - name: web
+          image: nginx:stable-alpine
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: escape-beacon
+spec:
+  type: LoadBalancer
+  selector:
+    app: escape-beacon
+  ports:
+    - port: 80
+      targetPort: 80
