@@ -1,0 +1,96 @@
+name: 🐞 Game bug / 게임 버그
+description: The game crashed, froze, looked broken, or a control did not work / 게임이 멈춤, 깨져 보임, 조작이 안 됨
+title: '[bug] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: |
+      Any of the six languages is fine. / 6개 언어 중 아무 언어로 써도 괜찮아요.
+
+      **Read first / 먼저 읽어 주세요**: [Issue guide / 이슈 작성 가이드](https://github.com/jongwooish/Kubernetes-ONCE-UPON-AN-ESCAPE/blob/main/.github/issue-guide/ISSUE_GUIDE.md)
+- type: dropdown
+  id: edition
+  attributes:
+    label: Edition / 판
+    options:
+    - Web (GitHub Pages) / 웹판
+    - Windows app (.exe) / Windows 앱
+    - Standalone - Python / 스탠드얼론 - Python
+    - Standalone - Docker or Podman / 스탠드얼론 - Docker 또는 Podman
+    - Kubernetes
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Version / 버전
+    placeholder: v0.1.0
+  validations:
+    required: true
+- type: dropdown
+  id: where
+  attributes:
+    label: Where? / 어디서?
+    options:
+    - Title, login or lobby / 타이틀, 로그인, 로비
+    - Shop, character, achievements, rankings, settings / 상점, 캐릭터, 업적, 랭킹, 설정
+    - The Girl in the High Tower / 높은 탑의 소녀
+    - The Castle of the Rose and the Beast / 장미와 야수의 성
+    - The Witch of the Candy House / 과자집의 마녀
+    - The Queen in the Mirror / 거울 속의 왕비
+    - The Midnight Ball / 자정의 무도회
+    - Co-op / 협동
+    - Result screen / 결과 화면
+    - Other / 기타
+  validations:
+    required: true
+- type: input
+  id: browser
+  attributes:
+    label: Browser and OS / 브라우저와 OS
+    placeholder: Chrome 131, Windows 11 / Safari 18, macOS 15
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce / 재현 방법
+    placeholder: |
+      1. Book "The Girl in the High Tower"
+      2. Go to the Cellar
+      3. ...
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected result / 기대한 결과
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: What actually happened / 실제로 일어난 일
+    description: Screenshots help a lot. F12 → Console errors too. / 스크린샷이 큰 도움이 돼요. F12 → Console 오류도요.
+  validations:
+    required: true
+- type: dropdown
+  id: graphics
+  attributes:
+    label: Graphics quality / 그래픽 품질
+    options:
+    - High / 높음
+    - Medium / 보통
+    - Low / 낮음
+    - Not sure / 모름
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before posting / 올리기 전에
+    options:
+    - label: I searched existing issues. / 기존 이슈를 검색했어요.
+      required: true
+    - label: I removed passwords, keys and personal information. / 비밀번호, 키, 개인 정보를 지웠어요.
+      required: true
