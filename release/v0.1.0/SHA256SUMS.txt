@@ -1,0 +1,2 @@
+cb0ec18697bfa98c2984b3e96cd4e289b07f6a042bc51f8aa49cddc5a61be32b  ONCE-UPON-AN-ESCAPE-v0.1.0-k8s.zip
+a9a76a830b09e949db48fa71137f97e32cbffaa0298fbbbaf80b61dfa8b9b3e3  ONCE-UPON-AN-ESCAPE-v0.1.0-standalone.zip
