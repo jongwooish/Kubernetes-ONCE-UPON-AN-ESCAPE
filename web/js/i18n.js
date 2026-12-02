@@ -1,6 +1,6 @@
 // 6개 언어 문자열
 export const LANGS = [
-  ["ko", "한국어"], ["en", "English"], ["ja", "日本語"],
+  ["en", "English"], ["ko", "한국어"], ["ja", "日本語"],
   ["zh-CN", "简体中文"], ["es", "Español"], ["fr", "Français"],
 ];
 
