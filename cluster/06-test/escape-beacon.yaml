@@ -1,5 +1,5 @@
-# 클러스터 동작 확인용 "신호등" — Deployment + LoadBalancer Service
-# 적용 후 EXTERNAL-IP(192.168.126.100~)로 브라우저 접속이 되면 Calico + MetalLB 정상
+# A "beacon" to check the cluster — Deployment + LoadBalancer Service
+# If a browser can open the EXTERNAL-IP (192.168.126.100…), Calico and MetalLB work
 apiVersion: apps/v1
 kind: Deployment
 metadata:
