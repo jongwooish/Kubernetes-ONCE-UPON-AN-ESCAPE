@@ -27,7 +27,7 @@ Set them in `k8s/escape.yaml` (lobby `env:`), in `docker-compose.yml`, or in the
 | `ESCAPE_THEME` | — | room | theme id (set by the lobby) |
 | `ESCAPE_THEME_INLINE` | — | room | full JSON of a custom theme (set by the lobby) |
 | `ESCAPE_PERKS` | — | room | comma-separated shop perks: `uv,magnifier,map` (set by the lobby) |
-| `ESCAPE_LANG` | `ko` | room | language for messages (the browser also sends `?lang=`) |
+| `ESCAPE_LANG` | `en` | room | language for messages (the browser also sends `?lang=`) |
 
 ## Script and build options
 

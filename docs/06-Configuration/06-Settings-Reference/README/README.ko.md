@@ -27,7 +27,7 @@
 | `ESCAPE_THEME` | — | 방 | 테마 id (로비가 설정) |
 | `ESCAPE_THEME_INLINE` | — | 방 | 사용자 테마 JSON 전체 (로비가 설정) |
 | `ESCAPE_PERKS` | — | 방 | 쉼표로 구분한 상점 장비: `uv,magnifier,map` (로비가 설정) |
-| `ESCAPE_LANG` | `ko` | 방 | 메시지 언어 (브라우저도 `?lang=`을 보내요) |
+| `ESCAPE_LANG` | `en` | 방 | 메시지 언어 (브라우저도 `?lang=`을 보내요) |
 
 ## 스크립트와 빌드 옵션
 
