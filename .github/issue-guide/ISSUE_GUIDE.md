@@ -68,7 +68,7 @@ Logs and screenshots can contain things you do not want to publish. Before posti
 
 - passwords (for example the root password of your VMs), SSH keys, tokens
 - your public IP address, real names, company names
-- personal paths like `C:\Users\your-name\...` (replace with `~`)
+- folder paths that contain your user name (replace them with `~` or `%USERPROFILE%`)
 
 Private lab addresses like `192.168.x.x` are fine.
 Found a **security problem**? Please do not post it publicly — follow [SECURITY.md](../SECURITY.md).

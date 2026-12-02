@@ -68,7 +68,7 @@ kubectl -n escape-rooms describe pod <방-pod> | tail -20
 
 - 비밀번호(예: VM의 root 비밀번호), SSH 키, 토큰
 - 공인 IP 주소, 실명, 회사 이름
-- `C:\Users\내이름\...` 같은 개인 경로(`~`로 바꾸기)
+- 내 사용자 이름이 들어간 폴더 경로(`~`나 `%USERPROFILE%`로 바꾸기)
 
 `192.168.x.x` 같은 사설 실습 주소는 괜찮아요.
 **보안 문제**를 찾았나요? 공개로 올리지 말고 [SECURITY.md](../SECURITY.md)를 따라 주세요.

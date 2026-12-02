@@ -68,7 +68,7 @@ Los registros y las capturas pueden contener cosas que no quieres publicar. Ante
 
 - contraseñas (por ejemplo la contraseña de root de tus VMs), claves SSH, tokens
 - tu IP pública, nombres reales, nombres de empresas
-- rutas personales como `C:\Users\tu-nombre\...` (cámbialas por `~`)
+- rutas de carpetas que contienen tu nombre de usuario (cámbialas por `~` o `%USERPROFILE%`)
 
 Las direcciones privadas de laboratorio como `192.168.x.x` no son problema.
 ¿Encontraste un **problema de seguridad**? No lo publiques: sigue [SECURITY.md](../SECURITY.md).

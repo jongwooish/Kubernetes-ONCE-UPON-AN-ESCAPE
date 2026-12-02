@@ -68,7 +68,7 @@ Les journaux et les captures peuvent contenir des informations à ne pas publier
 
 - les mots de passe (par exemple le mot de passe root de vos VMs), les clés SSH, les jetons
 - votre IP publique, vos vrais noms, les noms d'entreprise
-- les chemins personnels comme `C:\Users\votre-nom\...` (remplacez-les par `~`)
+- les chemins de dossiers contenant votre nom d'utilisateur (remplacez-les par `~` ou `%USERPROFILE%`)
 
 Les adresses privées de laboratoire comme `192.168.x.x` ne posent pas de problème.
 Vous avez trouvé un **problème de sécurité** ? Ne le publiez pas : suivez [SECURITY.md](../SECURITY.md).

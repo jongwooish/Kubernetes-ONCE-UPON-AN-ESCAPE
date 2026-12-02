@@ -68,7 +68,7 @@ kubectl -n escape-rooms describe pod <房间-pod> | tail -20
 
 - 密码（例如虚拟机的 root 密码）、SSH 密钥、令牌
 - 公网 IP 地址、真实姓名、公司名称
-- 类似 `C:\Users\你的名字\...` 的个人路径（替换为 `~`）
+- 含有你用户名的文件夹路径（替换为 `~` 或 `%USERPROFILE%`）
 
 `192.168.x.x` 这类私有实验地址没有问题。
 发现了**安全问题**？请不要公开发布，请按照 [SECURITY.md](../SECURITY.md) 私下报告。
