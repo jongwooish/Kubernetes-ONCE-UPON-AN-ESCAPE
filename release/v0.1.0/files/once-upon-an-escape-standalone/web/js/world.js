@@ -349,7 +349,12 @@ export class World {
     this.ray.setFromCamera(new THREE.Vector2(0, 0), this.camera);
     const hits = this.ray.intersectObjects(this.interactables(), true);
     let id = null;
-    for (const h of hits) { let o = h.object; while (o && !o.userData.oid) o = o.parent; if (o) { id = o.userData.oid; break; } }
+    for (const h of hits) {
+      // 숨겨진 메시(실사 모델로 교체된 절차적 모양 등)는 조준 판정에서 제외
+      let o = h.object, shown = true;
+      while (o && !o.userData.oid) { if (!o.visible) shown = false; o = o.parent; }
+      if (o && shown && h.object.visible) { id = o.userData.oid; break; }
+    }
     if (id !== this.hover) {
       this.hover = id; this.setPrompt(id ? this.h.prompt(id) : null);
       if (this.outline) this.outline.selectedObjects = id && this.props[id] ? [this.props[id].group] : [];
